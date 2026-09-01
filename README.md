@@ -17,6 +17,11 @@ Workspace for AI-driven web scraping and research — using AI to scrape, collec
   - `top100.json` — selected structured data (title/url/votes/year/tag).
   - `results.json` — full 231-candidate extraction (dates + 赞同数).
   - `README.md` — method (search-engine enumeration + full-text extraction, since Zhihu's own API is login-walled).
+- `web-agent-research/` — AI agent website-building ecosystem (skills + MCP servers + builders), primary-source cited.
+  - `WEBSITE_BUILDING_SKILLS.md` — 24 SKILL.md skills for frontend/web dev (design, React/Next.js, component libs, testing, deploy).
+  - `WEB_DEV_MCP_SERVERS.md` — 20 MCP servers for building/testing/debugging sites (browser, design-to-code, deploy, a11y/perf, search).
+  - `AGENTIC_WEBSITE_BUILDERS.md` — 13 end-to-end AI website builders (Replit Agent, Lovable, Bolt.new, v0, Framer, Cursor, Devin, …).
+  - `README.md` — index + method + cross-cutting findings.
 
 ## Purpose
 
