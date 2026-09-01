@@ -1,0 +1,74 @@
+# 2026年独立游戏开发AI工具全指南：从策划到上线的完整工具链
+## 一、策划与创意阶段
+[设计角色](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=%E8%AE%BE%E8%AE%A1%E8%A7%92%E8%89%B2&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgwMTAsInEiOiLorr7orqHop5LoibIiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzc1MzM0NzEsImNvbnRlbnRf
+
+...
+
+**[Ludo.ai](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=Ludo.ai&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgwMTAsInEiOiJMdWRvLmFpIiwiemhpZGFfc291cmNlIjoiZW50aXR5IiwiY29udGVudF9pZCI6Mjc3NTMzNDcxLCJjb250ZW50X3R5cGUiOiJBcnRpY2xlIiwibWF0Y2hf
+
+...
+
+### 2D 美术
+Diffusion](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=Stable+Diffusion&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgwMTAsInEiOiJTdGFibGUgRGlmZnVzaW9uIiwiemhpZGFfc291cmNlIjoiZW50aXR5IiwiY29udGVudF9pZCI6Mjc3NTMzNDcxLCJjb250ZW50X3R5cGUiOiJBcnRp
+
+...
+
+**[Leonardo.ai](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=Leonardo.ai&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgwMTAsInEiOiJMZW9uYXJkby5haSIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjI3NzUzMzQ3MSwiY29udGVudF90eXBlIjoiQXJ0aWNsZSIs
+
+...
+
+### 3D 建模
+**[Meshy](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=Meshy&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgwMTAsInEiOiJNZXNoeSIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjI3NzUzMzQ3MSwiY29udGVudF90eXBlIjoiQXJ0aWNsZSIsIm1hdGNoX29yZGVyIjox
+
+...
+
+[游戏引擎](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=%E6%B8%B8%E6%88%8F%E5%BC%95%E6%93%8E&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgwMTAsInEiOiLmuLjmiI_lvJXmk44iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzc1MzM0NzEsImNvbnRlbnRfdHlw
+
+...
+
+**[Blender](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=Blender&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgwMTAsInEiOiJCbGVuZGVyIiwiemhpZGFfc291cmNlIjoiZW50aXR5IiwiY29udGVudF9pZCI6Mjc3NTMzNDcxLCJjb250ZW50X3R5cGUiOiJBcnRpY2xlIiwibWF0Y2hfb3Jk
+
+...
+
+### 三、音乐与音效
+**[Suno](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=Suno&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgwMTAsInEiOiJTdW5vIiwiemhpZGFfc291cmNlIjoiZW50aXR5IiwiY29udGVudF9pZCI6Mjc3NTMzNDcxLCJjb250ZW50X3R5cGUiOiJBcnRpY2xlIiwibWF0Y2hfb3JkZXIiOjEs
+
+...
+
+### 四、编程与引擎
+**[Cursor](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=Cursor&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgwMTAsInEiOiJDdXJzb3IiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzc1MzM0NzEsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRl
+
+...
+
+**[Godot](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=Godot&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgwMTAsInEiOiJHb2RvdCIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjI3NzUzMzQ3MSwiY29udGVudF90eXBlIjoiQXJ0aWNsZSIsIm1hdGNoX29yZGVyIj
+
+...
+
+AI](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=Unity+%2B+Muse+AI&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgwMTAsInEiOiJVbml0eSArIE11c2UgQUkiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzc1MzM0NzEsImNvbnRlbnRfdHlwZSI6IkFydGljbGUi
+
+...
+
+Engine](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=Unreal+Engine&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgwMTAsInEiOiJVbnJlYWwgRW5naW5lIiwiemhpZGFfc291cmNlIjoiZW50aXR5IiwiY29udGVudF9pZCI6Mjc3NTMzNDcxLCJjb250ZW50X3R5cGUiOiJBcnRpY2xlIiwi
+
+...
+
+### 五、NPC 与叙事
+**[Convai](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=Convai&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgwMTAsInEiOiJDb252YWkiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzc1MzM0NzEsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcm
+
+...
+
+**[Charisma.ai](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=Charisma.ai&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgwMTAsInEiOiJDaGFyaXNtYS5haSIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjI3NzUzMzQ3MSwiY29udGVudF90eXBlIjoiQXJ0aWNs
+
+...
+
+### 六、完整工具导航
+[游戏制作](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=%E6%B8%B8%E6%88%8F%E5%88%B6%E4%BD%9C&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgwMTAsInEiOiLmuLjmiI_liLbkvZwiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzc1MzM0NzEsImNvbnRlbnRfd
+
+...
+
+[视觉小说](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=%E8%A7%86%E8%A7%89%E5%B0%8F%E8%AF%B4&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgwMTAsInEiOiLop4bop4nlsI_or7QiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzc1MzM0NzEsImNvbnRlbnRfd
+
+...
+
+### 七、给 [独立开发者](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=2&q=%E7%8B%AC%E7%AB%8B%E5%BC%80%E5%8F%91%E8%80%85&zd_token=eyJhbGciOiJIUz
+关闭二维码

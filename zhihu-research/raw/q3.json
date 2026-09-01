@@ -1,0 +1,66 @@
+{
+  "category": "render",
+  "query": "site:zhihu.com Shader 游戏 渲染 实现",
+  "items": [
+    {
+      "url": "https://zhuanlan.zhihu.com/p/616710587",
+      "title": "Shader实现《吃鸡》游戏降落伞溶解特效的技术原理",
+      "description": "首先，需要在场景中创建一个降落伞模型，并将其渲染到屏幕上。 · 接下来，需要使用shader来控制降落伞的渲染效果。 · 溶解shader的作用是将降落伞模型逐渐",
+      "position": 1
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/677076903",
+      "title": "Unity3D 手游项目的shader如何组织详解",
+      "description": "Shader是游戏中实现特效和渲染效果的关键组成部分。本文将详细介绍如何组织Unity3D手游项目中的Shader,并给出技术详解和代码实现。",
+      "position": 2
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/40288273",
+      "title": "【GPU精粹与Shader编程】(五) 《GPU Gems 2》全书核心内容 ...",
+      "description": "渲染主要实现思路是基于法线贴图计算光照的渲染算法。因为法线图在高频的波浪中能够真实地产生精细的细节,所以将它用于光照的计算。",
+      "position": 3
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/599456569",
+      "title": "游戏着色器（Shader）基础介绍",
+      "description": "在HLSL就分为四种渲染管线，这些管线由单个或多个不同的着色器所构成，每个着色器会有不同的处理对象， 例如在普通图形渲染，为光栅化渲染管线主要由两种",
+      "position": 4
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/683906307",
+      "title": "Unity3D Shader管道渲染流水线详解详解",
+      "description": "本文将深入探讨Unity3D的Shader管道渲染流水线，包括渲染流程、渲染队列、渲染顺序等方面的内容，同时会给出一些代码实现的示例，帮助读者更好地理解和",
+      "position": 5
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/97498781",
+      "title": "Shader学习（2）渲染管线的概念",
+      "description": "渲染流水线的第一步是在CPU中进行的，这一步叫做应用阶段(Application)。 应用阶段又分为三个步骤。1.数据加载2.设置渲染状态3.调用DrawCall. 1.数据加载. （",
+      "position": 6
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/55033877",
+      "title": "Core - 着色器&材质",
+      "description": "着色器（Shader）：. 着色器是整个渲染流程的一个子部分；是GPU渲染流水线上一些可高度编程的阶段，而由着色器编译出来的最终代码是会在GPU上运行的；依靠着色器我们",
+      "position": 7
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/140041799",
+      "title": "Shader学习（10）认识第一个shader",
+      "description": "Unity shader是Unity为开发者提供的高层级的渲染抽象层，为了让开发者更轻松的控制渲染。 接下来就打开我们刚刚创建的第一个shader文件了解一下Unity shader 的基础结构。",
+      "position": 8
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/98810080",
+      "title": "Shader学习（3）性能优化的概念",
+      "description": "1. OpenGL和DirectX · 2. 着色语言HLSL、GLSL、Cg · 3. Draw Call · 4. 固定渲染管线 · 5.帧率（FPS）：表示一秒钟内渲染的图片（帧）数量，是反应游戏渲染速度最为直观的数据",
+      "position": 9
+    },
+    {
+      "url": "https://www.zhihu.com/question/61140114",
+      "title": "OPENGL中使用多个shader着色器？",
+      "description": "OPENGL中使用多个shader着色器，对多个物体着色不同纹理，如何实现？最好给个事例代码",
+      "position": 10
+    }
+  ]
+}

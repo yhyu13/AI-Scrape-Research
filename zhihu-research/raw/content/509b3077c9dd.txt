@@ -1,0 +1,35 @@
+# 浅谈游戏怪物AI：状态机 、行为树
+## 转： [炉石不传说：游戏开发中怪物AI实现方案总结](https://zhuanlan.zhihu.com/p/87035778)
+[项目开发](https://zhida.zhihu.com/search?content_id=227639781&content_type=Article&match_order=1&q=%E9%A1%B9%E7%9B%AE%E5%BC%80%E5%8F%91&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjYxNzQsInEiOiLpobnnm67lvIDlj5EiLCJ6aGlkYV9zb3VyY2Ui
+
+...
+
+[有限状态机](https://zhida.zhihu.com/search?content_id=227639781&content_type=Article&match_order=1&q=%E6%9C%89%E9%99%90%E7%8A%B6%E6%80%81%E6%9C%BA&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjYxNzQsInEiOiLmnInpmZDnirbmgIHmnLoiLCJ6aG
+
+...
+
+[行为节点](https://zhida.zhihu.com/search?content_id=227639781&content_type=Article&match_order=1&q=%E8%A1%8C%E4%B8%BA%E8%8A%82%E7%82%B9&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjYxNzQsInEiOiLooYzkuLroioLngrkiLCJ6aGlkYV9zb3VyY2Ui
+
+...
+
+[虚函数](https://zhida.zhihu.com/search?content_id=227639781&content_type=Article&match_order=1&q=%E8%99%9A%E5%87%BD%E6%95%B0&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjYxNzQsInEiOiLomZrlh73mlbAiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLC
+
+...
+
+[开源框架](https://zhida.zhihu.com/search?content_id=227639781&content_type=Article&match_order=1&q=%E5%BC%80%E6%BA%90%E6%A1%86%E6%9E%B6&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjYxNzQsInEiOiLlvIDmupDmoYbmnrYiLCJ6aGlkYV9zb3VyY2Ui
+
+...
+
+**[行为树原理](https://zhida.zhihu.com/search?content_id=227639781&content_type=Article&match_order=1&q=%E8%A1%8C%E4%B8%BA%E6%A0%91%E5%8E%9F%E7%90%86&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjYxNzQsInEiOiLooYzkuLrmoJHljp_nkIYiLCJ6
+
+...
+
+[根节点](https://zhida.zhihu.com/search?content_id=227639781&content_type=Article&match_order=1&q=%E6%A0%B9%E8%8A%82%E7%82%B9&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjYxNzQsInEiOiLmoLnoioLngrkiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLC
+
+...
+
+[组合节点](https://zhida.zhihu.com/search?content_id=227639781&content_type=Article&match_order=1&q=%E7%BB%84%E5%90%88%E8%8A%82%E7%82%B9&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjYxNzQsInEiOiLnu4TlkIjoioLngrkiLCJ6aGlkYV9zb3VyY2Ui
+
+...
+
+[叶节点](https://zhida.zhihu.com/search?content_id=227639781&content_type=Article&match_order=1&q=%E5%8F%B6%E8%8A%82%E7%82%B9&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjYxNzQsInEiOiLlj7boioLngrkiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLC

@@ -1,0 +1,57 @@
+# 腾讯一口气曝光了9项游戏AI应用进展
+[GDC](https://zhida.zhihu.com/search?content_id=275733738&content_type=Article&match_order=1&q=GDC&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NTEsInEiOiJHREMiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzU3MzM3MzgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlc
+
+...
+
+## 首要的AI课题
+[模型驱动](https://zhida.zhihu.com/search?content_id=275733738&content_type=Article&match_order=1&q=%E6%A8%A1%E5%9E%8B%E9%A9%B1%E5%8A%A8&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NTEsInEiOiLmqKHlnovpqbHliqgiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzU3MzM3MzgsImNvbnRlbnRfdH
+
+...
+
+[田曦薇](https://zhida.zhihu.com/search?content_id=275733738&content_type=Article&match_order=1&q=%E7%94%B0%E6%9B%A6%E8%96%87&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NTEsInEiOiLnlLDmm6bolociLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzU3MzM3MzgsImNvbnRlbnRfdHlwZSI6IkFydGlj
+
+...
+
+[薛冰](https://zhida.zhihu.com/search?content_id=275733738&content_type=Article&match_order=1&q=%E8%96%9B%E5%86%B0&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NTEsInEiOiLolpvlhrAiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzU3MzM3MzgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF
+
+...
+
+[绿洲启元](https://zhida.zhihu.com/search?content_id=275733738&content_type=Article&match_order=3&q=%E7%BB%BF%E6%B4%B2%E5%90%AF%E5%85%83&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NTEsInEiOiLnu7_mtLLlkK_lhYMiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzU3MzM3MzgsImNvbnRlbnRfdH
+
+...
+
+## 品类尝试上多点开花
+[无畏契约：源能行动](https://zhida.zhihu.com/search?content_id=275733738&content_type=Article&match_order=1&q=%E6%97%A0%E7%95%8F%E5%A5%91%E7%BA%A6%EF%BC%9A%E6%BA%90%E8%83%BD%E8%A1%8C%E5%8A%A8&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NTEsInEiOiLml6DnlY_lpZHnuqbvvJrmupDog73ooYzliqgiLCJ6aG
+
+...
+
+[用户增长](https://zhida.zhihu.com/search?content_id=275733738&content_type=Article&match_order=1&q=%E7%94%A8%E6%88%B7%E5%A2%9E%E9%95%BF&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NTEsInEiOiLnlKjmiLflop7plb8iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzU3MzM3MzgsImNvbnRlbnRf
+
+...
+
+## 技术拉进产业与用户
+ljbGUiLCJtYXRjaF9vcmRlciI6NSwiemRfdG9rZW4iOm51bGx9.Si1AZU8p1vI00oCjSQSpwyfkDtiCz1w5FaYAnhSmOpc&zhida_source=entity) 瓷器的发展历史和瓷器背后的文化脉络。
+
+...
+
+[多模态](https://zhida.zhihu.com/search?content_id=275733738&content_type=Article&match_order=1&q=%E5%A4%9A%E6%A8%A1%E6%80%81&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NTEsInEiOiLlpJrmqKHmgIEiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzU3MzM3MzgsImNvbnRlbnRfdHlwZSI6IkFydG
+
+...
+
+[数据集](https://zhida.zhihu.com/search?content_id=275733738&content_type=Article&match_order=1&q=%E6%95%B0%E6%8D%AE%E9%9B%86&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NTEsInEiOiLmlbDmja7pm4YiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzU3MzM3MzgsImNvbnRlbnRfdHlwZSI6IkFydG
+
+...
+
+[前沿技术](https://zhida.zhihu.com/search?content_id=275733738&content_type=Article&match_order=1&q=%E5%89%8D%E6%B2%BF%E6%8A%80%E6%9C%AF&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NTEsInEiOiLliY3msr_mioDmnK8iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzU3MzM3MzgsImNvbnRlbnRf
+
+...
+
+[制瓷](https://zhida.zhihu.com/search?content_id=275733738&content_type=Article&match_order=1&q=%E5%88%B6%E7%93%B7&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NTEsInEiOiLliLbnk7ciLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzU3MzM3MzgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRj
+
+...
+
+[互联网精神](https://zhida.zhihu.com/search?content_id=275733738&content_type=Article&match_order=1&q=%E4%BA%92%E8%81%94%E7%BD%91%E7%B2%BE%E7%A5%9E&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NTEsInEiOiLkupLogZTnvZHnsr7npZ4iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzU3MzM3Mz
+
+...
+
+[I时代](https://zhida.zhihu.com/search?content_id=275733738&content_type=Article&match_order=1&q=I%E6%97%B6%E4%BB%A3&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NTEsInEiOiJJ5pe25LujIiwiemhpZGFfc291cmNlIjoiZW50aXR5IiwiY29udGVudF9pZCI6Mjc1NzMzNzM4LCJjb250ZW50X3R5cGUiOiJBcnRpY2xlIiwibW

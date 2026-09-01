@@ -1,0 +1,52 @@
+# 当人人都能用AI做游戏之后
+[产品需求文档](https://zhida.zhihu.com/search?content_id=278972726&content_type=Article&match_order=1&q=%E4%BA%A7%E5%93%81%E9%9C%80%E6%B1%82%E6%96%87%E6%A1%A3&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODYyNjY3MTcsInEiOiLkuqflk4HpnIDmsYLmlofmoaMiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50
+
+...
+
+[游戏制作](https://zhida.zhihu.com/search?content_id=278972726&content_type=Article&match_order=1&q=%E6%B8%B8%E6%88%8F%E5%88%B6%E4%BD%9C&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODYyNjY3MTcsInEiOiLmuLjmiI_liLbkvZwiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzg5NzI3MjYsImNvbnRl
+
+...
+
+[Rio](https://zhida.zhihu.com/search?content_id=278972726&content_type=Article&match_order=1&q=Rio&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODYyNjY3MTcsInEiOiJSaW8iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzg5NzI3MjYsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MS
+
+...
+
+[自学编程](https://zhida.zhihu.com/search?content_id=278972726&content_type=Article&match_order=1&q=%E8%87%AA%E5%AD%A6%E7%BC%96%E7%A8%8B&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODYyNjY3MTcsInEiOiLoh6rlrabnvJbnqIsiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzg5NzI3MjYsImNvbnRl
+
+...
+
+变化的征兆先从私单群显现。他发现很多人连404这种基础都不懂，但什么都敢接，赚得比他还多。不懂基础编程的人通过AI低价抢单，以往一两万的项目，压到几十块都有人接。
+公司里的境况也在变。他们帮一家公司开发小程序，以前最快半年才能完成的项目，现在一个月客户都嫌慢。
+“我不知道自己还能做什么，公司也已经到了逐渐凋零的状态了。”他感到工作在逐渐失去意义。公司准备搬迁，他顺势离职了。
+“AI淘汰了我，那我就研究下对手。”他开始探索AI的各种用法，今年也用AI做起了游戏。
+有人在网上分享零基础全靠AI做游戏的帖子
+
+...
+
+[游戏开发](https://zhida.zhihu.com/search?content_id=278972726&content_type=Article&match_order=1&q=%E6%B8%B8%E6%88%8F%E5%BC%80%E5%8F%91&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODYyNjY3MTcsInEiOiLmuLjmiI_lvIDlj5EiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzg5NzI3MjYsImNvbnRl
+
+...
+
+[Codex](https://zhida.zhihu.com/search?content_id=278972726&content_type=Article&match_order=1&q=Codex&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODYyNjY3MTcsInEiOiJDb2RleCIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjI3ODk3MjcyNiwiY29udGVudF90eXBlIjoiQXJ0aWNsZSIsIm1hdGNoX29yZG
+
+...
+
+[氪金](https://zhida.zhihu.com/search?content_id=278972726&content_type=Article&match_order=1&q=%E6%B0%AA%E9%87%91&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODYyNjY3MTcsInEiOiLmsKrph5EiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzg5NzI3MjYsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJt
+
+...
+
+[数字人](https://zhida.zhihu.com/search?content_id=278972726&content_type=Article&match_order=1&q=%E6%95%B0%E5%AD%97%E4%BA%BA&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODYyNjY3MTcsInEiOiLmlbDlrZfkuroiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzg5NzI3MjYsImNvbnRlbnRfdHlwZSI6Ik
+
+...
+
+[AI味](https://zhida.zhihu.com/search?content_id=278972726&content_type=Article&match_order=2&q=AI%E5%91%B3&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODYyNjY3MTcsInEiOiJBSeWRsyIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjI3ODk3MjcyNiwiY29udGVudF90eXBlIjoiQXJ0aWNsZSIsIm1hdGNoX2
+
+...
+
+[UE5](https://zhida.zhihu.com/search?content_id=278972726&content_type=Article&match_order=1&q=UE5&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODYyNjY3MTcsInEiOiJVRTUiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzg5NzI3MjYsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MS
+
+...
+
+[长鑫拒绝苹果降价要求 330 万](https://www.zhihu.com/search?q=%E9%95%BF%E9%91%AB%E6%8B%92%E7%BB%9D%E8%8B%B9%E6%9E%9C%E9%99%8D%E4%BB%B7%E8%A6%81%E6%B1%82&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content) 热
+[泸溪河回应桃酥吃出牙冠 326 万](https://www.zhihu.com/search?q=%E6%B3%B8%E6%BA%AA%E6%B2%B3%E5%9B%9E%E5%BA%94%E6%A1%83%E9%85%A5%E5%90%83%E5%87%BA%E7%89%99%E5%86%A0&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content) 新
+[鸿蒙智行回应「竹知了」事件 323 万](https://www.zhihu.com/search?q=%E9%B8%BF%E8%92%99%E6%99%BA%E8%A1%8C%E5%9B%9E%E5%BA%94%E3%80%8C%E7%AB%B9%E7%9F%A5%E4%BA%86%E3%80%8D%E4%BA%8B%E4%BB%B6&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content) 热

@@ -1,0 +1,66 @@
+{
+  "category": "render",
+  "query": "site:zhihu.com 全局光照 游戏 引擎",
+  "items": [
+    {
+      "url": "https://zhuanlan.zhihu.com/p/500729724",
+      "title": "GAMES104-现代游戏引擎：05 渲染——要有光",
+      "description": "游戏中的光分为直接光照（光线直接照射）和间接光照（物体之间反射），两者合并称为全局光照。在上述的简易光照方案中，我们使用ambient作为一个均匀的间接光照。这种 ...",
+      "position": 1
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/550938337",
+      "title": "全局光照应用综述",
+      "description": "全局光照（Global Illumination,简称GI），作为一项重要的渲染技术，极大地增加了渲染场景的真实感，被广泛应用于各类游戏中。",
+      "position": 2
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/29220222",
+      "title": "基于Unity 引擎的游戏开发进阶之全局光照",
+      "description": "Unity 全局光照在介绍全局光照之前需先理解局部光照。 计算机图形学的光照模型，是指渲染程序在计算三维场景物体表面光照效果时所采用的计算规则。",
+      "position": 3
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/580607344",
+      "title": "【unity Shader 学习笔记】5-4 GI(全局光照)",
+      "description": "全局光照, 全局光照= 直接光照(Direct Light) + 间接光照(Indirect Light) 【05.渲染中光和材质的数学魔法| GAMES104-现代游戏引擎:从入门… 用来记录光照 ...",
+      "position": 4
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/643337359",
+      "title": "最强分析｜一文理解Lumen及全局光照的实现机制",
+      "description": "当我们计算全局光照的时候，从光的视角我们去照亮整个世界，其实 ... Lumen也奠定了未来10 年下一代的游戏引擎的渲染标杆，我们认为GI是下一代 ...",
+      "position": 5
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/2040384947463119213",
+      "title": "团结引擎1.9.0 发布，全局动态实时光照支持移动端，并行渲染",
+      "description": "团结引擎适用于Unity引擎所擅长的各类游戏开发领域,尤其适合小游戏及跨端游戏(PC/移动/小游戏/车机一套代码)。目前已有超过13000",
+      "position": 6
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/194198670",
+      "title": "游戏中的全局光照(三) 环境光遮蔽/AO",
+      "description": "在实际的游戏引擎渲染实践中,屏幕空间的AO,和烘焙的AO,往往是一种相辅相成的关系,烘焙AO提供大范围的天空光照遮挡… 同时也会影响间接光照。",
+      "position": 7
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/597187604",
+      "title": "Games104 现代游戏引擎（4）光与材质的魔法",
+      "description": "4.1.3 3A光照解决方案. 预计算全局光照. 全局光照= 直接光照（反弹一次）+间接光照（一次以上） 把所有光照效果预计算出来. 全局光照的重要性. Image.",
+      "position": 8
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/616188335",
+      "title": "GAMES 104 第二十一节上动态全局光照和Lumen",
+      "description": "1-GI基础. GI就是全局光照. 还是一个渲染方程！指导了35年的一个方程；. 在无限一步步的逼实时的渲染方程求解；. 最麻烦的是这个四面八方的光照一起来 ...",
+      "position": 9
+    },
+    {
+      "url": "https://www.zhihu.com/question/37202471/answer/70923472",
+      "title": "看懂pbrt足以实现一个可以实际应用的全局光照渲染器么?",
+      "description": "看懂pbrt足以实现一个可以实际应用的全局光照渲染器么? 比如和unity3d用的beast相比差不多的渲染器. 点击查看问题描述. 关注问题 写回答. ​ 邀请回答.",
+      "position": 10
+    }
+  ]
+}

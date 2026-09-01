@@ -1,0 +1,66 @@
+{
+  "category": "perf",
+  "query": "site:zhihu.com 游戏性能优化 干货",
+  "items": [
+    {
+      "url": "https://zhuanlan.zhihu.com/p/662926467",
+      "title": "GPU、CPU、内存等150+游戏开发性能分析优化干货合集！",
+      "description": "非广告！6年老号福利，描边、景深、泛光、投影等60+游戏后处理效果实现合集！ 收藏转发！原神、只狼、战神4等80+游戏渲染效果技术实现研究合集！免费！",
+      "position": 1
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/403433893",
+      "title": "Unity移动端游戏性能优化| 来自Unity顶级工程师的图形与 ...",
+      "description": "本次，这支Unity 最为资深的软件工程师团队将着重介绍怎样提高资源、项目配置和图形的性能。 本系列共有三篇，另外两篇分别介绍了性能分析、内存和代码 ...",
+      "position": 2
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/27497521",
+      "title": "【腾讯WeTest干货分享】Unity3D性能优化之移动平台篇",
+      "description": "对性能的优化要求比较高,在项目的进展过程中,总结了一些关于移动平台上Unity3D的又能优化经验,供分享。",
+      "position": 3
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/389584302",
+      "title": "Unity大咖作客| 知乎大V和技术专家是这样做性能优化的",
+      "description": "本次的主要内容是探讨如何优化Unity的移动游戏。 本次分享有以下四个主题：第一是探讨性能优化的相关信息；第二是探讨性能优化的相关维度； ...",
+      "position": 4
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/183846012",
+      "title": "微信小游戏客户端逻辑层性能优化",
+      "description": "微信小游戏客户端底层,如果进行优化,可以让所有小游戏获得更好性能的文章。 小游戏主要分为渲染和逻辑两部分。 更多干货尽在腾讯技术",
+      "position": 5
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/411474140",
+      "title": "来自Unity顶级工程师的物理、UI和音频设置小贴士",
+      "description": "Unity移动端游戏性能优化| ・ 技术干货・ 分享了一系列移动游戏优化方面的专业知识。 优化及图形与资源相关的优化",
+      "position": 6
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/334367105",
+      "title": "破解技术难题，Unity官方性能优化和企业服务是如何工作的？",
+      "description": "在为期五天的中国Unity 线上技术大会中，Unity大中华区技术总监张黎明为广大开发者详细介绍了Unity的性能优化以及企业服务。",
+      "position": 7
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/1977044130401129272",
+      "title": "3 天搞定微信小游戏上架！独立开发者副业赚钱全攻略（附选 ...",
+      "description": "## 三、技术瓶颈突破：Unity 转小游戏的性能优化秘籍\n### 3. 渲染优化\n- 开启 [GPU Skinning](https://zhida.zhihu.com/search?content_id=266878001&content_type=Article&match_order=1&q=GPU+Skinning&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODY2Mzg0ODAsInEiOiJHUFUgU2tpbm5pbmciLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNjY4NzgwMDEsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.WuNqOvLgL6fMVLQHfjs5R-WFLRa6BCZu_VI-f4wIoJ0&zhida_source=entity)：将骨骼动画计算从 CPU 转移到 GPU，实测可将 PlayerLoop 耗时从 29.4ms 降至 16.4ms；",
+      "position": 8
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/66107347",
+      "title": "硬干货！《球球大作战》优化升级之路",
+      "description": "为了不影响线上玩家，这两个版本会有一个兼容期，差不多在二个月。 2.运用引擎的新特性优化游戏性能. 第二部分介绍下球球现有的优化。前面我们说的都是 ...",
+      "position": 9
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/54284627",
+      "title": "UE4性能优化操作手册(Version1.0)",
+      "description": "1.动态分辨率：Dynamic Resolution · 2.stat命令集：Stat 命令 · 3.分析工具参考：分析工具参考 · 4.如何改善游戏线程cpu性能：如何改善游戏线程cpu性能 · 5.视图模式：视图 ...",
+      "position": 10
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+[关注](https://www.zhihu.com/signin?next=%2Ffollow) [推荐](https://www.zhihu.com/signin?next=%2F) [热榜](https://www.zhihu.com/signin?next=%2Fhot) [专栏](https://www.zhihu.com/signin?next=%2Fcolumn-square) [圈子 New](https://www.zhihu.com/signin?next=%2Fring-feeds) [付费咨询](https://www.zhihu.com/consult) [知学堂](https://www.zhihu.com/education/learning)
+​ [直答](https://zhida.zhihu.com/)
+切换模式
+登录/注册
+Unity延迟渲染 vs Forward+渲染技术深度解析
+首发于 unity技术交流
+切换模式
+
+# Unity延迟渲染 vs Forward+渲染技术深度解析
+鲨鱼辣椒
+交流小组 984 358 500
+[收录于 · unity技术交流](https://www.zhihu.com/column/c_1383091320982958080)
+
+## 一、技术背景与演进
+### 1. 传统正向渲染(Forward Rendering)
+* **基本流程** ：逐物体遍历 -> 逐光源计算 -> 合并结果
+* **性能瓶颈** ：光源数量与计算复杂度呈线性关系，无法高效处理多光源场景
+
+### 2. [延迟渲染](https://zhida.zhihu.com/search?content_id=254530770&content_type=Article&match_order=1&q=%E5%BB%B6%E8%BF%9F%E6%B8%B2%E6%9F%93&zd_token=eyJhbGciOiJIUzI1NiIsInR5c
+* **核心思想** ：几何信息存储到 [G-Buffer](https://zhida.zhihu.com/search?content_id=254530770&content_type=Article&match_order=1&q=G-Buffer&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpX
+
+...
+
+## 二、技术架构对比
+| 特性 | 延迟渲染 | Forward+ |
+| 渲染流程 | 两阶段：几何+光照 | 单阶段：分块光照计算 |
+| G-Buffer | 必须（多RenderTarget） | 可选（深度/法线缓存） |
+| 光源计算范围 | 全屏像素 | 分块局部光源 |
+| 透明物体处理 | 需要单独Forward Pass | 原生支持 |
+| 带宽消耗 | 高（多RT读写） | 中低 |
+|
+[MSAA](https://zhida.zhihu.com/search?content_id=254530770&content_type=Article&match_order=1&q=MSAA&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODAwNTUxMjgsInEiOiJNU0FBIiwiemhpZGFfc291cmNlIjoiZW50aXR5IiwiY29udGVudF9pZCI6MjU0NTMwNzcwLCJjb250ZW50X3R5cGUiOiJBcnRpY2xlIiwibWF0Y2hfb3JkZXIiOjEsI
+npkX3Rva2VuIjpudWxsfQ.sfRZlYb_g4R-qLfomkzZmNPn4DfeuSjoOaywYksF6Ew&zhida_source=entity) 支持 | 困难 | 完整支持 |
+
+## 三、核心实现原理
+### G-Buffer结构（示例）：
+struct GBuffer { float4 albedo : SV_Target0; // RGB:颜色, A:平滑度 float4 normal : SV_Target1; // RGB:法线, A:遮挡 float4 depth : SV_Target2; // R:深度, G:高光强度 };
+
+### 光照计算Shader伪代码：
+void DeferredLightingPass() { float2 uv = GetScreenUV(); GBuffer g = LoadGBuffer(uv); float3 worldPos = ReconstructWorldPos(g.depth.r); float3 N = DecodeNormal(g.normal.rgb); foreach (Light light in allLights) { float attenuation = CalcAttenuation(worldPos, light); float3 radiance = light.color * attenuation; // BRDF计算...
+} }
+
+### 分块光源索引生成（ [Compute Shader](https://zhida.zhihu.com/search?content_id=254530770&content_type=Article&match_order=1&q=Compute+Shader&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6Ik
+// 分块尺寸16x16 [numthreads(16,16,1)] void BuildLightList (uint3 id : SV_DispatchThreadID) { uint2 tileID = id.xy; float4 frustumPlanes[6] = CalcTileFrustum(tileID); // 光源裁剪
+
+...
+
+## 七、参考实现
+MESTAMP__%26cts%3D__TS__%26mh%3D__MEMBERHASHID__%26adv%3D755269%26ocg%3D0%26cp%3D0%26ocs%3D0%26aic%3D0%26atp%3D0%26ct%3D0%26ed%3DGiBNJgVzfCMmUW9XFyEvRA8xBGxJICwkOhh0FlwxKw1NNFQpTjE7J3MXdBZcPC1XVncfO1UvKX1-AycSWDRxAVxzCnkAemJwfBdqUgdmehYEK1wjXH5qZiJQb1dQjoRzCJ055A%3D%3D&ua=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebK
+it%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F146.0.0.0+Safari%2F537.36&os=3&campaignId=2743635&adgroupId=3745686&creativeId=3736406&accountId=755269&ip=rc1735927254c7bc5b697fd21b034d718&ipv6=rc1735927254c7bc5b697fd21b034d718&spu=biz%3D0%26ci%3D3736406%26si%3D6aef5423-fbe9-40ea-9ff5-0919040f0dac%26ts%3D1779882335%26zid%3D1629)
+​ 赞同 10 ​ ​ 1 条评论 ​ 24 ​ 喜欢
+​ 分享
+​ 申请转载 ​
+​
+暂无评论
+关于作者
+鲨鱼辣椒
+回答 文章 关注者
+​ 关注他 ​ 发私信
+大家都在搜
+换一换
+[王鹤棣 沈月 381 万](https://www.zhihu.com/search?q=%E7%8E%8B%E9%B9%A4%E6%A3%A3+%E6%B2%88%E6%9C%88&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content) 热

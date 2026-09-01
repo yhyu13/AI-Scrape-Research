@@ -1,0 +1,227 @@
+[![Image 1](https://zhuanlan.zhihu.com/p/2052890069946700431)](javascript:void(0))
+
+![Image 2: ZhiHu logo](https://static.zhihu.com/heifetz/assets/wechat-share-logo.39ea9ecd.png)
+
+[](https://www.zhihu.com/)
+
+[关注](https://www.zhihu.com/signin?next=%2Ffollow)[推荐](https://www.zhihu.com/signin?next=%2F)[热榜](https://www.zhihu.com/signin?next=%2Fhot)[专栏](https://www.zhihu.com/signin?next=%2Fcolumn-square)[圈子](https://www.zhihu.com/signin?next=%2Fring-feeds)[AI Works Beta](https://www.zhihu.com/project-square)[故事](https://www.zhihu.com/fiore/h5/vip-web)
+
+​ 
+
+[直答](https://zhida.zhihu.com/)
+
+切换模式
+
+登录/注册
+
+2026年独立游戏开发AI工具全指南：从策划到上线的完整工具链
+
+切换模式
+
+# 2026年独立游戏开发AI工具全指南：从策划到上线的完整工具链
+
+[![Image 3: 胖胖小脚丫](https://picx.zhimg.com/v2-a37834035ac4f7ba042c620b5af03f5c_l.jpg?source=32738c0c&needBackground=1)](https://www.zhihu.com/people/pang-pang-xiao-jiao-ya)
+
+[胖胖小脚丫](https://www.zhihu.com/people/pang-pang-xiao-jiao-ya)
+
+6 人赞同了该文章
+
+作为一个长期关注 AI + 游戏[交叉领域](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=%E4%BA%A4%E5%8F%89%E9%A2%86%E5%9F%9F&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU4MDQsInEiOiLkuqTlj4npoobln58iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzc1MzM0NzEsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.0JkLTgvBJNLMKXFPo6uZEfKGe2B-WbXKgoHLFNI_b1Q&zhida_source=entity)的从业者，我花了大量时间测试和整理各种 AI 开发工具。今天把这套完整的工具链分享给大家，覆盖从[创意策划](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=%E5%88%9B%E6%84%8F%E7%AD%96%E5%88%92&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU4MDQsInEiOiLliJvmhI_nrZbliJIiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzc1MzM0NzEsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.YCgLCVTc5vF4fa2l7ypTPR_rsRqzJra4bpqo1ufnZME&zhida_source=entity)到上线发布的全流程。
+
+### 一、策划与创意阶段
+
+在动手之前，先用 AI 工具把想法理清楚：
+
+*   **[ChatGPT](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=ChatGPT&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU4MDQsInEiOiJDaGF0R1BUIiwiemhpZGFfc291cmNlIjoiZW50aXR5IiwiY29udGVudF9pZCI6Mjc3NTMzNDcxLCJjb250ZW50X3R5cGUiOiJBcnRpY2xlIiwibWF0Y2hfb3JkZXIiOjEsInpkX3Rva2VuIjpudWxsfQ.aSystuXLdc-gJ3zXPwgcZQUxB1Y70mSb8flOVYw4MQ8&zhida_source=entity) / [Claude](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=Claude&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU4MDQsInEiOiJDbGF1ZGUiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzc1MzM0NzEsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.re6zVscvsBe7rLXFLieNHn5icxRZ8jvTmkBy26aAZAc&zhida_source=entity)**：写游戏策划文档（GDD）、梳理世界观、[设计角色](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=%E8%AE%BE%E8%AE%A1%E8%A7%92%E8%89%B2&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU4MDQsInEiOiLorr7orqHop5LoibIiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzc1MzM0NzEsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.gs5fK3yAXzpYoIJDPBXUgdGldQQb_zNgcwiW2d3Q788&zhida_source=entity)背景故事。这两个工具的长文本能力非常强，特别适合做深度内容创作。
+*   - **[Ludo.ai](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=Ludo.ai&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU4MDQsInEiOiJMdWRvLmFpIiwiemhpZGFfc291cmNlIjoiZW50aXR5IiwiY29udGVudF9pZCI6Mjc3NTMzNDcxLCJjb250ZW50X3R5cGUiOiJBcnRpY2xlIiwibWF0Y2hfb3JkZXIiOjEsInpkX3Rva2VuIjpudWxsfQ.7UrGQI6-jbtuZfQwy1cFdDuRIqIX7iXCwcVtFd09WVI&zhida_source=entity)**：专门针对[游戏设计](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=%E6%B8%B8%E6%88%8F%E8%AE%BE%E8%AE%A1&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU4MDQsInEiOiLmuLjmiI_orr7orqEiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzc1MzM0NzEsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.PVCwMUeL67pK_BTflEtLwNwOcfetEu7qdSenRYL5SeY&zhida_source=entity)的 AI 工具，可以做游戏概念头脑风暴、[市场分析](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=%E5%B8%82%E5%9C%BA%E5%88%86%E6%9E%90&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU4MDQsInEiOiLluILlnLrliIbmnpAiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzc1MzM0NzEsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.2cs9PGSNPdn5_t9DF20_YHx4n3uk-3GR5H00zo-jR-o&zhida_source=entity)和竞品研究。
+*   - **[Miro AI](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=Miro+AI&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU4MDQsInEiOiJNaXJvIEFJIiwiemhpZGFfc291cmNlIjoiZW50aXR5IiwiY29udGVudF9pZCI6Mjc3NTMzNDcxLCJjb250ZW50X3R5cGUiOiJBcnRpY2xlIiwibWF0Y2hfb3JkZXIiOjEsInpkX3Rva2VuIjpudWxsfQ.PSA5XVMWHRAJ6IX0YNZwn8ePv8haOGvxkRhjYK4PEWA&zhida_source=entity)**：在线白板工具，适合梳理[游戏机制](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=%E6%B8%B8%E6%88%8F%E6%9C%BA%E5%88%B6&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU4MDQsInEiOiLmuLjmiI_mnLrliLYiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzc1MzM0NzEsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.ONL7Jj1mXwVG9lr6nNtTvMIOU5yFC4j4DRID0Ns2qKk&zhida_source=entity)和关卡流程图。
+
+### 二、美术资产生成
+
+美术往往是独立开发者最头疼的部分。好消息是，现在 AI 已经能搞定大部分美术工作：
+
+### 2D 美术
+
+*   **[Midjourney](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=Midjourney&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU4MDQsInEiOiJNaWRqb3VybmV5IiwiemhpZGFfc291cmNlIjoiZW50aXR5IiwiY29udGVudF9pZCI6Mjc3NTMzNDcxLCJjb250ZW50X3R5cGUiOiJBcnRpY2xlIiwibWF0Y2hfb3JkZXIiOjEsInpkX3Rva2VuIjpudWxsfQ.Q_4IWG-k90fEh3jnS6WnRCxWlWolRce3L3spKJnfA6c&zhida_source=entity)**：出图质量业界顶级，适合做[概念设计](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=%E6%A6%82%E5%BF%B5%E8%AE%BE%E8%AE%A1&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU4MDQsInEiOiLmpoLlv7Xorr7orqEiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzc1MzM0NzEsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.Mv-BGi49mhzF0ZT1yQFX8iHBGrFemNhO_bcVp8SLzJw&zhida_source=entity)和角色立绘。V6 版本对 prompt 的理解力大幅提升。
+*   - **[Stable Diffusion](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=Stable+Diffusion&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU4MDQsInEiOiJTdGFibGUgRGlmZnVzaW9uIiwiemhpZGFfc291cmNlIjoiZW50aXR5IiwiY29udGVudF9pZCI6Mjc3NTMzNDcxLCJjb250ZW50X3R5cGUiOiJBcnRpY2xlIiwibWF0Y2hfb3JkZXIiOjEsInpkX3Rva2VuIjpudWxsfQ.7pqHfeKHHz74pJWNQpzJCc3417F_RmYxmcQELaFHOXM&zhida_source=entity)**：开源免费，可以本地部署。配合 LoRA 和 ControlNet，可以批量生成风格统一的素材。
+*   - **[Scenario](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=Scenario&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU4MDQsInEiOiJTY2VuYXJpbyIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjI3NzUzMzQ3MSwiY29udGVudF90eXBlIjoiQXJ0aWNsZSIsIm1hdGNoX29yZGVyIjoxLCJ6ZF90b2tlbiI6bnVsbH0.FxFOE_apKoGFOjwe4uQOoS4hvAA6F-pvpma4lz4y1M8&zhida_source=entity)**：专为游戏设计的 AI 图像平台，支持风格一致性训练，特别适合需要大量统一风格素材的场景。
+*   - **[Leonardo.ai](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=Leonardo.ai&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU4MDQsInEiOiJMZW9uYXJkby5haSIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjI3NzUzMzQ3MSwiY29udGVudF90eXBlIjoiQXJ0aWNsZSIsIm1hdGNoX29yZGVyIjoxLCJ6ZF90b2tlbiI6bnVsbH0.qDawotG8g4Gm2Kd-7Uu9WB-IK_ameBzeBonxXAC_nis&zhida_source=entity)**：在游戏资产生成方面做得很专业，支持贴图、立绘、UI 元素等多种类型。
+
+### 3D 建模
+
+*   **[Meshy](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=Meshy&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU4MDQsInEiOiJNZXNoeSIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjI3NzUzMzQ3MSwiY29udGVudF90eXBlIjoiQXJ0aWNsZSIsIm1hdGNoX29yZGVyIjoxLCJ6ZF90b2tlbiI6bnVsbH0.w-vVD5FZRgkX0rO0zdiAgoOxtqbmAEKqNdzWnmcBYbs&zhida_source=entity)**：文本或图片一键生成 3D 模型，支持导出 FBX/OBJ/GLB 格式，可以直接导入[游戏引擎](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=%E6%B8%B8%E6%88%8F%E5%BC%95%E6%93%8E&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU4MDQsInEiOiLmuLjmiI_lvJXmk44iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzc1MzM0NzEsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.3AHiL6vacTIK9CdfhvW4qcgyeT_q4ykR_UsRTiujQZU&zhida_source=entity)。
+*   - **Tripo3D**：文生 3D / 图生 3D，速度很快，适合快速原型。
+*   - **[Blender](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=Blender&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU4MDQsInEiOiJCbGVuZGVyIiwiemhpZGFfc291cmNlIjoiZW50aXR5IiwiY29udGVudF9pZCI6Mjc3NTMzNDcxLCJjb250ZW50X3R5cGUiOiJBcnRpY2xlIiwibWF0Y2hfb3JkZXIiOjEsInpkX3Rva2VuIjpudWxsfQ.YJ2yIXAGW2HAhZGDIONN3q8Zt7Tf_E2kFRNISpSKQCA&zhida_source=entity)**：虽然不是纯 AI 工具，但配合各种 AI 插件，是目前最强大的免费 3D 建模方案。
+
+### 三、音乐与音效
+
+*   **[Suno](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=Suno&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU4MDQsInEiOiJTdW5vIiwiemhpZGFfc291cmNlIjoiZW50aXR5IiwiY29udGVudF9pZCI6Mjc3NTMzNDcxLCJjb250ZW50X3R5cGUiOiJBcnRpY2xlIiwibWF0Y2hfb3JkZXIiOjEsInpkX3Rva2VuIjpudWxsfQ.tUNC-FFGfZWpGEl2hgRbuYEptZThH1y_CYgQQQw09RM&zhida_source=entity)**：文本生成完整歌曲，包括歌词和旋律，质量惊艳。适合做背景音乐。
+*   - **[ElevenLabs](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=ElevenLabs&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU4MDQsInEiOiJFbGV2ZW5MYWJzIiwiemhpZGFfc291cmNlIjoiZW50aXR5IiwiY29udGVudF9pZCI6Mjc3NTMzNDcxLCJjb250ZW50X3R5cGUiOiJBcnRpY2xlIiwibWF0Y2hfb3JkZXIiOjEsInpkX3Rva2VuIjpudWxsfQ.01yhx-qKyBnnv9ehj3aLGjJelu2i7iLtZ2HXUab3xoQ&zhida_source=entity)**：顶级 AI [语音合成](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=%E8%AF%AD%E9%9F%B3%E5%90%88%E6%88%90&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU4MDQsInEiOiLor63pn7PlkIjmiJAiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzc1MzM0NzEsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.H2EIID5-Bw_FG-6hLAf4nI4kqolHRHEHh5Y8mHAAwmY&zhida_source=entity)，支持多语种和情感表达，特别适合做角色配音和旁白。
+*   - **[Soundraw](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=Soundraw&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU4MDQsInEiOiJTb3VuZHJhdyIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjI3NzUzMzQ3MSwiY29udGVudF90eXBlIjoiQXJ0aWNsZSIsIm1hdGNoX29yZGVyIjoxLCJ6ZF90b2tlbiI6bnVsbH0.iJjSIsOW5vbmPbBEDEfcyODbPunNi8m0Ob5fPkZD_VA&zhida_source=entity)**：AI 生成免版税背景音乐，可以精细调节曲目结构。
+*   - **[Freesound](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=Freesound&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU4MDQsInEiOiJGcmVlc291bmQiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzc1MzM0NzEsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.Yd1sAzuaIXOFX2Qx8QzyczJt3VrQKyZH0npn1MjU42E&zhida_source=entity)**：免费音效素材库，海量高质量音效可用。
+
+### 四、编程与引擎
+
+*   **[Cursor](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=Cursor&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU4MDQsInEiOiJDdXJzb3IiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzc1MzM0NzEsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.5dlX9LQpWKnFZhOAcKrOThe4zQCrirYGeoDeh_YoZMA&zhida_source=entity)**：AI 原生代码编辑器，集成 Claude/GPT，写代码效率提升巨大。
+*   - **[Godot](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=Godot&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU4MDQsInEiOiJHb2RvdCIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjI3NzUzMzQ3MSwiY29udGVudF90eXBlIjoiQXJ0aWNsZSIsIm1hdGNoX29yZGVyIjoxLCJ6ZF90b2tlbiI6bnVsbH0.kh2tQOKdpu9NkLEvGN0atlievjlKBV7qi1dclAzLi4E&zhida_source=entity)**：开源免费的游戏引擎，2D 体验极佳，社区 AI 插件增长迅速。
+*   - **[Unity + Muse AI](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=Unity+%2B+Muse+AI&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU4MDQsInEiOiJVbml0eSArIE11c2UgQUkiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzc1MzM0NzEsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.eLCx_jqI1rQUcTDXxLh4mqytNK4O0uw-C_-Y4eFeLE8&zhida_source=entity)**：主流引擎内置 AI 辅助，生态成熟。
+*   - **[Unreal Engine](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=Unreal+Engine&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU4MDQsInEiOiJVbnJlYWwgRW5naW5lIiwiemhpZGFfc291cmNlIjoiZW50aXR5IiwiY29udGVudF9pZCI6Mjc3NTMzNDcxLCJjb250ZW50X3R5cGUiOiJBcnRpY2xlIiwibWF0Y2hfb3JkZXIiOjEsInpkX3Rva2VuIjpudWxsfQ.TxHsHO_8smL56k8qTb4PGgs3-lsAuikAMsFi4cUKdL0&zhida_source=entity)**：3A 级引擎，蓝图系统适合非程序员，画面质量顶级。
+
+### 五、NPC 与叙事
+
+如果你的游戏需要智能 NPC 对话：
+
+*   **[Inworld AI](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=Inworld+AI&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU4MDQsInEiOiJJbndvcmxkIEFJIiwiemhpZGFfc291cmNlIjoiZW50aXR5IiwiY29udGVudF9pZCI6Mjc3NTMzNDcxLCJjb250ZW50X3R5cGUiOiJBcnRpY2xlIiwibWF0Y2hfb3JkZXIiOjEsInpkX3Rva2VuIjpudWxsfQ.r_81r0X-jeGESiixPPamiy0y6uPPki-h-U0LrqOUER4&zhida_source=entity)**：最成熟的 AI NPC 方案，可以给 NPC 设定性格、记忆、知识背景。
+*   - **[Convai](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=Convai&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU4MDQsInEiOiJDb252YWkiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzc1MzM0NzEsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.HB3TcdEVNg7RuB8sld_JZ1g853A0KYUxZh9Y8U8O6mM&zhida_source=entity)**：专注语音交互的 AI 角色引擎，延迟低，支持场景感知。
+*   - **[Charisma.ai](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=Charisma.ai&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU4MDQsInEiOiJDaGFyaXNtYS5haSIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjI3NzUzMzQ3MSwiY29udGVudF90eXBlIjoiQXJ0aWNsZSIsIm1hdGNoX29yZGVyIjoxLCJ6ZF90b2tlbiI6bnVsbH0.blhuo9sHwCSIUhJ77KmEwnkKpzbEDQ9MPcv7OCLzQHc&zhida_source=entity)**：[交互式叙事](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=%E4%BA%A4%E4%BA%92%E5%BC%8F%E5%8F%99%E4%BA%8B&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU4MDQsInEiOiLkuqTkupLlvI_lj5nkuosiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzc1MzM0NzEsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9._sNnSEGK66-mj0PyYCEtTE7EvCx1T_2GqNZErnLMwxM&zhida_source=entity)平台，用自然语言设计分支剧情。
+
+### 六、完整工具导航
+
+上面列出的只是核心工具，实际开发中可能还需要更多细分工具。我整理了一个更完整的导航站，收录了 80+ 款 AI 游戏创作工具，每个工具都有截图、定价信息、分类和用户评价：
+
+👉 创游未来 — AI 游戏工具导航 ([https://chuangyouweilai.games/t ools](https://link.zhihu.com/?target=https%3A//chuangyouweilai.games/tools))
+
+这个导航站还做了一个「AI [游戏制作](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=%E6%B8%B8%E6%88%8F%E5%88%B6%E4%BD%9C&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU4MDQsInEiOiLmuLjmiI_liLbkvZwiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzc1MzM0NzEsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.8-yN3YfPpow8VvwSym2Fu20zu31T-ZlNozZW9ghez98&zhida_source=entity)路径」功能，按 6 种游戏类型（[视觉小说](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=1&q=%E8%A7%86%E8%A7%89%E5%B0%8F%E8%AF%B4&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU4MDQsInEiOiLop4bop4nlsI_or7QiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzc1MzM0NzEsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.LUTG4yGPEtT0wd5tLpK-TziSXsf5fHIw9ed0NkfxI6E&zhida_source=entity)、2D 平台、3D 动作、策略、RPG、手游）分别列出了推荐工具组合，适合不知道从何入手的新手：
+
+👉 AI 游戏制作路径 ([https://chuangyouweilai.games/t ools/paths](https://link.zhihu.com/?target=https%3A//chuangyouweilai.games/tools/paths))
+
+### 七、给[独立开发者](https://zhida.zhihu.com/search?content_id=277533471&content_type=Article&match_order=2&q=%E7%8B%AC%E7%AB%8B%E5%BC%80%E5%8F%91%E8%80%85&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU4MDQsInEiOiLni6znq4vlvIDlj5HogIUiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzc1MzM0NzEsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MiwiemRfdG9rZW4iOm51bGx9.4R-DK6CNcpqwscuKDxUbs-28tV6FkxvJeZZ6KjGWyAQ&zhida_source=entity)的建议
+
+1.   **先验证再投入**：不要一开始就想做 3A 大作。先用 AI 工具快速做一个 2-4 周能完成的小项目，验证核心玩法。
+2.   2. **工具组合比单一工具更重要**：没有一个工具能搞定所有事情。关键是找到适合你项目的工具组合。
+3.   3. **社区很重要**：多去创游未来社区 ([https://chuangyouweilai.games/c ommunity](https://link.zhihu.com/?target=https%3A//chuangyouweilai.games/community)) 看看其他开发者的经验分享。
+4.   4. **保持学习**：AI 工具发展非常快，保持关注最新动态才能不掉队。
+
+希望这篇指南对你有帮助。如果你有任何问题或想补充的工具，欢迎在评论区交流。
+
+* * *
+
+_本文由创游未来团队整理编写，欢迎收藏和分享。_
+
+编辑于 2026-06-23 15:10・浙江
+
+[独立游戏开发](https://www.zhihu.com/topic/19946241)
+
+​赞同 6​​添加评论​49 ​喜欢
+
+​分享
+
+​申请转载​
+
+​
+
+![Image 4](https://pic1.zhimg.com/v2-d41c2ceaed8f51999522f903672a521f_l.jpeg)
+
+未登录用户
+
+还没有评论，发表第一个评论吧
+
+[](https://zhuanlan.zhihu.com/p/2052890069946700431)
+
+关于作者
+
+[![Image 5: 胖胖小脚丫](https://picx.zhimg.com/v2-a37834035ac4f7ba042c620b5af03f5c_l.jpg?source=32738c0c&needBackground=1)](https://www.zhihu.com/people/pang-pang-xiao-jiao-ya)
+
+[胖胖小脚丫](https://www.zhihu.com/people/pang-pang-xiao-jiao-ya)
+
+[回答 **3**](https://www.zhihu.com/people/pang-pang-xiao-jiao-ya/answers)[文章 **2**](https://www.zhihu.com/people/pang-pang-xiao-jiao-ya/posts)[关注者 **3**](https://www.zhihu.com/people/pang-pang-xiao-jiao-ya/followers)
+
+​关注他​发私信
+
+大家都在搜
+
+换一换
+
+[西藏日喀则吉隆口岸发生泥石流 383 万](https://www.zhihu.com/search?q=%E8%A5%BF%E8%97%8F%E6%97%A5%E5%96%80%E5%88%99%E5%90%89%E9%9A%86%E5%8F%A3%E5%B2%B8%E5%8F%91%E7%94%9F%E6%B3%A5%E7%9F%B3%E6%B5%81&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content)热
+
+[比尔盖茨万字长文示警AI时代 304 万](https://www.zhihu.com/search?q=%E6%AF%94%E5%B0%94%E7%9B%96%E8%8C%A8%E4%B8%87%E5%AD%97%E9%95%BF%E6%96%87%E7%A4%BA%E8%AD%A6AI%E6%97%B6%E4%BB%A3&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content)热
+
+[女排 朱婷 294 万](https://www.zhihu.com/search?q=%E5%A5%B3%E6%8E%92+%E6%9C%B1%E5%A9%B7&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content)新
+
+[Zhihu CLI 功能上新 289 万](https://www.zhihu.com/search?q=Zhihu+CLI+%E5%8A%9F%E8%83%BD%E4%B8%8A%E6%96%B0&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content)热
+
+[中国女排憾负泰国无缘直通奥运会 288 万](https://www.zhihu.com/search?q=%E4%B8%AD%E5%9B%BD%E5%A5%B3%E6%8E%92%E6%86%BE%E8%B4%9F%E6%B3%B0%E5%9B%BD%E6%97%A0%E7%BC%98%E7%9B%B4%E9%80%9A%E5%A5%A5%E8%BF%90%E4%BC%9A&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content)新
+
+[吉隆泥石流痕迹有 20 层楼高 287 万](https://www.zhihu.com/search?q=%E5%90%89%E9%9A%86%E6%B3%A5%E7%9F%B3%E6%B5%81%E7%97%95%E8%BF%B9%E6%9C%89+20+%E5%B1%82%E6%A5%BC%E9%AB%98&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content)新
+
+[出发吧！看山 286 万](https://event.zhihu.com/travel-game/)活动
+
+[新版《国防动员法》10 月 1 日实施 284 万](https://www.zhihu.com/search?q=%E6%96%B0%E7%89%88%E3%80%8A%E5%9B%BD%E9%98%B2%E5%8A%A8%E5%91%98%E6%B3%95%E3%80%8B10+%E6%9C%88+1+%E6%97%A5%E5%AE%9E%E6%96%BD&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content)
+
+[国家动物博物馆两小孩致标本受损 276 万](https://www.zhihu.com/search?q=%E5%9B%BD%E5%AE%B6%E5%8A%A8%E7%89%A9%E5%8D%9A%E7%89%A9%E9%A6%86%E4%B8%A4%E5%B0%8F%E5%AD%A9%E8%87%B4%E6%A0%87%E6%9C%AC%E5%8F%97%E6%8D%9F&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content)
+
+[刘翔向网友求助职场选择 256 万](https://www.zhihu.com/search?q=%E5%88%98%E7%BF%94%E5%90%91%E7%BD%91%E5%8F%8B%E6%B1%82%E5%8A%A9%E8%81%8C%E5%9C%BA%E9%80%89%E6%8B%A9&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content)
+
+### 推荐阅读
+
+[![Image 6: 两周搞定！AI 赋能 Unreal 引擎，独立开发轨道射击游戏原型全纪录](https://pic1.zhimg.com/v2-8569c617f285754170814c91eee53d94_250x0.jpg?source=172ae18b) # 两周搞定！AI 赋能 Unreal 引擎，独立开发轨道射击游戏原型全纪录 梦梦](https://zhuanlan.zhihu.com/p/1902155336904836517)[![Image 7: Godot游戏开发实践之二：AI之寻路新方式](https://pic1.zhimg.com/v2-5136a24040ddf3b05ee3adbc72d70f03_250x0.jpg?source=172ae18b) # Godot游戏开发实践之二：AI之寻路新方式 刘庆文 发表于Godot...](https://zhuanlan.zhihu.com/p/166141383)# [ai全站式开发游戏的看法 我这4个月一直有空就尝试利用现在的ai工具来开发游戏,期望探索一条很适合单人作战(没钱没人)的游戏开发方向.做了两款游戏,说下自己的体会: ai不会理解人的情感, 不要把游戏体验交给ai来处理… chenjd](https://zhuanlan.zhihu.com/p/2072992554577031573)# [全球首款AI游戏诞生！无需游戏引擎，视频模型直出「我的世界」 编辑：乔杨 十二 【新智元导读】无需游戏引擎，视频基座模型直出实时交互可玩的Minecraft，初创公司Decart和Etched打造的Oasis已经做到了这一点。 现在，不用游戏引擎，AI就可以自动生成游… 新智元](https://zhuanlan.zhihu.com/p/4670602591)
+
+_想来知乎工作？请发送邮件到 jobs@zhihu.com_
+
+打开知乎App
+
+在「我的页」右上角打开扫一扫
+
+![Image 8](https://picx.zhimg.com/v2-9e41ea16bdfbe9cf4896617ecad5b4ca.png)
+
+其他扫码方式：微信
+
+下载知乎App
+
+无障碍模式
+
+验证码登录
+
+密码登录
+
+[开通机构号](https://zhuanlan.zhihu.com/org/signup)
+
+中国 +86
+
+获取短信验证码
+
+忘记密码
+
+登录/注册
+
+其他方式登录
+
+未注册手机验证后自动登录，注册即代表同意[《知乎协议》](https://www.zhihu.com/term/zhihu-terms)[《隐私保护指引》](https://www.zhihu.com/term/privacy)
+
+扫码下载知乎 App
+
+关闭二维码
+
+打开知乎App
+
+在「我的页」右上角打开扫一扫
+
+![Image 9](https://picx.zhimg.com/v2-9e41ea16bdfbe9cf4896617ecad5b4ca.png)
+
+其他扫码方式：微信
+
+下载知乎App
+
+无障碍模式
+
+验证码登录
+
+密码登录
+
+[开通机构号](https://zhuanlan.zhihu.com/org/signup)
+
+中国 +86
+
+获取短信验证码
+
+忘记密码
+
+登录/注册
+
+其他方式登录
+
+未注册手机验证后自动登录，注册即代表同意[《知乎协议》](https://www.zhihu.com/term/zhihu-terms)[《隐私保护指引》](https://www.zhihu.com/term/privacy)
+
+扫码下载知乎 App
+
+关闭二维码

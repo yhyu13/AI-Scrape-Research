@@ -1,0 +1,66 @@
+{
+  "category": "ai",
+  "query": "site:zhihu.com 游戏 行为树 有限状态机 AI",
+  "items": [
+    {
+      "url": "https://zhuanlan.zhihu.com/p/540191047",
+      "title": "状态机和行为树",
+      "description": "游戏AI的实现通常分为两种，有限状态机(FSM)以及行为树(+ai感知+blackboard); 简单的需求创建一个敌方AI，该AI看到玩家后会做出反应并展开追逐。",
+      "position": 1
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/577198170",
+      "title": "游戏AI与行为树⭐️",
+      "description": "行为树是一种在游戏开发中广泛使用的AI技术，最早使用的主流游戏是《光环2》。行为树是分层状态机、调度、计划、与动作执行等AI技术的集合。 行为树最主要的优势是容易 ...",
+      "position": 2
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/20476688",
+      "title": "趣说游戏AI开发：对状态机的褒扬和批判",
+      "description": "如果我们仔细观察一个有限状态机的话，可以发现它在逻辑结构上是没有层次的，如果和行为树来做对比的话可以发现这一点十分明显。在行为树中，节点是有层次（Hierarchical） ...",
+      "position": 3
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/627785604",
+      "title": "浅谈游戏怪物AI：状态机、行为树",
+      "description": "前言在游戏开发中实现怪物AI逻辑的主要技术有两种：1、状态机2、行为树。 他们两者的实现机制不一样，其中状态机是“事件”机制，行为树是“轮询”机制。在 ...",
+      "position": 4
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/1898310089791735391",
+      "title": "行为树（Behavior Tree）与状态机（FSM）在AI设计中的优劣对比",
+      "description": "[行为树](https://zhida.zhihu.com/search?content_id=256835753&content_type=Article&match_order=1&q=%E8%A1%8C%E4%B8%BA%E6%A0%91&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODY4MTM2NjAsInEiOiLooYzkuLrmoJEiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNTY4MzU3NTMsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.kMVvGIjYkkFeGiDyE2RNnHB7lgdrwnNp6GVovIJYgH8&zhida_source=entity)（Behavior Tree）和[有限状态机](https://zhida.zhihu.com/search?content_id=256835753&content_type=Article&match_order=1&q=%E6%9C%89%E9%99%90%E7%8A%B6%E6%80%81%E6%9C%BA&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODY4MTM2NjAsInEiOiLmnInpmZDnirbmgIHmnLoiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNTY4MzU3NTMsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.PaQfE04rcXutWOGf34rgFt5nPzXlVJtycxMlyeaGqzU&zhida_source=entity)（FSM）是游戏AI和机器人控制中常用的两种架构，它们在[设计理念](https://zhida.zhihu.com/search?content_id=256835753&content_type=Article&match_order=1&q=%E8%AE%BE%E8%AE%A1%E7%90%86%E5%BF%B5&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODY4MTM2NjAsInEiOiLorr7orqHnkIblv7UiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNTY4MzU3NTMsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.MygOg2xGDYt8ryo0smHPl7JAAh3Vj95aBBWXsddiF0E&zhida_source=entity)和适用场景上有显著差异。\n\n- **FSM（有限状态机）**\n- **行为树**\n\n**并行行为** 需手动实现（如子状态机）。\n\n- **行为树** 是“市场经济”，适合灵活、响应式的逻辑。\n\n### 推荐阅读\n[![【图解UE4源码】AI行为树系统 目录](https://picx.zhimg.com/v2-4f5aff6f6697d70a8f9868b17c70fb86_250x0.jpg?source=172ae18b)**【图解UE4源码】AI行为树系统 目录** \\\n\\\n小王发表于Unrea...](https://zhuanlan.zhihu.com/p/368889019) [**状态机和行为树** \\\n\\\n游戏AI的实现通常分为两种，有限状态机(FSM)以及行为树(+ai感知+blackboard); 简单的需求创建一个敌方AI，该AI看到玩家后会做出反应并展开追逐。当玩家离开视线后，AI将在几秒钟后（这可根…\\\n\\\n花非花88...发表于UE4进阶](https://zhuanlan.zhihu.com/p/540191047) [![【图解UE4源码】AI行为树系统 其一 行为树节点的单例设计](https://pica.zhimg.com/v2-770600f55bcbe043f8c5650a1ed8a599_250x0.jpg?source=172ae18b)**【图解UE4源码】AI行为树系统 其一 行为树节点的单例设计** \\\n\\\n小王发表于Unrea...](https://zhuanlan.zhihu.com/p/369100301) [![游戏AI - 行为树Part1：简介](https://pica.zhimg.com/3ba12265098ed1738c19d8c7bdaf3af7_250x0.jpg?source=172ae18b)**游戏AI - 行为树Part1：简介** \\\n\\\n啫臣Jas...发表于独立游戏大...](https://zhuanlan.zhihu.com/p/19890016)",
+      "position": 5
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/1916891046421464211",
+      "title": "游戏AI行为决策-行为树（BehaviorTree）框架搭建与应用",
+      "description": "行为树和有限状态机. 行为树和有限状态机在模块化和反应性之间存在权衡。一般来说，行为树更易组合和修改，而有限状态机在设计反应式行为方面更有优势。",
+      "position": 6
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/19890016",
+      "title": "游戏AI - 行为树Part1：简介",
+      "description": "从简单的行为树和有限状态机的对比，我们就可以看出，行为树由于引入了逻辑节点，它的转换条件更加少（线更少，更清晰），让拓展AI变得更加容易。",
+      "position": 7
+    },
+    {
+      "url": "https://www.zhihu.com/question/304808447",
+      "title": "如何理解游戏设计中的行为树和状态机？",
+      "description": "游戏中的AI一般通过有限状态机和行为树去实现。 状态机是一种表示状态并控制状态切换的设计模式,常常用与设计某种东西的多个状态,比如虚幻引擎中的动画状 ...",
+      "position": 8
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/587452828",
+      "title": "行为树实战训练营01-状态机",
+      "description": "前言. 今天给大家分享的是行为树实战训练营。我们会以空洞骑士的BOSS AI为例，为大家介绍行为树的系统实现; 行为树，在游戏行业当中是我们实现游戏AI的一种方式。",
+      "position": 9
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/1886374299541160735",
+      "title": "行为树：序",
+      "description": "所以，除去大家常说的从FSM切到行为树的原因外，我认为“思维方式的区别”这一点可能更重要。因为FSM下的AI行为是短视的，立即做出的反馈看似合理，却常常难以做到最优，行为 ...",
+      "position": 10
+    }
+  ]
+}

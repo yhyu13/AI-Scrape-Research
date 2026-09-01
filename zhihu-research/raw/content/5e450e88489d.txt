@@ -1,0 +1,341 @@
+[![Image 1](https://zhuanlan.zhihu.com/p/108661584)](javascript:void(0))
+
+![Image 2: ZhiHu logo](https://static.zhihu.com/heifetz/assets/wechat-share-logo.39ea9ecd.png)
+
+[](https://www.zhihu.com/)
+
+[关注](https://www.zhihu.com/signin?next=%2Ffollow)[推荐](https://www.zhihu.com/signin?next=%2F)[热榜](https://www.zhihu.com/signin?next=%2Fhot)[专栏](https://www.zhihu.com/signin?next=%2Fcolumn-square)[圈子](https://www.zhihu.com/signin?next=%2Fring-feeds)[AI Works Beta](https://www.zhihu.com/project-square)[故事](https://www.zhihu.com/fiore/h5/vip-web)
+
+​ 
+
+[直答](https://zhida.zhihu.com/)
+
+切换模式
+
+登录/注册
+
+游戏引擎编程需要哪些基本数学知识?
+
+首发于[异步图书](https://www.zhihu.com/column/epubit)
+
+切换模式
+
+![Image 3: 游戏引擎编程需要哪些基本数学知识?](https://pic1.zhimg.com/v2-3e941db9e5cd14494fdb5780627a5d78_720w.jpg?source=172ae18b)
+
+# 游戏引擎编程需要哪些基本数学知识?
+
+[![Image 4: 人邮异步社区](https://pic1.zhimg.com/v2-46b2b6441422a9db41384c806e620549_l.jpg?source=32738c0c&needBackground=1)](https://www.zhihu.com/people/epubit)
+
+[人邮异步社区](https://www.zhihu.com/people/epubit)
+
+官方微信：异步社区，人民邮电出版社创办的IT专业图书社区
+
+[收录于 · 异步图书](https://www.zhihu.com/column/epubit)
+
+8 人赞同了该文章
+
+现今，想要从头写一个功能强大的[3D引擎](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=3D%E5%BC%95%E6%93%8E&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiIzROW8leaTjiIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjExMjI3NzYxOCwiY29udGVudF90eXBlIjoiQXJ0aWNsZSIsIm1hdGNoX29yZGVyIjoxLCJ6ZF90b2tlbiI6bnVsbH0.Ym7hlfUgKzTDiTS7AZq1gqjBeyygB1HvrPUsdxef6n4&zhida_source=entity)，个人的力量恐怕难以胜任，即使能力足够，时间恐怕也不允许。在这个美好的开源时代，你只需具备修改各种引擎的能力便足以满足开发游戏的各项需求。现代游戏引擎的复杂级别已不同于以往。引擎中有错综复杂的功能模块，以及同样重要且复杂的游戏编辑器，其中的任何一方面内容都足以独立成书。然而本书篇幅有限，实在难以面面俱到。我们将在这里迈出第一步，在游戏开发的海洋中扬帆起航。
+
+## 2.1 游戏编程
+
+既然要开始游戏编程，首先要选择语言工具，C和C++是开发游戏引擎的首选。
+
+游戏编程广义上讲可以分成游戏逻辑编程和游戏引擎编程。然而，它们两者之间的边界往往又没有那么泾渭分明。
+
+游戏逻辑开发是指集中力量开发游戏中的剧情和玩法，要决定的是什么时候显示什么内容，什么时候播放什么声音，什么时候通过[网络传输](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=%E7%BD%91%E7%BB%9C%E4%BC%A0%E8%BE%93&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLnvZHnu5zkvKDovpMiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.HKlgibKRXIwopBJx0OAEhhLaGOPokMLhOMyXO3YZYlE&zhida_source=entity)什么数据，什么时候这个物体或者人物做某个动作。至于图像如何显示，声音如何处理，数据如何传输，物体动作如何实现，游戏逻辑开发者其实并不用关心，这些归游戏引擎来处理。所以说游戏逻辑负责游戏核心玩法方面的内容，游戏引擎负责底层方面的处理。
+
+有人可能会有疑问：“既然你解释了做什么和怎么做，那么可不可以理解为，我想开发一个已经写好了剧本的游戏，既然内容确定了，游戏引擎就应该能给我马上做出来，至于怎么做，我可以不关心吗？”是的，没错，只要你选择的游戏引擎足够强大。
+
+成功的游戏是以好的游戏逻辑为基础的，虽然引擎并不能是一款游戏成败与否的决定性因素，但好的游戏内容通过好的游戏引擎来实现，会给人一种全新的视觉和听觉感受，会更加震撼人心，这就好比传统的2D电影与3D乃至4D电影的效果对比。
+
+游戏逻辑就像电影的剧本，至于能否拍摄出预期的效果，不但取决于导演对剧本的理解和演员的演绎，还取决于拍摄的技术和后期的特效处理。
+
+## 2.2 游戏引擎的组成
+
+现在的游戏引擎比早些年的游戏引擎更加规范，通常包括图形引擎、[声音引擎](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=%E5%A3%B0%E9%9F%B3%E5%BC%95%E6%93%8E&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLlo7Dpn7PlvJXmk44iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.p_YIh8e1qqFGrSiitfI-vjA9s_GmsEkIjtthS8xKaEg&zhida_source=entity)、网络引擎、脚本引擎、图形用户界面、[人工智能引擎](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%BC%95%E6%93%8E&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLkurrlt6Xmmbrog73lvJXmk44iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.3FWY8FpJk-HE01Q5VZ7mUd28_nWWCfB-UTjQSteF4-U&zhida_source=entity)、物理引擎以及各种编辑器。
+
+游戏画面能正常显示是最基本的要求，所以图形引擎是游戏的基石，其他模块则是为游戏添砖加瓦的。如果一个引擎同时具备下面7个模块，至少说明这个引擎的功能是比较强的。
+
+现在很少有引擎全部自研所有模块，很多引擎通过第三方技术授权形式来实现相应模块的功能。
+
+（1）图形引擎——作为游戏的“基石”模块，图形引擎还是以各自实现开发为主，毕竟图形引擎还没能够抽象得那么完美。为了达到更好的画面效果和满足游戏的功能需要，研发图形引擎是必不可少的。
+
+（2）声音引擎——市面上用得最多的插件就是FMOD。除了可以播放音乐音效之外，FMOD还包括底层支持及各种声音资源的管理工作。
+
+（3）网络引擎——目前的网络引擎并没有一套完全成熟的解决方案，能同时满足各种游戏服务器类型，并且便于接入和开发。单从开发便捷来说，还是以Unreal作为网络引擎比较好，既可用于客户端开发，也可以支持网络端，不过它的架构只适合做“开房间”的游戏。
+
+（4）[脚本引擎](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=2&q=%E8%84%9A%E6%9C%AC%E5%BC%95%E6%93%8E&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLohJrmnKzlvJXmk44iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MiwiemRfdG9rZW4iOm51bGx9.RDh5IewXkmcc0y_f9q2hrlGPcuPLBCk2eme9e1r9zTw&zhida_source=entity)——这里所说的脚本是面向游戏策划或用户的，可以是指令形式，也可以是简单语句。《[魔兽争霸3](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=%E9%AD%94%E5%85%BD%E4%BA%89%E9%9C%B83&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLprZTlhb3kuonpnLgzIiwiemhpZGFfc291cmNlIjoiZW50aXR5IiwiY29udGVudF9pZCI6MTEyMjc3NjE4LCJjb250ZW50X3R5cGUiOiJBcnRpY2xlIiwibWF0Y2hfb3JkZXIiOjEsInpkX3Rva2VuIjpudWxsfQ.fHiDvklp18Slk2CJN3SLd70c5LbSnjRi63-iQgFgJPA&zhida_source=entity)》（见图2.1）就可以使用脚本写出很多有趣的游戏内容，还有当年的《红色警戒2》（见图2.2），甚至《国家的崛起》（见图2.3），玩家可以自己用脚本写AI。如果希望更深入地了解这些高级的[脚本语言](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=%E8%84%9A%E6%9C%AC%E8%AF%AD%E8%A8%80&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLohJrmnKzor63oqIAiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.Tx1-chVnxYs45IdxqxxzTHA_4bxygSNgSkg2gTS_-lU&zhida_source=entity)，推荐《游戏脚本高级编程》这本书。
+
+![Image 5](https://pic2.zhimg.com/v2-77e08d7521feaa3421e03ad57bf42907_1440w.jpg)
+
+图2.1 《魔兽争霸3》游戏画面
+
+![Image 6](https://pica.zhimg.com/v2-ce7bb57749ee8ae1be2d1b318f15dc64_1440w.jpg)
+
+图2.2 《[红色警戒2](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=2&q=%E7%BA%A2%E8%89%B2%E8%AD%A6%E6%88%922&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLnuqLoibLorabmiJIyIiwiemhpZGFfc291cmNlIjoiZW50aXR5IiwiY29udGVudF9pZCI6MTEyMjc3NjE4LCJjb250ZW50X3R5cGUiOiJBcnRpY2xlIiwibWF0Y2hfb3JkZXIiOjIsInpkX3Rva2VuIjpudWxsfQ.xXzoY8XXDo0YdVuogsYSx5eo_JNXTWO5zfvxLn1lfPc&zhida_source=entity)》游戏画面
+
+![Image 7](https://pica.zhimg.com/v2-540767204f02e6ce8624089a48c13684_1440w.jpg)
+
+图2.3 《国家的崛起》游戏画面
+
+（5）图形用户界面（GUI）——包括血条、分数等在屏幕位置固定不变的2D图案。UI也可以做得很炫，不要小看UI，它也算是游戏里最重要的组成部分。业界比较知名的UI引擎是ScaleForm。
+
+（6）人工智能引擎——Unreal Engine内部有自己集成的AI，并且是带编辑器的。Unity也有专门的AI插件，可以到商店购买。这里推荐一些关于游戏AI的图书，如《游戏人工智能编程案例精粹》《游戏编程中的人工智能技术》《游戏开发中的人工智能》等。
+
+（7）物理引擎——多数游戏开发使用的是刚体和刚体运动、碰撞、射线检测、布料检测等功能，而使用软体和真实流体、气体等功能的则相对较少。现在市面上有Physx、Havok、Bullet三大物理引擎（Physx和Bullet开源了），如果读者想要零起步学习物理引擎，推荐学习《[游戏物理引擎开发](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=%E6%B8%B8%E6%88%8F%E7%89%A9%E7%90%86%E5%BC%95%E6%93%8E%E5%BC%80%E5%8F%91&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLmuLjmiI_niannkIblvJXmk47lvIDlj5EiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.KKd36oSYIB2dk77a3Om7naUk1FGQM9jVuP4wIUVDaT8&zhida_source=entity)》《游戏开发物理学》《[游戏中的数学](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=%E6%B8%B8%E6%88%8F%E4%B8%AD%E7%9A%84%E6%95%B0%E5%AD%A6&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLmuLjmiI_kuK3nmoTmlbDlraYiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.2kGoxQmsIcvbd-Cv8EgV2P754Wmg3UV86n3qtginWmc&zhida_source=entity)与物理学》《[实时碰撞检测算法技术](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=%E5%AE%9E%E6%97%B6%E7%A2%B0%E6%92%9E%E6%A3%80%E6%B5%8B%E7%AE%97%E6%B3%95%E6%8A%80%E6%9C%AF&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLlrp7ml7bnorDmkp7mo4DmtYvnrpfms5XmioDmnK8iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.Kz2k_j8xOq6gSfy6t8NmW79FqJ0YxzdJ3uJdP7pkucQ&zhida_source=entity)》等图书。
+
+## 2.3 游戏引擎编辑器的组成
+
+常用的引擎编辑器包括场景编辑器、粒子特效编辑器、模型浏览器、材质编辑器和动画编辑器。除了常用的以外，还有物理编辑器、AI[行为树](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=%E8%A1%8C%E4%B8%BA%E6%A0%91&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLooYzkuLrmoJEiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.Ved9JYGxdu_IY5qJKFSuQ0SjXoi7u9fv6Fl7ca18KfE&zhida_source=entity)编辑器、脚本编辑器和技能编辑器。[引擎编辑器](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=3&q=%E5%BC%95%E6%93%8E%E7%BC%96%E8%BE%91%E5%99%A8&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLlvJXmk47nvJbovpHlmagiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MywiemRfdG9rZW4iOm51bGx9.ydDDMU-oIT9wyqDg5jlK5zS1q9wROiYcdB_t3xOGa58&zhida_source=entity)不仅可以编辑各种资源，还负责管理和整理各种资源。按照现在引擎的[设计理念](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=%E8%AE%BE%E8%AE%A1%E7%90%86%E5%BF%B5&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLorr7orqHnkIblv7UiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.rbS7IMOk-Ed89d4Tie6RjzItqQAHJPmnRc1iMQ9ez40&zhida_source=entity)，编辑器还包括[性能分析](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=%E6%80%A7%E8%83%BD%E5%88%86%E6%9E%90&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLmgKfog73liIbmnpAiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.UaUsV8MjHc9a6qyNQcTnH0d2uOatrnVNWV7IIb8BHsg&zhida_source=entity)、打包和部署以及版本发布等功能。
+
+下面以Unity和Unreal Engine为例，列出一些功能编辑的界面，并介绍一些初步的概念。
+
+（1）[场景编辑器](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=2&q=%E5%9C%BA%E6%99%AF%E7%BC%96%E8%BE%91%E5%99%A8&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLlnLrmma_nvJbovpHlmagiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MiwiemRfdG9rZW4iOm51bGx9.6HHwE10NuBB4QnFv2qp6igYOXWW4kDiTPe-bhZS1zWg&zhida_source=entity)，负责摆放模型物体、光源、摄像机等（见图2.4）。
+
+![Image 8](https://pic3.zhimg.com/v2-428558b3f446e88b8fbeb8ecb60a9274_1440w.jpg)
+
+![Image 9](https://pic3.zhimg.com/v2-4c80df30451de4aceda21129d47469e8_1440w.jpg)
+
+图2.4 场景编辑器
+
+（2）粒子特效编辑器，负责制作各种特效（见图2.5）。
+
+![Image 10](https://pic3.zhimg.com/v2-19d9d7b1744293470eadfe817af947fc_1440w.jpg)
+
+![Image 11](https://pica.zhimg.com/v2-9b069258a5c2d2352968b40a661dbffa_1440w.jpg)
+
+图2.5 粒子特效编辑器
+
+（3）模型浏览器，负责浏览和编辑模型（见图2.6）。
+
+![Image 12](https://pic1.zhimg.com/v2-27098ceb37c8e4757a1572f499a0f888_1440w.jpg)
+
+![Image 13](https://pic4.zhimg.com/v2-83b5ca62562a78ec8a7d56c4db89abbd_1440w.jpg)
+
+图2.6 模型浏览器
+
+（4）[动画编辑器](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=2&q=%E5%8A%A8%E7%94%BB%E7%BC%96%E8%BE%91%E5%99%A8&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLliqjnlLvnvJbovpHlmagiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MiwiemRfdG9rZW4iOm51bGx9.WwNlevl8pniPr5JA21ECN0nQzg5CH5HkynvBJmVb_-0&zhida_source=entity)，负责编辑动画功能，可以触发游戏逻辑中的某些事件（见图2.7）。
+
+![Image 14](https://pica.zhimg.com/v2-dc11d063d66259fd80f36fb4fb6b4952_1440w.jpg)
+
+![Image 15](https://pic3.zhimg.com/v2-9840434394177546610d99b98874244c_1440w.jpg)
+
+图2.7 动画编辑器
+
+（5）材质编辑器，负责编辑模型效果（见图2.8）。
+
+![Image 16](https://pic2.zhimg.com/v2-e2fcaefd5f3a5285107694e64776d86d_1440w.jpg)
+
+![Image 17](https://pic3.zhimg.com/v2-0397db74a2bd26fa2e7734fa3a6151ca_1440w.jpg)
+
+图2.8 材质编辑器
+
+（6）资源管理器，管理游戏中各种资源（见图2.9）。
+
+![Image 18](https://picx.zhimg.com/v2-c68362cb75936cdeb019340745e2ec8b_1440w.jpg)
+
+![Image 19](https://pic1.zhimg.com/v2-c558872a87141a37ea84545beb161b1e_1440w.jpg)
+
+图2.9 资源管理器
+
+上面只是简单罗列了Unity和Unreal Engine的一些常用编辑器。对于新手而言，建议先看看Unity开发的相关图书，尝试开发简单游戏来熟悉各种编辑器。
+
+> **提示**
+> 
+> 在接下来几节中，我们将回顾开发游戏引擎所需的基础知识。这里并不会详细地介绍每个部分。当然，书中会提及从哪里可以学习到这些知识，不过这并非本书重点。
+
+## 2.4 数学
+
+数学可以说是引擎的根基，它的作用是不言而喻的。不但开发引擎需要数学知识，而且开发游戏逻辑也需要，所需知识基本覆盖了大学里与数学相关的所有课程——《高等数学》《[线性代数](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLnur_mgKfku6PmlbAiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.IpkBEgo0XKPALkgkOdbYWBdjRV4W4Wm2_e4yh8TKeWA&zhida_source=entity)》《概率与数理统计》。很多人可以把这些课程学得很好，但能创造性地应用在游戏引擎中的人寥寥无几，能把论文中高深的技术在游戏中真正实现出来的人更是凤毛麟角。加入游戏引擎里的[数学算法](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=%E6%95%B0%E5%AD%A6%E7%AE%97%E6%B3%95&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLmlbDlrabnrpfms5UiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9._Lx3mDkzvT0j9pher0pzTB0sTkPW4pzIHI-BRSNRYFI&zhida_source=entity)，大多是已经非常成熟的技术，并且已经被[标准程序库](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=%E6%A0%87%E5%87%86%E7%A8%8B%E5%BA%8F%E5%BA%93&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLmoIflh4bnqIvluo_lupMiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.ncbTc84OhkqvcUxf0hHlb53i1aQLMNpfRs--qTnWPkI&zhida_source=entity)化，会有效地使用它们其实已经足够。
+
+另外，本书提及的数学知识，大部分是一些基础的数学知识，也是引擎中最常用到的。那种复杂的多重[微积分](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=%E5%BE%AE%E7%A7%AF%E5%88%86&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLlvq7np6_liIYiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.sGBTgKDPvu6oyUyUaIVAcrO9CZqdv0o3j8a_dzDdt38&zhida_source=entity)的应用，本书并不涉及。下面列出的都是我们需要掌握的基本内容。强烈推荐《3D[数学基础](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLmlbDlrabln7rnoYAiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.E7fCSAVmyt7EbiBzEIXP2fqLyFX-MAH3lLs-Qqi2LXE&zhida_source=entity)：图形与游戏开发》这本书。
+
+### **1．向量**
+
+向量（也称[几何向量](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=%E5%87%A0%E4%BD%95%E5%90%91%E9%87%8F&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLlh6DkvZXlkJHph48iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.oS6Zeag57pIkNK6FLxh5w8lIpWLrp5iGLn8wSm4Qb00&zhida_source=entity)、矢量）是指具有大小（magnitude）和方向的量。这是[图形学](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=%E5%9B%BE%E5%BD%A2%E5%AD%A6&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLlm77lvaLlraYiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.WKp1K6CzFbdlvC6FAx_Iu9JovK2w765KxCfNyj6niyg&zhida_source=entity)和物理学中经常用到的概念，希望读者能了解2D、3D、4D向量的含义，[标量](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=%E6%A0%87%E9%87%8F&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLmoIfph48iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.knScVpjRIzDQE-vGcG4x_rVVdSKkMyOhSWuwdCzfwio&zhida_source=entity)和点的含义。在游戏中，[3D向量](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=3D%E5%90%91%E9%87%8F&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiIzROWQkemHjyIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjExMjI3NzYxOCwiY29udGVudF90eXBlIjoiQXJ0aWNsZSIsIm1hdGNoX29yZGVyIjoxLCJ6ZF90b2tlbiI6bnVsbH0._lKMo4UA_5WJGtich2dgoLtKsZPtUakdRePa9fbI7PU&zhida_source=entity)既可以表示一个方向，也可以表示一个点。
+
+读者还要了解向量之间的运算以及对应的含义，包括向量与标量的加减乘除、向量长度、向量点积、向量叉乘、向量单位化、向量加法、[向量减法](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=%E5%90%91%E9%87%8F%E5%87%8F%E6%B3%95&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLlkJHph4_lh4_ms5UiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.08eVVcwIo1kG5Pdfp4TfwGSON5oSeRh8jbqhQ-U4r9k&zhida_source=entity)等。
+
+### **2．矩阵**
+
+矩阵也是图形学中最常用的概念，它的一个作用就是空间变换。对于没有学过线性代数的人来说，矩阵可能有些难以理解，不过也没关系，引擎中最常用的就是3×3矩阵和4×4矩阵。本书后面在[空间变换](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=2&q=%E7%A9%BA%E9%97%B4%E5%8F%98%E6%8D%A2&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLnqbrpl7Tlj5jmjaIiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MiwiemRfdG9rZW4iOm51bGx9.HSrLXBR6Itw8Ds7yaCiG0mp0PePCg7Plaxcq6ATOrgk&zhida_source=entity)中会详细讲述它们的功能。
+
+不过这里还要了解关于矩阵的一些特性，包括矩阵的维度、矩阵的逆、矩阵的转置、[单位矩阵](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=%E5%8D%95%E4%BD%8D%E7%9F%A9%E9%98%B5&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLljZXkvY3nn6npmLUiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.dPH6zUcMj1HYTKG-sMmoZ_lNXymSJakg1A9DLeguceM&zhida_source=entity)、方阵、标量和矩阵相乘、矩阵和[矩阵相乘](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=2&q=%E7%9F%A9%E9%98%B5%E7%9B%B8%E4%B9%98&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLnn6npmLXnm7jkuZgiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MiwiemRfdG9rZW4iOm51bGx9.GEFVcr2MOP2GOjCJ1LjO39WHZfOA0442-8nZExxjMUA&zhida_source=entity)、矩阵和向量相乘、向量和矩阵相乘（不同顺序得到的结果也不一样）、[正交矩阵](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=%E6%AD%A3%E4%BA%A4%E7%9F%A9%E9%98%B5&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLmraPkuqTnn6npmLUiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.tNVByNmVZYL3tOsT59Jbtt1QRFt6slgaDVIoQlC2o_o&zhida_source=entity)、向量与[基向量](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=%E5%9F%BA%E5%90%91%E9%87%8F&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLln7rlkJHph48iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.RJCeWpN-fXB9DcMcG7wKkpiQubYk7UuMa6K-gmpeNX0&zhida_source=entity)的关系等。
+
+### **3．[四元数](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=%E5%9B%9B%E5%85%83%E6%95%B0&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLlm5vlhYPmlbAiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.ZwSo-nq7dksczGWIzD69I8i36JFm_5PRko5w98C2pJ8&zhida_source=entity)**
+
+关于四元数，需要了解的包括四元数的定义以及四元数的模、[单位四元数](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=%E5%8D%95%E4%BD%8D%E5%9B%9B%E5%85%83%E6%95%B0&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLljZXkvY3lm5vlhYPmlbAiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.k3j6kBDJwfdbGTEAyPeDm9wBsZ5Xzr_gwsv8lHfqOxE&zhida_source=entity)、四元数的逆、四元数的[共轭](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=%E5%85%B1%E8%BD%AD&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLlhbHova0iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.Jy5EDYlMcLXTFMtUjJZOxAaOS0cqnMvtFJ1XxFX3-uo&zhida_source=entity)、四元数的[点乘](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=%E7%82%B9%E4%B9%98&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLngrnkuZgiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.elxTKcnimpk574RmQfp3638dbrykQq2BxhiOqJ8djBA&zhida_source=entity)和[叉乘](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=2&q=%E5%8F%89%E4%B9%98&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLlj4nkuZgiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MiwiemRfdG9rZW4iOm51bGx9.UhvxfygzbQ-ZQ0T7dI-OiBIY2tZ4W-X4OAfowTPdw80&zhida_source=entity)等，相关的知识在网上非常容易查到。
+
+### **4．几何体**
+
+引擎中的几何体基本是用来做碰撞检测和相交检测以及求相互距离的。所有的几何体都以[参数化](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=%E5%8F%82%E6%95%B0%E5%8C%96&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLlj4LmlbDljJYiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.jOJKRK9Tv384kRXuCZJ1JMRew9fdsPhb79_fBLxaQ4k&zhida_source=entity)方式表示。
+
+我们需要弄清楚的是直线、射线、线段、圆、三角形、矩形、平面、球体、立方体、胶囊体等。我们需要用到的是它们之间的[相交检测](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=2&q=%E7%9B%B8%E4%BA%A4%E6%A3%80%E6%B5%8B&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLnm7jkuqTmo4DmtYsiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MiwiemRfdG9rZW4iOm51bGx9.mWYbHx3w1yy2hz6WLJdc4lYyAM1X2PE2XWAGZdWbq-I&zhida_source=entity)以及点到它们的距离。
+
+### **5．[欧拉角](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=%E6%AC%A7%E6%8B%89%E8%A7%92&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLmrKfmi4nop5IiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.yVU9ExXMBHiYNc6yFOf4CMwWkXzrNIwIfEyczbTlvZw&zhida_source=entity)**
+
+欧拉角和[坐标轴](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=%E5%9D%90%E6%A0%87%E8%BD%B4&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLlnZDmoIfovbQiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.wI1-_hEeQCbgL8eWdf6F5PzsB7h-EuN3AT5N9PZBn7g&zhida_source=entity)的指向没什么关系，它是按照方位来定义的，是以前向量（Roll）、右向量（Pitch）、上向量（Yaw）作为作为[旋转轴](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=%E6%97%8B%E8%BD%AC%E8%BD%B4&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLml4vovazovbQiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.RJJLFu63i3uZZ9rZAJRVt3xVNKQlFGjYoQGq3brmoIA&zhida_source=entity)得到的角度。按不同顺序旋转得到的结果是不一样的，一般有两种旋转顺序，分别为Roll→Pitch→Yaw和Yaw→Pitch→Roll。本书配套的引擎中采用的是第一种旋转顺序。
+
+读者要深刻了解欧拉角、矩阵、四元数之间的相互转换关系。本书配套引擎中的转换关系如下。
+
+（1）分别绕 _z_、_x_、_y_ 轴旋转AngleZ、AngleX、AngleY角度的矩阵和构建欧拉角的矩阵一样。
+
+```text
+Matrix(z Axis, AngleZ) * Matrix(x Axis, AngleX) * Matrix(y Axis, AngleY) = Matrix(Roll_AngleZ, Pitch_AngleX,Yaw_AngleY)
+```
+
+（2）分别绕 _z_、_x_、_y_ 轴旋转AngleZ、AngleX、AngleY角度的四元数和构建欧拉角的四元数一样。
+
+```text
+Quaternion(z Axis, AngleZ) * Quaternion (x Axis, AngleX) * Quaternion (y Axis, AngleY) = Quaternion(Roll_AngleZ, Pitch_AngleX,Yaw_AngleY)
+```
+
+（3）欧拉角到四元数和矩阵的转换并不一定可逆，前提是AngleZ、AngleY的范围在[−π,π]，AngleX的范围在[−π/2，π/2]。至于为什么是这样，这里不做过多解释，读者可以根据公式自己推导。
+
+本文截选自：《游戏引擎原理与实践 卷1 基础框架》
+
+![Image 20](https://pica.zhimg.com/v2-2f6c793b4242f3ff72ba2fda9e773fae_1440w.jpg)
+
+[](https://link.zhihu.com/?target=https%3A//item.jd.com/12806234.html)
+
+本书着重讲解游戏引擎的基础知识和工作原理，并结合配套的游戏引擎示例和详尽的代码，介绍游戏 引擎开发的技术细节。
+
+本书是第1 卷，主要涉及游戏引擎基础架构。全书共13 章，分别介绍游戏引擎原理、引擎和引擎编 辑器、底层基础架构、[数据结构](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLmlbDmja7nu5PmnoQiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.wtYDM_UscFbfKdHcSpXGyMkkbRR7LATrQaohmDzv53c&zhida_source=entity)、数学库、引擎初始化、[应用程序架构](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=%E5%BA%94%E7%94%A8%E7%A8%8B%E5%BA%8F%E6%9E%B6%E6%9E%84&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLlupTnlKjnqIvluo_mnrbmnoQiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.o7K5_jV_n0fvXwfWz5N0NtKPtdSscxZtacF3VhIMm84&zhida_source=entity)、对象系统、资源管理、[引擎设计](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=%E5%BC%95%E6%93%8E%E8%AE%BE%E8%AE%A1&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLlvJXmk47orr7orqEiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.Xow6xLBiusWLNmA1lPKcNAAnYeL5Ma6jvnEaPsaPHFY&zhida_source=entity) 的哲学理念、场景管理、[静态模型](https://zhida.zhihu.com/search?content_id=112277618&content_type=Article&match_order=1&q=%E9%9D%99%E6%80%81%E6%A8%A1%E5%9E%8B&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODgsInEiOiLpnZnmgIHmqKHlnosiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTIyNzc2MTgsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.3H9DD7QKlwxrKg6kTlW21iYdg_roy2dTryqMZFOwCGg&zhida_source=entity)导入和LOD 技术。本书未涵盖的游戏引擎话题将在卷2 中讲解。 
+
+本书适合有一定的游戏开发基础和经验并且想要系统学习游戏引擎原理和引擎开发技术的读者阅读。
+
+编辑于 2022-07-21 11:51
+
+[游戏引擎](https://www.zhihu.com/topic/19556258)
+
+[编程](https://www.zhihu.com/topic/19554298)
+
+[3D 引擎](https://www.zhihu.com/topic/19705987)
+
+​赞同 8​​添加评论​63 ​6 
+
+​分享
+
+​申请转载​
+
+​
+
+![Image 21](https://pic1.zhimg.com/v2-d41c2ceaed8f51999522f903672a521f_l.jpeg)
+
+未登录用户
+
+评论内容由作者筛选后展示
+
+还没有评论，发表第一个评论吧
+
+[](https://zhuanlan.zhihu.com/p/108661584)
+
+关于作者
+
+[![Image 22: 人邮异步社区](https://pic1.zhimg.com/v2-46b2b6441422a9db41384c806e620549_l.jpg?source=32738c0c&needBackground=1)](https://www.zhihu.com/people/epubit)
+
+[人邮异步社区](https://www.zhihu.com/people/epubit)
+
+官方微信：异步社区，人民邮电出版社创办的IT专业图书社区
+
+[回答 **785**](https://www.zhihu.com/people/epubit/answers)[文章 **1,137**](https://www.zhihu.com/people/epubit/posts)[关注者 **40,069**](https://www.zhihu.com/people/epubit/followers)
+
+​关注​发私信
+
+大家都在搜
+
+换一换
+
+[西藏日喀则吉隆口岸发生泥石流 383 万](https://www.zhihu.com/search?q=%E8%A5%BF%E8%97%8F%E6%97%A5%E5%96%80%E5%88%99%E5%90%89%E9%9A%86%E5%8F%A3%E5%B2%B8%E5%8F%91%E7%94%9F%E6%B3%A5%E7%9F%B3%E6%B5%81&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content)热
+
+[比尔盖茨万字长文示警AI时代 304 万](https://www.zhihu.com/search?q=%E6%AF%94%E5%B0%94%E7%9B%96%E8%8C%A8%E4%B8%87%E5%AD%97%E9%95%BF%E6%96%87%E7%A4%BA%E8%AD%A6AI%E6%97%B6%E4%BB%A3&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content)热
+
+[女排 朱婷 294 万](https://www.zhihu.com/search?q=%E5%A5%B3%E6%8E%92+%E6%9C%B1%E5%A9%B7&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content)新
+
+[Zhihu CLI 功能上新 289 万](https://www.zhihu.com/search?q=Zhihu+CLI+%E5%8A%9F%E8%83%BD%E4%B8%8A%E6%96%B0&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content)热
+
+[出发吧！看山 288 万](https://event.zhihu.com/travel-game/)活动
+
+[吉隆泥石流痕迹有 20 层楼高 287 万](https://www.zhihu.com/search?q=%E5%90%89%E9%9A%86%E6%B3%A5%E7%9F%B3%E6%B5%81%E7%97%95%E8%BF%B9%E6%9C%89+20+%E5%B1%82%E6%A5%BC%E9%AB%98&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content)新
+
+[中国女排憾负泰国无缘直通奥运会 286 万](https://www.zhihu.com/search?q=%E4%B8%AD%E5%9B%BD%E5%A5%B3%E6%8E%92%E6%86%BE%E8%B4%9F%E6%B3%B0%E5%9B%BD%E6%97%A0%E7%BC%98%E7%9B%B4%E9%80%9A%E5%A5%A5%E8%BF%90%E4%BC%9A&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content)新
+
+[新版《国防动员法》10 月 1 日实施 284 万](https://www.zhihu.com/search?q=%E6%96%B0%E7%89%88%E3%80%8A%E5%9B%BD%E9%98%B2%E5%8A%A8%E5%91%98%E6%B3%95%E3%80%8B10+%E6%9C%88+1+%E6%97%A5%E5%AE%9E%E6%96%BD&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content)
+
+[国家动物博物馆两小孩致标本受损 276 万](https://www.zhihu.com/search?q=%E5%9B%BD%E5%AE%B6%E5%8A%A8%E7%89%A9%E5%8D%9A%E7%89%A9%E9%A6%86%E4%B8%A4%E5%B0%8F%E5%AD%A9%E8%87%B4%E6%A0%87%E6%9C%AC%E5%8F%97%E6%8D%9F&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content)
+
+[刘翔向网友求助职场选择 256 万](https://www.zhihu.com/search?q=%E5%88%98%E7%BF%94%E5%90%91%E7%BD%91%E5%8F%8B%E6%B1%82%E5%8A%A9%E8%81%8C%E5%9C%BA%E9%80%89%E6%8B%A9&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content)
+
+### 推荐阅读
+
+[![Image 23: 漫谈C++游戏引擎开发](https://picx.zhimg.com/v2-1b19f854d753416ebad63471c608f404_250x0.jpg?source=172ae18b) # 漫谈C++游戏引擎开发 看雪](https://zhuanlan.zhihu.com/p/34067163)[![Image 24: 119k+的开源游戏引擎，难怪开发者放弃 Unity 和 Unreal](https://pic1.zhimg.com/v2-3a220634878ae5ad3675eff11ffe5bcc_250x0.jpg?source=172ae18b) # 119k+的开源游戏引擎，难怪开发者放弃 Unity 和 Unreal 峰向AI](https://zhuanlan.zhihu.com/p/2045219066428884133)[![Image 25: 用Python写3A？Cygames的游戏引擎做得怎么样](https://picx.zhimg.com/v2-ff45df1a1f88fb9a693fdd9070312eba_250x0.jpg?source=172ae18b) # 用Python写3A？Cygames的游戏引擎做得怎么样 OurPlay加速器](https://zhuanlan.zhihu.com/p/259273354)[![Image 26: 专栏目录——游戏开发](https://picx.zhimg.com/v2-d3cd73fd5c5658756863fc4799e01011_250x0.jpg?source=172ae18b) # 专栏目录——游戏开发 Starry](https://zhuanlan.zhihu.com/p/83140708)
+
+_想来知乎工作？请发送邮件到 jobs@zhihu.com_
+
+打开知乎App
+
+在「我的页」右上角打开扫一扫
+
+![Image 27](https://picx.zhimg.com/v2-9e41ea16bdfbe9cf4896617ecad5b4ca.png)
+
+其他扫码方式：微信
+
+下载知乎App
+
+无障碍模式
+
+验证码登录
+
+密码登录
+
+[开通机构号](https://zhuanlan.zhihu.com/org/signup)
+
+中国 +86
+
+获取短信验证码
+
+忘记密码
+
+登录/注册
+
+其他方式登录
+
+未注册手机验证后自动登录，注册即代表同意[《知乎协议》](https://www.zhihu.com/term/zhihu-terms)[《隐私保护指引》](https://www.zhihu.com/term/privacy)
+
+扫码下载知乎 App
+
+关闭二维码
+
+打开知乎App
+
+在「我的页」右上角打开扫一扫
+
+![Image 28](https://picx.zhimg.com/v2-9e41ea16bdfbe9cf4896617ecad5b4ca.png)
+
+其他扫码方式：微信
+
+下载知乎App
+
+无障碍模式
+
+验证码登录
+
+密码登录
+
+[开通机构号](https://zhuanlan.zhihu.com/org/signup)
+
+中国 +86
+
+获取短信验证码
+
+忘记密码
+
+登录/注册
+
+其他方式登录
+
+未注册手机验证后自动登录，注册即代表同意[《知乎协议》](https://www.zhihu.com/term/zhihu-terms)[《隐私保护指引》](https://www.zhihu.com/term/privacy)
+
+扫码下载知乎 App
+
+关闭二维码

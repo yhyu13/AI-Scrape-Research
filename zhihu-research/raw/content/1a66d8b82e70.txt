@@ -1,0 +1,237 @@
+[![Image 1](https://zhuanlan.zhihu.com/p/669964797)](javascript:void(0))
+
+![Image 2: ZhiHu logo](https://static.zhihu.com/heifetz/assets/wechat-share-logo.39ea9ecd.png)
+
+[](https://www.zhihu.com/)
+
+[关注](https://www.zhihu.com/signin?next=%2Ffollow)[推荐](https://www.zhihu.com/signin?next=%2F)[热榜](https://www.zhihu.com/signin?next=%2Fhot)[专栏](https://www.zhihu.com/signin?next=%2Fcolumn-square)[圈子](https://www.zhihu.com/signin?next=%2Fring-feeds)[AI Works Beta](https://www.zhihu.com/project-square)[故事](https://www.zhihu.com/fiore/h5/vip-web)
+
+​ 
+
+[直答](https://zhida.zhihu.com/)
+
+切换模式
+
+登录/注册
+
+一文搞懂，原神的“心脏”，游戏引擎是什么？
+
+切换模式
+
+![Image 3: 一文搞懂，原神的“心脏”，游戏引擎是什么？](https://pic1.zhimg.com/v2-4e3ff7a2fd67e6fd3839dc85e7d67f69_720w.jpg?source=172ae18b)
+
+# 一文搞懂，原神的“心脏”，游戏引擎是什么？
+
+[![Image 4: 次元科技](https://picx.zhimg.com/v2-f2fd9e13e15337ebd65f1184c9fa3d52_l.jpg?source=32738c0c&needBackground=1)](https://www.zhihu.com/people/ni-ren-cuo-ren-liao-93)
+
+[次元科技](https://www.zhihu.com/people/ni-ren-cuo-ren-liao-93)
+
+探索编程世界，品味游戏人生。
+
+8 人赞同了该文章
+
+哈喽，各位游戏迷和科技控！今天，我们要探讨的是游戏开发的核心——[游戏引擎](https://zhida.zhihu.com/search?content_id=237011452&content_type=Article&match_order=1&q=%E6%B8%B8%E6%88%8F%E5%BC%95%E6%93%8E&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODcsInEiOiLmuLjmiI_lvJXmk44iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMzcwMTE0NTIsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.QyAQo1dxm-D57SK_iwcGWDBPWbXKmvjlVEbj3rxjeEM&zhida_source=entity)！它是游戏的心脏，让我们的游戏世界变得栩栩如生。那么，什么是游戏引擎呢？
+
+**游戏引擎的本质**
+
+游戏引擎，简单来说，就是一套软件工具和系统，为[游戏开发者](https://zhida.zhihu.com/search?content_id=237011452&content_type=Article&match_order=1&q=%E6%B8%B8%E6%88%8F%E5%BC%80%E5%8F%91%E8%80%85&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODcsInEiOiLmuLjmiI_lvIDlj5HogIUiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMzcwMTE0NTIsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.IueGKGIlp2er0YvwMlUKmSwelJsvPRJhIAT6s3GA5A8&zhida_source=entity)提供了一个创建游戏的框架。它像是一个万能工具包，里面有各种各样的工具，比如[图形渲染](https://zhida.zhihu.com/search?content_id=237011452&content_type=Article&match_order=1&q=%E5%9B%BE%E5%BD%A2%E6%B8%B2%E6%9F%93&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODcsInEiOiLlm77lvaLmuLLmn5MiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMzcwMTE0NTIsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.jxAWg2Z1pzMGCf9NmkwhsF9mfPO0eSbh9CIlM9q_K1Y&zhida_source=entity)、物理模拟、[音频管理](https://zhida.zhihu.com/search?content_id=237011452&content_type=Article&match_order=1&q=%E9%9F%B3%E9%A2%91%E7%AE%A1%E7%90%86&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODcsInEiOiLpn7PpopHnrqHnkIYiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMzcwMTE0NTIsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.oUqD5f2WDHTpmYUI-BZLyuS7oSWxu6JKeA3dBisgAE8&zhida_source=entity)等，让开发者能够更专注于游戏的创意和玩法，而不必从头开始编写所有的代码。
+
+![Image 5](https://pica.zhimg.com/v2-a041e97191446cb4255f2e4fd3a22516_1440w.jpg)
+
+unity引擎开发界面
+
+**游戏引擎的历史**
+
+游戏引擎的发展经历了多个阶段，从最初的简单2D引擎到如今强大的[3D引擎](https://zhida.zhihu.com/search?content_id=237011452&content_type=Article&match_order=1&q=3D%E5%BC%95%E6%93%8E&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODcsInEiOiIzROW8leaTjiIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjIzNzAxMTQ1MiwiY29udGVudF90eXBlIjoiQXJ0aWNsZSIsIm1hdGNoX29yZGVyIjoxLCJ6ZF90b2tlbiI6bnVsbH0.ds8Yh6flirBrerbJ-5XW1X44iLaKSBV2EJa5PWveWnM&zhida_source=entity)，每一步都推动着游戏产业的进步。
+
+**1. 早期阶段（1970s-1980s）**
+
+> **1970s：**游戏引擎的雏形开始出现，主要是为了简化游戏开发过程，使得开发者能够更专注于创意和玩法。
+> 
+> **1980s：**随着[计算机性能](https://zhida.zhihu.com/search?content_id=237011452&content_type=Article&match_order=1&q=%E8%AE%A1%E7%AE%97%E6%9C%BA%E6%80%A7%E8%83%BD&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODcsInEiOiLorqHnrpfmnLrmgKfog70iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMzcwMTE0NTIsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.0na867BjPZHjLWoFxcaO2FIANGZr-sKH9qwK5GhmdyM&zhida_source=entity)的提升，2D游戏引擎成为主流，比如《超级马里奥兄弟》使用的引擎。
+
+**2. 3D时代的来临（1990s-2000s）**
+
+> **1990s：**随着[3D图形技术](https://zhida.zhihu.com/search?content_id=237011452&content_type=Article&match_order=1&q=3D%E5%9B%BE%E5%BD%A2%E6%8A%80%E6%9C%AF&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODcsInEiOiIzROWbvuW9ouaKgOacryIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjIzNzAxMTQ1MiwiY29udGVudF90eXBlIjoiQXJ0aWNsZSIsIm1hdGNoX29yZGVyIjoxLCJ6ZF90b2tlbiI6bnVsbH0.rmk9-w9t5G9Et1RnYOpwufQeD5KtFPiyX0-h8oSpqfA&zhida_source=entity)的崛起，3D游戏引擎开始崭露头角，如Quake引擎。
+> 
+> **2000s：**引擎变得更加复杂，涵盖了图形、物理、声音等多个方面。[Unreal Engine](https://zhida.zhihu.com/search?content_id=237011452&content_type=Article&match_order=1&q=Unreal+Engine&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODcsInEiOiJVbnJlYWwgRW5naW5lIiwiemhpZGFfc291cmNlIjoiZW50aXR5IiwiY29udGVudF9pZCI6MjM3MDExNDUyLCJjb250ZW50X3R5cGUiOiJBcnRpY2xlIiwibWF0Y2hfb3JkZXIiOjEsInpkX3Rva2VuIjpudWxsfQ.6sFJwANzUwVrb5mksz-ihSxjhC0qLx-ODRFLXfUY_QQ&zhida_source=entity)、Unity等商业引擎开始崭露头角。
+
+**3. 商业游戏引擎的崛起（2000s至今）**
+
+> **2000s至今：**商业游戏引擎逐渐崭露头角，提供了更完善的工具和支持。Unreal Engine、Unity等成为业界领先的引擎，为许多成功的游戏提供了技术支持。
+
+**没有商业游戏引擎前的游戏开发**
+
+在没有商业游戏引擎的时候，游戏开发更多地依赖于自行编写引擎和底层代码。开发者需要从头开始处理图形渲染、物理模拟、[碰撞检测](https://zhida.zhihu.com/search?content_id=237011452&content_type=Article&match_order=1&q=%E7%A2%B0%E6%92%9E%E6%A3%80%E6%B5%8B&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODcsInEiOiLnorDmkp7mo4DmtYsiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMzcwMTE0NTIsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.MKKKF4ZHkyRzXZuy55Ov9KrHewX63dzZdfDsQgWMfY0&zhida_source=entity)等方面的问题，这使得游戏开发过程更为繁琐和耗时。
+
+游戏开发团队需要具备更多底层的[计算机图形学](https://zhida.zhihu.com/search?content_id=237011452&content_type=Article&match_order=1&q=%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODcsInEiOiLorqHnrpfmnLrlm77lvaLlraYiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMzcwMTE0NTIsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.PNZOQBZPtbuLuHAAboi2k80Ln99rPqKwJ60LOjL2Z3U&zhida_source=entity)和编程知识，这也限制了游戏开发的规模和速度。此外，由于技术限制，早期的游戏更注重创意和玩法设计，而图形和音效方面相对简陋。
+
+**市面上的游戏引擎**
+
+**Unity**：这是一款非常流行的跨平台游戏引擎，支持2D和3D游戏开发。许多热门游戏如《原....》和《王者荣耀》都是用Unity开发的。
+
+![Image 6](https://pic2.zhimg.com/v2-e5ec420c6d04d59f3b42f0112ae1998d_1440w.jpg)
+
+**Unreal Engine**：由Epic Games开发，拥有强大的图形渲染功能，被广泛应用于AAA级别的[游戏制作](https://zhida.zhihu.com/search?content_id=237011452&content_type=Article&match_order=1&q=%E6%B8%B8%E6%88%8F%E5%88%B6%E4%BD%9C&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODcsInEiOiLmuLjmiI_liLbkvZwiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMzcwMTE0NTIsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.BEPmUt0YvqGYppEiTIPCYtr4SPPwbiOIH5Vm5QEyLC0&zhida_source=entity)，比如《[堡垒之夜](https://zhida.zhihu.com/search?content_id=237011452&content_type=Article&match_order=1&q=%E5%A0%A1%E5%9E%92%E4%B9%8B%E5%A4%9C&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODcsInEiOiLloKHlnpLkuYvlpJwiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMzcwMTE0NTIsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.q3tmSxKpitPWTbGlTOEGqC5kNf2gPkSocjwh6JTlWWg&zhida_source=entity)》和《[失落的方舟](https://zhida.zhihu.com/search?content_id=237011452&content_type=Article&match_order=1&q=%E5%A4%B1%E8%90%BD%E7%9A%84%E6%96%B9%E8%88%9F&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODcsInEiOiLlpLHokL3nmoTmlrnoiJ8iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMzcwMTE0NTIsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.3sWgh1R5UogfjTCjctlCAhQdkU9AmEdxp_widk9u3xg&zhida_source=entity)》。
+
+![Image 7](https://picx.zhimg.com/v2-4acd2356c4a27f81f142969f9f850acb_1440w.jpg)
+
+**[Godot](https://zhida.zhihu.com/search?content_id=237011452&content_type=Article&match_order=1&q=Godot&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODcsInEiOiJHb2RvdCIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjIzNzAxMTQ1MiwiY29udGVudF90eXBlIjoiQXJ0aWNsZSIsIm1hdGNoX29yZGVyIjoxLCJ6ZF90b2tlbiI6bnVsbH0.TBewmr1anEoCLEJARtq-vUCCDq9n8AJEMTQrwf2RxdE&zhida_source=entity)**：一款开源的游戏引擎，以其灵活性和易用性而闻名。它支持2D和3D游戏开发，并且完全免费。主要在2D表现优异，3D存在一定性能问题。
+
+**主要应用方向**
+
+游戏引擎的应用范围不仅限于游戏开发。它们也被用于制作[虚拟现实](https://zhida.zhihu.com/search?content_id=237011452&content_type=Article&match_order=1&q=%E8%99%9A%E6%8B%9F%E7%8E%B0%E5%AE%9E&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODcsInEiOiLomZrmi5_njrDlrp4iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMzcwMTE0NTIsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.Zal_6oDG5f-TtEAacynlaILQ-Ztb-g3I8XPX9c8Z7dM&zhida_source=entity)（VR）和[增强现实](https://zhida.zhihu.com/search?content_id=237011452&content_type=Article&match_order=1&q=%E5%A2%9E%E5%BC%BA%E7%8E%B0%E5%AE%9E&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODcsInEiOiLlop7lvLrnjrDlrp4iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMzcwMTE0NTIsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.dXEkCRRne07uZnOLhlbHDHdMdeQqiZilrahRv6DIRog&zhida_source=entity)（AR）应用、[模拟训练](https://zhida.zhihu.com/search?content_id=237011452&content_type=Article&match_order=1&q=%E6%A8%A1%E6%8B%9F%E8%AE%AD%E7%BB%83&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODcsInEiOiLmqKHmi5_orq3nu4MiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMzcwMTE0NTIsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.JEoSG1rlxAOzRXlfyGoCCc8511Rk3ZEV9lB7UNa613c&zhida_source=entity)软件、教育应用等。通过游戏引擎，开发者可以打造出令人惊叹的交互体验，拓展了技术的应用边界。
+
+**开源与不开源的引擎**
+
+游戏引擎可以分为开源和不开源两种类型。开源引擎指的是其源代码对公众开放，任何人都可以查看、修改和分享。这种开放合作的精神有助于促进创新、加速技术进步，并且有利于整个社区的成长。相反，不开源引擎则保留了其[源代码](https://zhida.zhihu.com/search?content_id=237011452&content_type=Article&match_order=2&q=%E6%BA%90%E4%BB%A3%E7%A0%81&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxODcsInEiOiLmupDku6PnoIEiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMzcwMTE0NTIsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MiwiemRfdG9rZW4iOm51bGx9.wPHU2fkavYdKoKcZfcUFM-VhudAjMcUM9RQM_xW7W1I&zhida_source=entity)的私有性，只有特定的开发者才能访问和修改。
+
+游戏引擎是游戏开发的重要基石，它们的发展推动了游戏产业的蓬勃发展。无论是Unity、Unreal Engine还是开源的Godot，它们都在不同领域展现了无限的可能性。开源的引擎更是让创作变得更加开放和创新，为游戏世界带来了更多的惊喜和活力。
+
+希望通过这篇文章，你对游戏引擎有了更清晰的认识。如果对游戏还有更多疑问，也欢迎留言提问，我们一起探讨更多问题！
+
+发布于 2023-12-01 16:36・广东
+
+[原神](https://www.zhihu.com/topic/20760895)
+
+[游戏引擎](https://www.zhihu.com/topic/19556258)
+
+​赞同 8​​1 条评论​6 ​3 
+
+​分享
+
+​申请转载​
+
+​
+
+![Image 8](https://pic1.zhimg.com/v2-d41c2ceaed8f51999522f903672a521f_l.jpeg)
+
+未登录用户
+
+1 条评论
+
+默认
+
+最新
+
+[![Image 9: 妙蛙种子](https://picx.zhimg.com/v2-5f988f639a084244042c85da953e730d_l.jpg?source=06d4cd63)](https://www.zhihu.com/people/a655bb6bf6ed66a9f873bd6d1f27d0e8)
+
+[妙蛙种子](https://www.zhihu.com/people/a655bb6bf6ed66a9f873bd6d1f27d0e8)
+
+听君一席话，如听一席话。。。
+
+2024-09-05 · 湖南
+
+​回复​喜欢
+
+[](https://zhuanlan.zhihu.com/p/669964797)
+
+关于作者
+
+[![Image 10: 次元科技](https://picx.zhimg.com/v2-f2fd9e13e15337ebd65f1184c9fa3d52_l.jpg?source=32738c0c&needBackground=1)](https://www.zhihu.com/people/ni-ren-cuo-ren-liao-93)
+
+[次元科技](https://www.zhihu.com/people/ni-ren-cuo-ren-liao-93)
+
+探索编程世界，品味游戏人生。
+
+[回答 **30**](https://www.zhihu.com/people/ni-ren-cuo-ren-liao-93/answers)[文章 **20**](https://www.zhihu.com/people/ni-ren-cuo-ren-liao-93/posts)[关注者 **145**](https://www.zhihu.com/people/ni-ren-cuo-ren-liao-93/followers)
+
+​关注他​发私信
+
+大家都在搜
+
+换一换
+
+[西藏日喀则吉隆口岸发生泥石流 383 万](https://www.zhihu.com/search?q=%E8%A5%BF%E8%97%8F%E6%97%A5%E5%96%80%E5%88%99%E5%90%89%E9%9A%86%E5%8F%A3%E5%B2%B8%E5%8F%91%E7%94%9F%E6%B3%A5%E7%9F%B3%E6%B5%81&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content)热
+
+[比尔盖茨万字长文示警AI时代 304 万](https://www.zhihu.com/search?q=%E6%AF%94%E5%B0%94%E7%9B%96%E8%8C%A8%E4%B8%87%E5%AD%97%E9%95%BF%E6%96%87%E7%A4%BA%E8%AD%A6AI%E6%97%B6%E4%BB%A3&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content)热
+
+[女排 朱婷 294 万](https://www.zhihu.com/search?q=%E5%A5%B3%E6%8E%92+%E6%9C%B1%E5%A9%B7&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content)新
+
+[Zhihu CLI 功能上新 289 万](https://www.zhihu.com/search?q=Zhihu+CLI+%E5%8A%9F%E8%83%BD%E4%B8%8A%E6%96%B0&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content)热
+
+[出发吧！看山 288 万](https://event.zhihu.com/travel-game/)活动
+
+[吉隆泥石流痕迹有 20 层楼高 287 万](https://www.zhihu.com/search?q=%E5%90%89%E9%9A%86%E6%B3%A5%E7%9F%B3%E6%B5%81%E7%97%95%E8%BF%B9%E6%9C%89+20+%E5%B1%82%E6%A5%BC%E9%AB%98&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content)新
+
+[中国女排憾负泰国无缘直通奥运会 286 万](https://www.zhihu.com/search?q=%E4%B8%AD%E5%9B%BD%E5%A5%B3%E6%8E%92%E6%86%BE%E8%B4%9F%E6%B3%B0%E5%9B%BD%E6%97%A0%E7%BC%98%E7%9B%B4%E9%80%9A%E5%A5%A5%E8%BF%90%E4%BC%9A&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content)新
+
+[新版《国防动员法》10 月 1 日实施 284 万](https://www.zhihu.com/search?q=%E6%96%B0%E7%89%88%E3%80%8A%E5%9B%BD%E9%98%B2%E5%8A%A8%E5%91%98%E6%B3%95%E3%80%8B10+%E6%9C%88+1+%E6%97%A5%E5%AE%9E%E6%96%BD&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content)
+
+[国家动物博物馆两小孩致标本受损 276 万](https://www.zhihu.com/search?q=%E5%9B%BD%E5%AE%B6%E5%8A%A8%E7%89%A9%E5%8D%9A%E7%89%A9%E9%A6%86%E4%B8%A4%E5%B0%8F%E5%AD%A9%E8%87%B4%E6%A0%87%E6%9C%AC%E5%8F%97%E6%8D%9F&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content)
+
+[刘翔向网友求助职场选择 256 万](https://www.zhihu.com/search?q=%E5%88%98%E7%BF%94%E5%90%91%E7%BD%91%E5%8F%8B%E6%B1%82%E5%8A%A9%E8%81%8C%E5%9C%BA%E9%80%89%E6%8B%A9&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content)
+
+### 推荐阅读
+
+[![Image 11: 聊聊游戏引擎的“屌丝”与“高富帅”](https://pica.zhimg.com/v2-0a1112c09b413ff8b32889c5886592ca_250x0.jpg?source=172ae18b) # 聊聊游戏引擎的“屌丝”与“高富帅” 游研社](https://zhuanlan.zhihu.com/p/30233690)[![Image 12: 消遣——初窥游戏引擎](https://picx.zhimg.com/9008e06b913fff7440592626d7d1169e_250x0.jpg?source=172ae18b) # 消遣——初窥游戏引擎 嘟嘟](https://zhuanlan.zhihu.com/p/22054505)# [2024年的游戏引擎差别与定位 24年，游戏厂商不好过，四处裁员。引擎厂商也不好过，都在收缩。个人认为主要原因是经过十来年的发展，硬件发展的瓶颈带来的新内容的制作瓶颈。 大概起于2012年的手游市场，跟随者手机用户… 余强](https://zhuanlan.zhihu.com/p/691358029)[![Image 13: 前端动画：游戏官网源码解析](https://picx.zhimg.com/v2-9612d879c2566bd8a1029b612a9c73ff_250x0.jpg?source=172ae18b) # 前端动画：游戏官网源码解析 球球的前端奶茶屋](https://zhuanlan.zhihu.com/p/9388537150)
+
+_想来知乎工作？请发送邮件到 jobs@zhihu.com_
+
+打开知乎App
+
+在「我的页」右上角打开扫一扫
+
+![Image 14](https://picx.zhimg.com/v2-9e41ea16bdfbe9cf4896617ecad5b4ca.png)
+
+其他扫码方式：微信
+
+下载知乎App
+
+无障碍模式
+
+验证码登录
+
+密码登录
+
+[开通机构号](https://zhuanlan.zhihu.com/org/signup)
+
+中国 +86
+
+获取短信验证码
+
+忘记密码
+
+登录/注册
+
+其他方式登录
+
+未注册手机验证后自动登录，注册即代表同意[《知乎协议》](https://www.zhihu.com/term/zhihu-terms)[《隐私保护指引》](https://www.zhihu.com/term/privacy)
+
+扫码下载知乎 App
+
+关闭二维码
+
+打开知乎App
+
+在「我的页」右上角打开扫一扫
+
+![Image 15](https://picx.zhimg.com/v2-9e41ea16bdfbe9cf4896617ecad5b4ca.png)
+
+其他扫码方式：微信
+
+下载知乎App
+
+无障碍模式
+
+验证码登录
+
+密码登录
+
+[开通机构号](https://zhuanlan.zhihu.com/org/signup)
+
+中国 +86
+
+获取短信验证码
+
+忘记密码
+
+登录/注册
+
+其他方式登录
+
+未注册手机验证后自动登录，注册即代表同意[《知乎协议》](https://www.zhihu.com/term/zhihu-terms)[《隐私保护指引》](https://www.zhihu.com/term/privacy)
+
+扫码下载知乎 App
+
+关闭二维码

@@ -1,0 +1,51 @@
+# 与AI共生的游戏美术设计
+## **丨 抗拒**
+[Photoshop](https://zhida.zhihu.com/search?content_id=265713420&content_type=Article&match_order=1&q=Photoshop&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgxMDAsInEiOiJQaG90b3Nob3AiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNjU3MTM0MjAsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXR
+
+...
+
+[原画](https://zhida.zhihu.com/search?content_id=265713420&content_type=Article&match_order=1&q=%E5%8E%9F%E7%94%BB&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgxMDAsInEiOiLljp_nlLsiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNjU3MTM0MjAsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRja
+
+...
+
+[显卡](https://zhida.zhihu.com/search?content_id=265713420&content_type=Article&match_order=1&q=%E6%98%BE%E5%8D%A1&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgxMDAsInEiOiLmmL7ljaEiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNjU3MTM0MjAsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRja
+
+...
+
+### **丨 拥抱**
+[传统美术](https://zhida.zhihu.com/search?content_id=265713420&content_type=Article&match_order=2&q=%E4%BC%A0%E7%BB%9F%E7%BE%8E%E6%9C%AF&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgxMDAsInEiOiLkvKDnu5_nvo7mnK8iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNjU3MTM0MjAsImNvbnRlbnRfd
+HlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MiwiemRfdG9rZW4iOm51bGx9.T3vUd6i-QgXsyJ5WxUi71JQrMhKvGmnAxcDX_HG1kAc&zhida_source=entity) 依赖直觉与手感，调色、构图依靠经验的积累。而AI工具（如
+[ComfyUI](https://zhida.zhihu.com/search?content_id=265713420&content_type=Article&match_order=1&q=ComfyUI&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgxMDAsInEiOiJDb21meVVJIiwiemhpZGFfc291cmNlIjoiZW50aXR5IiwiY29udGVudF9pZCI6MjY1NzEzNDIwLCJjb250ZW50X3R5cGUiOiJBcnRpY2xlIiwibWF0Y2hfb3J
+
+...
+
+[古风插画](https://zhida.zhihu.com/search?content_id=265713420&content_type=Article&match_order=1&q=%E5%8F%A4%E9%A3%8E%E6%8F%92%E7%94%BB&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgxMDAsInEiOiLlj6Tpo47mj5LnlLsiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNjU3MTM0MjAsImNvbnRlbnRfd
+
+...
+
+### **丨 能力的核心**
+[第一推动力](https://zhida.zhihu.com/search?content_id=265713420&content_type=Article&match_order=1&q=%E7%AC%AC%E4%B8%80%E6%8E%A8%E5%8A%A8%E5%8A%9B&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgxMDAsInEiOiLnrKzkuIDmjqjliqjlipsiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNjU3MTM0
+
+...
+
+“其次，假设我们要做一张KV图，单独细化1个小角色时，AI或许不会出现大问题；单独生成1张前期的氛围草图，看起来也不错。但当所有这些组合到一起，既需要合理的结构、同时又要高精度时，内容的疏密节奏、前后关系，就需要人为进行控制。”
+目前，AI几乎可以模仿所有优秀画师的“风格”，只要找得到正确的风格模型，或者有针对性地“炼”一个，“你甚至能让
+[米山舞](https://zhida.zhihu.com/search?content_id=265713420&content_type=Article&match_order=1&q=%E7%B1%B3%E5%B1%B1%E8%88%9E&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgxMDAsInEiOiLnsbPlsbHoiJ4iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNjU3MTM0MjAsImNvbnRlbnRfdHlwZSI6IkFy
+
+...
+
+这个缺陷实际上在2年前就被讨论过了，可到了今天，AI的设计能力没有像其他方面那样飞速发展，“目前AI在
+[设计语言](https://zhida.zhihu.com/search?content_id=265713420&content_type=Article&match_order=1&q=%E8%AE%BE%E8%AE%A1%E8%AF%AD%E8%A8%80&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgxMDAsInEiOiLorr7orqHor63oqIAiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNjU3MTM0MjAsImNvbnRlbn
+
+...
+
+### **丨 未来**
+[降本增效](https://zhida.zhihu.com/search?content_id=265713420&content_type=Article&match_order=1&q=%E9%99%8D%E6%9C%AC%E5%A2%9E%E6%95%88&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgxMDAsInEiOiLpmY3mnKzlop7mlYgiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNjU3MTM0MjAsImNvbnRlbnRfd
+
+...
+
+[游戏美术](https://zhida.zhihu.com/search?content_id=265713420&content_type=Article&match_order=1&q=%E6%B8%B8%E6%88%8F%E7%BE%8E%E6%9C%AF&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgxMDAsInEiOiLmuLjmiI_nvo7mnK8iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNjU3MTM0MjAsImNvbnRlbnRfd
+
+...
+
+[绝对值](https://zhida.zhihu.com/search?content_id=265713420&content_type=Article&match_order=1&q=%E7%BB%9D%E5%AF%B9%E5%80%BC&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgxMDAsInEiOiLnu53lr7nlgLwiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNjU3MTM0MjAsImNvbnRlbnRfdHlwZSI6IkFydGl

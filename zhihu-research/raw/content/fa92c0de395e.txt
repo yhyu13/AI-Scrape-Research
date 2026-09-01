@@ -1,0 +1,58 @@
+# 游戏版 ChatGPT，要用 AI 实现 NPC 自由
+极客公园
+极客公园 [​](https://www.zhihu.com/question/48509984)
+科技等 3 个话题下的优秀答主
+[收录于 · 极客公园](https://www.zhihu.com/column/geekpark)
+
+...
+
+## 01 如何打造 AI NPC？
+可见，Inworld 的差异化竞争优势在于提供「个性化」的 AI 会话功能，而不是像 OpenAI 和 Google等老牌厂商，提供由通用的机器学习
+[模型驱动](https://zhida.zhihu.com/search?content_id=238507870&content_type=Article&match_order=1&q=%E6%A8%A1%E5%9E%8B%E9%A9%B1%E5%8A%A8&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjYyNjAsInEiOiLmqKHlnovpqbHliqgiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMzg1MDc4NzAsImNvbn
+
+...
+
+[GPT-3](https://zhida.zhihu.com/search?content_id=238507870&content_type=Article&match_order=1&q=GPT-3&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjYyNjAsInEiOiJHUFQtMyIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjIzODUwNzg3MCwiY29udGVudF90eXBlIjoiQXJ0aWNsZSIsIm1hdGNoX29y
+
+...
+
+[复杂系统](https://zhida.zhihu.com/search?content_id=238507870&content_type=Article&match_order=1&q=%E5%A4%8D%E6%9D%82%E7%B3%BB%E7%BB%9F&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjYyNjAsInEiOiLlpI3mnYLns7vnu58iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMzg1MDc4NzAsImNvbn
+
+...
+
+[游戏开发者](https://zhida.zhihu.com/search?content_id=238507870&content_type=Article&match_order=1&q=%E6%B8%B8%E6%88%8F%E5%BC%80%E5%8F%91%E8%80%85&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjYyNjAsInEiOiLmuLjmiI_lvIDlj5HogIUiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMzg1
+
+...
+
+## 02 「角色大脑」背后的人
+bnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.dM1dfUxUQmFi0MHOD9NEVj5toKrwSlanPRrODTZbgeI&zhida_source=entity) 还包括视觉、Avatar、硬件、运动等，因此 Inworld 建立了与这些系统兼容的产品，目前 3D
+[角色模型](https://zhida.zhihu.com/search?content_id=238507870&content_type=Article&match_order=1&q=%E8%A7%92%E8%89%B2%E6%A8%A1%E5%9E%8B&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjYyNjAsInEiOiLop5LoibLmqKHlnosiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMzg1MDc4NzAsImNvbnRl
+
+...
+
+[沉浸式体验](https://zhida.zhihu.com/search?content_id=238507870&content_type=Article&match_order=1&q=%E6%B2%89%E6%B5%B8%E5%BC%8F%E4%BD%93%E9%AA%8C&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjYyNjAsInEiOiLmsonmtbjlvI_kvZPpqowiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMzg1MD
+
+...
+
+bnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.tenYnJgmPZRHTNscs4gprye-bKj4gwA2mYd7XsKGK64&zhida_source=entity) 基金 M12 和 NTT DoCoMo Ventures 跟投。
+
+...
+
+## 03 AI 革新游戏行业
+[英特尔投资](https://zhida.zhihu.com/search?content_id=238507870&content_type=Article&match_order=1&q=%E8%8B%B1%E7%89%B9%E5%B0%94%E6%8A%95%E8%B5%84&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjYyNjAsInEiOiLoi7HnibnlsJTmipXotYQiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMzg1MDc
+
+...
+
+[任天堂](https://zhida.zhihu.com/search?content_id=238507870&content_type=Article&match_order=1&q=%E4%BB%BB%E5%A4%A9%E5%A0%82&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjYyNjAsInEiOiLku7vlpKnloIIiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMzg1MDc4NzAsImNvbnRlbnRfdHlwZSI6IkF
+
+...
+
+[完美世界](https://zhida.zhihu.com/search?content_id=238507870&content_type=Article&match_order=1&q=%E5%AE%8C%E7%BE%8E%E4%B8%96%E7%95%8C&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjYyNjAsInEiOiLlroznvo7kuJbnlYwiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMzg1MDc4NzAsImNvbnRlb
+
+...
+
+[芯片](https://zhida.zhihu.com/search?content_id=238507870&content_type=Article&match_order=2&q=%E8%8A%AF%E7%89%87&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjYyNjAsInEiOiLoiq_niYciLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMzg1MDc4NzAsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtY
+
+...
+
+[技术路线](https://zhida.zhihu.com/search?content_id=238507870&content_type=Article&match_order=1&q=%E6%8A%80%E6%9C%AF%E8%B7%AF%E7%BA%BF&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjYyNjAsInEiOiLmioDmnK_ot6_nur8iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMzg1MDc4NzAsImNvbnRlb

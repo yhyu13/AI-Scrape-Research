@@ -12,6 +12,11 @@ Workspace for AI-driven web scraping and research — using AI to scrape, collec
   - `digests/` — per-run cron digests.
 - `game-team-distillation/` — research on distilling game teams (Rockstar, miHoYo, Tencent, plus a broad 3A / Chinese / indie sweep) into AI "advisor skills".
   - `digests/` — per-run digests grouped by distillation-method vs per-team source material.
+- `zhihu-research/` — 知乎游戏开发干货文章检索 (2020–2026, 渲染/AI 优先, Top 100).
+  - `ZHIHU_GAME_DEV_TOP100.md` — curated index (96 篇, grouped by 渲染/AI/引擎/性能/学习路线).
+  - `top100.json` — selected structured data (title/url/votes/year/tag).
+  - `results.json` — full 231-candidate extraction (dates + 赞同数).
+  - `README.md` — method (search-engine enumeration + full-text extraction, since Zhihu's own API is login-walled).
 
 ## Purpose
 

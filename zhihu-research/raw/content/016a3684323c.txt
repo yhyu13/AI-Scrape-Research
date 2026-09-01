@@ -1,0 +1,100 @@
+# 理解前向渲染与延迟渲染
+## 一、序
+[steam](https://zhida.zhihu.com/search?content_id=250572703&content_type=Article&match_order=1&q=steam&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMTYsInEiOiJzdGVhbSIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjI1MDU3MjcwMywiY29udGVudF90eXBlIjoiQXJ0aWNsZSIsIm1hdGNoX29yZGVyIjoxLCJ6
+
+...
+
+[巫师三](https://zhida.zhihu.com/search?content_id=250572703&content_type=Article&match_order=1&q=%E5%B7%AB%E5%B8%88%E4%B8%89&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMTYsInEiOiLlt6vluIjkuIkiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNTA1NzI3MDMsImNvbnRlbnRfdHlwZSI6IkFydGljbGUi
+
+...
+
+## 二、前向渲染（Forward Rendering）
+[伪代码](https://zhida.zhihu.com/search?content_id=250572703&content_type=Article&match_order=1&q=%E4%BC%AA%E4%BB%A3%E7%A0%81&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMTYsInEiOiLkvKrku6PnoIEiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNTA1NzI3MDMsImNvbnRlbn
+
+...
+
+[定向光](https://zhida.zhihu.com/search?content_id=250572703&content_type=Article&match_order=1&q=%E5%AE%9A%E5%90%91%E5%85%89&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMTYsInEiOiLlrprlkJHlhYkiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNTA1NzI3MDMsImNvbnRlbn
+
+...
+
+[计算机硬件](https://zhida.zhihu.com/search?content_id=250572703&content_type=Article&match_order=1&q=%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A1%AC%E4%BB%B6&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMTYsInEiOiLorqHnrpfmnLrnoazku7YiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2
+
+...
+
+[Fox引擎](https://zhida.zhihu.com/search?content_id=250572703&content_type=Article&match_order=1&q=Fox%E5%BC%95%E6%93%8E&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMTYsInEiOiJGb3jlvJXmk44iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNTA1NzI3MDMsImNvbnRlbnRfdH
+
+...
+
+### 前向渲染劣势：
+[overDraw](https://zhida.zhihu.com/search?content_id=250572703&content_type=Article&match_order=1&q=overDraw&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMTYsInEiOiJvdmVyRHJhdyIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjI1MDU3MjcwMywiY29udGVudF90eXBlIjoiQXJ0aWNsZSIsIm1hdGNoX2
+
+...
+
+## 三、延迟渲染（Deferred Rendering）
+SIGGRAPH](https://zhida.zhihu.com/search?content_id=250572703&content_type=Article&match_order=1&q=ACM+SIGGRAPH&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMTYsInEiOiJBQ00gU0lHR1JBUEgiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNTA1NzI3MDMsImNvbnRlbnRfdHlw
+
+...
+
+[3A游戏](https://zhida.zhihu.com/search?content_id=250572703&content_type=Article&match_order=1&q=3A%E6%B8%B8%E6%88%8F&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMTYsInEiOiIzQea4uOaIjyIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjI1MDU3MjcwMywiY29udGVudF90eXB
+
+...
+
+[帧率](https://zhida.zhihu.com/search?content_id=250572703&content_type=Article&match_order=1&q=%E5%B8%A7%E7%8E%87&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMTYsInEiOiLluKfnjociLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNTA1NzI3MDMsImNvbnRlbnRfdHlwZSI6IkF
+
+...
+
+[缓冲区](https://zhida.zhihu.com/search?content_id=250572703&content_type=Article&match_order=1&q=%E7%BC%93%E5%86%B2%E5%8C%BA&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMTYsInEiOiLnvJPlhrLljLoiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNTA1NzI3MDMsImNvbnRlb
+
+...
+
+[MRT](https://zhida.zhihu.com/search?content_id=250572703&content_type=Article&match_order=1&q=MRT&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMTYsInEiOiJNUlQiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNTA1NzI3MDMsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRja
+
+...
+
+[法线贴图](https://zhida.zhihu.com/search?content_id=250572703&content_type=Article&match_order=1&q=%E6%B3%95%E7%BA%BF%E8%B4%B4%E5%9B%BE&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMTYsInEiOiLms5Xnur_otLTlm74iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNTA1NzI
+
+...
+
+## 尾
+[游戏引擎](https://zhida.zhihu.com/search?content_id=250572703&content_type=Article&match_order=1&q=%E6%B8%B8%E6%88%8F%E5%BC%95%E6%93%8E&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMTYsInEiOiLmuLjmiI_lvJXmk44iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNTA1NzI3MDMsImNvbnRlbnRfdHlwZSI6
+
+...
+
+[G-buffer](https://zhida.zhihu.com/search?content_id=250572703&content_type=Article&match_order=1&q=G-buffer&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMTYsInEiOiJHLWJ1ZmZlciIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjI1MDU3MjcwMywiY29udGVudF90eXBlIjoiQXJ0aWNsZSIsIm1hdGNoX29yZGVy
+
+...
+
+[](https://zhuanlan.zhihu.com/p/553907076)
+[](https://zhuanlan.zhihu.com/p/28489928)
+原文：
+[](https://link.zhihu.com/?target=https%3A//blog.csdn.net/Mapmost/article/details/137961318)
+发布于 2024-11-19 15:02・广东
+游戏引擎
+延迟渲染
+计算机图形学
+​ 赞同 72 ​ ​ 1 条评论 ​ 214 ​ 5
+​ 分享
+​ 申请转载 ​
+​
+暂无评论
+关于作者
+jiannanya
+jiannanya
+thoughts && engineering
+回答 文章 关注者
+​ 关注他 ​ 发私信
+打开知乎App
+在「我的页」右上角打开扫一扫
+其他扫码方式：微信
+下载知乎App
+无障碍模式
+验证码登录
+密码登录
+开通机构号
+获取短信验证码
+忘记密码
+登录/注册
+其他方式登录
+未注册手机验证后自动登录，注册即代表同意 [《知乎协议》](https://www.zhihu.com/term/zhihu-terms) [《隐私保护指引》](https://www.zhihu.com/term/privacy)
+扫码下载知乎 App
+关闭二维码

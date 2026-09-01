@@ -1,0 +1,46 @@
+# 100刀预算，从0到具有深度游戏性--使用AI零代码开发一个模拟策略类游戏
+## TL,DR
+GPU](https://zhida.zhihu.com/search?content_id=275566134&content_type=Article&match_order=1&q=Scaling+Up%EF%BC%9A%E4%B8%80%E4%BA%BF%E5%BC%A0+GPU&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NTAsInEiOiJTY2FsaW5nIFVw77ya5LiA5Lq_5bygIEdQVSIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQi
+
+...
+
+## 游戏案例展示
+[现金流](https://zhida.zhihu.com/search?content_id=275566134&content_type=Article&match_order=1&q=%E7%8E%B0%E9%87%91%E6%B5%81&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NTAsInEiOiLnjrDph5HmtYEiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzU1NjYxMzQsImNvbnRlbnRfdHlwZSI6IkFydGljb
+
+...
+
+[科技树](https://zhida.zhihu.com/search?content_id=275566134&content_type=Article&match_order=1&q=%E7%A7%91%E6%8A%80%E6%A0%91&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NTAsInEiOiLnp5HmioDmoJEiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzU1NjYxMzQsImNvbnRlbnRfdHlwZSI6IkFydGljb
+GUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.Ka99DERzLeuvLTdgaYZ3GTFJ6NMDPp_9dzmWLJL7nXc&zhida_source=entity) 与长期目标 | 沿架构、注意力、
+[损失函数](https://zhida.zhihu.com/search?content_id=275566134&content_type=Article&match_order=1&q=%E6%8D%9F%E5%A4%B1%E5%87%BD%E6%95%B0&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NTAsInEiOiLmjZ_lpLHlh73mlbAiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzU1NjYxMzQsImNvbnRlbnRfdHl
+
+...
+
+## 游戏具体实现过程
+### 1.创建harness， 和安装环境
+```
+-  [持久化](https://zhida.zhihu.com/search?content_id=275566134&content_type=Article&match_order=1&q=%E6%8C%81%E4%B9%85%E5%8C%96&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NTAsInEiOiLmjIHkuYXljJYiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzU1NjYxMzQsImNvbn
+```
+
+...
+
+### 2.游戏核心设计玩法文档和 [软件架构](https://zhida.zhihu.com/search?content_id=275566134&content_type=Article&match_order=1&q=%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84&zd_token=eyJhbGciOiJIUz
+这一步是最重要的，如果玩法和架构发生改变，在后续的开发中会出现很多跨系统和模块的修改， AI 往往在复杂的上下文中绕圈。
+这一阶段应该包括量纲设计和基本的数值曲线设置。这一块算我开发中踩得的一个坑。
+例子之一，我原本设计的时候是一个月一回合，我后来觉得改成每周一回合会更好。 但是以月为单位进行的计算和各种逻辑已经写入了每个游戏玩法系统。因为我们是纯 [vibing coding](https://zhida.zhihu.com/search?content_id=275566134&content_type=Article&match
+这里还要提个细节， 设计文档不需要写的太细。 我们只需要简要的提出，有什么玩法，玩法是什么。 具体的细节应该是在代码里面，和 [数值表](https://zhida.zhihu.com/search?content_id=275566134&content_type=Article&match_order=2&q=%E6%95%B0%E5
+关于技术选型，本文使用的godot。 使用AI开发，应该选择网上生态最丰富，教程最多，最通用的框架。 这样AI 开发起来才能比较熟练，不出错。AI出错少是加速开发的要义。 同时我们应该使用的编译和调试工具应该返回更多信息，更多更结构化的错误，这样方便AI自己进行所有debug。 很多用AI 开发的时间浪费在了debug上。 如果你有一个好
+
+...
+
+### **未来方向**
+[自走棋](https://zhida.zhihu.com/search?content_id=275566134&content_type=Article&match_order=1&q=%E8%87%AA%E8%B5%B0%E6%A3%8B&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NTAsInEiOiLoh6rotbDmo4siLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzU1NjYxMzQsImNvbnRlbnRfdHlwZSI6IkFydGl
+
+...
+
+## 开发过程中的小TIPS，和实际体验
+coding](https://zhida.zhihu.com/search?content_id=275566134&content_type=Article&match_order=1&q=vibe+coding&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NTAsInEiOiJ2aWJlIGNvZGluZyIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjI3NTU2NjEzNCwiY29udGVudF90eXBlIjoiQXJ0aWNs
+
+...
+
+我使用中文进行开发，因为中文读起来更快，使用AI开发的过程中人类的
+[I/O](https://zhida.zhihu.com/search?content_id=275566134&content_type=Article&match_order=1&q=I%2FO&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NTAsInEiOiJJL08iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzU1NjYxMzQsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRl

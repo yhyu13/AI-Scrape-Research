@@ -1,0 +1,66 @@
+{
+  "category": "render",
+  "query": "site:zhihu.com 体积云 大气散射 游戏渲染",
+  "items": [
+    {
+      "url": "https://zhuanlan.zhihu.com/p/638473854",
+      "title": "寒霜引擎中的体积云渲染",
+      "description": "积云渲染, 渲染云与大气共享同一套渲,照明大概分为Transmitance(透射),Ambient(环境光),Sun Scattering(定向光散射),Cloud Self Shadow(自阴影),Phase Function",
+      "position": 1
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/501039307",
+      "title": "体积云效果的实现，游戏世界的云合雾集",
+      "description": "积云的渲染流程如下: Editor模式下利用笔刷工具绘制CloudMap或FlowMap(如有需要),并保存到2D纹理中以供运行时使用,这一部分比较简单。",
+      "position": 2
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/696270308",
+      "title": "Shader魔法学笔记.RayMarching体积云URP实现.下",
+      "description": "渲染体积云上述的部分是相对比较完善的参与介质(Participating Media)计算模型,虽然 ・ 参与介质的计算模型可以渲染很多不同的对象・ 称为体积渲染。",
+      "position": 3
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/503274042",
+      "title": "小白也能看懂的Ray March体积云",
+      "description": "体积云是现在很多游戏大作中必备的体积云渲染方式，比如地平线系列、大表哥二，都 ... 大气光线散射. 实现大气光线散射需要采用LightMarch技术; LightMarch原理 ...",
+      "position": 4
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/525326786",
+      "title": "如何在手机上做出了主机级别的天气系统",
+      "description": "为了渲染出大气散射效果,我们一般需要在视点以光线行进计算每个采样点所接受的散射,然后计算它们的积。",
+      "position": 5
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/645281439",
+      "title": "虚幻引擎体积云系统剖析（上）",
+      "description": "积云渲染的限制, 积云渲染的思路和正确开发路线・ 使用逐采样大气光透射・ 染生成的Transmitt ・ 而通过采样来自大气渲染过程产生的体积云阴影图来替代。",
+      "position": 6
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/2045905083553128461",
+      "title": "高性能物理天空+小众宝藏极速体积云实现：天空篇",
+      "description": "整个大气渲染，其实就是在计算光从大气里的A点到B点还剩多少比例的问题。由于这个量只依赖于两个量，所以可以预计算成一张二维查找表，也就是这里的透射率 ...",
+      "position": 7
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/390843345",
+      "title": "UE4/5天空大气体积云系统踩坑记录",
+      "description": "这个自动计算的原理是只渲染大气(或者自定义天空盒)+体积云,然后用作skylight的cubemap。为了节约性能会做分帧处理。 因为系统自动计算了大气散射产生的 ...",
+      "position": 8
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/560620141",
+      "title": "【学习笔记】UE4体积云源码",
+      "description": "2. 体积云渲染实现逻辑. 1）变量初始化 ... LightIlluminanceFinal数据对应的是光源颜色，而这个数据也是来自于上面相对应的光源（或大气散射）数据。",
+      "position": 9
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/638440336",
+      "title": "《地平线：零之曙光》的体积云景实现",
+      "description": "体积渲染需要Raymarching，这个过程就像下面这幅图一样，沿着摄像机发射射线，按照一定的步幅前进，每前进到一个新的采样点就累加光线到该点的散射贡献。试想一下当步进至 ...",
+      "position": 10
+    }
+  ]
+}

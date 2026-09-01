@@ -1,0 +1,52 @@
+# GPU CUDA溯源---从“分离渲染”到“统一渲染”之路
+## **1. 背景介绍**
+[显卡](https://zhida.zhihu.com/search?content_id=214012104&content_type=Article&match_order=1&q=%E6%98%BE%E5%8D%A1&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjY5OTUsInEiOiLmmL7ljaEiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMTQwMTIxMDQsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYX
+
+...
+
+[顶点着色器](https://zhida.zhihu.com/search?content_id=214012104&content_type=Article&match_order=1&q=%E9%A1%B6%E7%82%B9%E7%9D%80%E8%89%B2%E5%99%A8&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjY5OTUsInEiOiLpobbngrnnnYDoibLlmagiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMTQwMTIx
+
+...
+
+[纹理单元](https://zhida.zhihu.com/search?content_id=214012104&content_type=Article&match_order=1&q=%E7%BA%B9%E7%90%86%E5%8D%95%E5%85%83&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjY5OTUsInEiOiLnurnnkIbljZXlhYMiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMTQwMTIxMDQsImNvbnRlbn
+
+...
+
+[pipeline](https://zhida.zhihu.com/search?content_id=214012104&content_type=Article&match_order=1&q=pipeline&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjY5OTUsInEiOiJwaXBlbGluZSIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjIxNDAxMjEwNCwiY29udGVudF90eXBlIjoiQXJ0aWNsZSIsIm1hdG
+
+...
+
+### 2. [痛点分析](https://zhida.zhihu.com/search?content_id=214012104&content_type=Article&match_order=1&q=%E7%97%9B%E7%82%B9%E5%88%86%E6%9E%90&zd_token=eyJhbGciOiJIUzI1NiIsInR5c
+这种架构有什么缺点呢？ 原先显卡芯片厂商设计芯片的时候，会将顶点管线做的少一些，像素管线做的多一些，这样的结构和比例是按照当时常见游戏来的。
+这样的考虑就是显卡设计商，游戏厂商在分别做设计的时候就非常纠结，有的游戏厂商设计的游戏3D场景复杂，顶点数量多，需要顶点管线能力强，而另外的游戏厂商更强调后期炫酷的效果，需要像素能力强
+
+...
+
+### **3. 统一渲染架构与 [通用计算](https://zhida.zhihu.com/search?content_id=214012104&content_type=Article&match_order=1&q=%E9%80%9A%E7%94%A8%E8%AE%A1%E7%AE%97&zd_token=eyJhbGciOiJIUzI
+当微软DirectX 10发布之后，GPU迎来了史上第一次重大变革，而这次变革的推动者不再是NVIDIA或ATI，而是 [微软公司](https://zhida.zhihu.com/search?content_id=214012104&content_type=Article&match_order=1&q=%E5%BE%AE%E8%B
+微软公司认为，传统的分离设计过于僵化，无法让所有的游戏都能够以最高效率运行。这一点应该不难理解，因为任何一个3D渲染画面，其顶点指令与像素指令的比例都是不相同的，但GPU中顶点单元与 [像素单元](https://zhida.zhihu.com/search?content_id=214012104&content_type=Articl
+为此，微软在设计Xbox360游戏机的时候，就提出统一渲染架构的概念，所谓统一渲染，即GPU中不再有单独的顶端渲染单元和像素渲染单元，而是由一个通用的 [渲染单元](https://zhida.zhihu.com/search?content_id=214012104&content_type=Article&match_order=3&
+对于这套设计，NVIDIA起初是比较抗拒，它认为传统的分离设计在硬件方面更加高效，但最后看到大势所趋、并且也意识到 [统一渲染架构](https://zhida.zhihu.com/search?content_id=214012104&content_type=Article&match_order=6&q=%E7%BB%9F%E4%B
+**统一渲染架构固然是微软为提升硬件效率所提出，但它进一步提升了GPU内部 [运算单元](https://zhida.zhihu.com/search?content_id=214012104&content_type=Article&match_order=1&q=%E8%BF%90%E7%AE%97%E5%8D%95%E5%85%83
+
+...
+
+### 4. Nvidia G80
+[标量化](https://zhida.zhihu.com/search?content_id=214012104&content_type=Article&match_order=1&q=%E6%A0%87%E9%87%8F%E5%8C%96&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjY5OTUsInEiOiLmoIfph4_ljJYiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMTQwMTIxMDQsImNvbnRlbnRfdHlwZSI6Ik
+
+...
+
+[矢量操作](https://zhida.zhihu.com/search?content_id=214012104&content_type=Article&match_order=1&q=%E7%9F%A2%E9%87%8F%E6%93%8D%E4%BD%9C&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjY5OTUsInEiOiLnn6Lph4_mk43kvZwiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMTQwMTIxMDQsImNvbnRl
+
+...
+
+[矢量运算](https://zhida.zhihu.com/search?content_id=214012104&content_type=Article&match_order=1&q=%E7%9F%A2%E9%87%8F%E8%BF%90%E7%AE%97&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjY5OTUsInEiOiLnn6Lph4_ov5DnrpciLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMTQwMTIxMDQsImNvbnRl
+
+...
+
+[编译器](https://zhida.zhihu.com/search?content_id=214012104&content_type=Article&match_order=1&q=%E7%BC%96%E8%AF%91%E5%99%A8&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjY5OTUsInEiOiLnvJbor5HlmagiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMTQwMTIxMDQsImNvbnRlbnRfdHlwZSI6Ik
+
+...
+
+### 5. Cuda的诞生
+[计算架构](https://zhida.zhihu.com/search?content_id=214012104&content_type=Article&match_order=1&q=%E8%AE%A1%E7%AE%97%E6%9E%B6%E6%9E%84&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjY5OTUsInEiOiLorqHnrpfmnrbmnoQiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMTQwMTIxMDQsImNvbnRlbnR

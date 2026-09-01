@@ -1,0 +1,56 @@
+# 基于机器学习的人工智能在电子游戏中的应用研究（论文素材）
+graphics, but also paid attention to the inner performance, game play, interactive elements and other aspects of the game. As an important part of game content, game AI plays the role of communicating with players, and has been paid attention by game developers since the emergence of game AI.
+
+...
+
+jMwNjUsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.cdSbBy3Z4ezveXtPHJD7PArxKRFVwh3mj8fmb_W_lIc&zhida_source=entity) 。4 游戏人工智能和人们在日常生活中接触到的人工智能有很大的区别，电子游戏和现实生活之间也有根本的区别。
+
+...
+
+该项目得到了广泛而深入的讨论和研究。一些工程师在GitHub上发布了自己的项目，供所有开发者下载，让更多对机器学习开发感兴趣的游戏开发者可以通过项目发布者的指导来训练自己的游戏AI。5 目前，在流行的Dota2游戏中，大部分的敌意是通过结合多种
+[算法](https://zhida.zhihu.com/search?content_id=206563065&content_type=Article&match_order=2&q=%E7%AE%97%E6%B3%95&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NDgsInEiOiLnrpfms5UiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMDY1NjMwNjUsImNvbnRlbnRfdHlwZSI6I
+
+...
+
+[阿尔法围棋](https://zhida.zhihu.com/search?content_id=206563065&content_type=Article&match_order=1&q=%E9%98%BF%E5%B0%94%E6%B3%95%E5%9B%B4%E6%A3%8B&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NDgsInEiOiLpmL_lsJTms5Xlm7Tmo4siLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW5
+
+...
+
+[游戏发展](https://zhida.zhihu.com/search?content_id=206563065&content_type=Article&match_order=1&q=%E6%B8%B8%E6%88%8F%E5%8F%91%E5%B1%95&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NDgsInEiOiLmuLjmiI_lj5HlsZUiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMDY1N
+
+...
+
+[国际象棋](https://zhida.zhihu.com/search?content_id=206563065&content_type=Article&match_order=1&q=%E5%9B%BD%E9%99%85%E8%B1%A1%E6%A3%8B&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NDgsInEiOiLlm73pmYXosaHmo4siLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMDY1N
+
+...
+
+到了20世纪70年代，单人游戏进入了人们的视线，能够进行智能操作的NPC极为重要。例如，流行的游戏 "
+[创世纪](https://zhida.zhihu.com/search?content_id=206563065&content_type=Article&match_order=1&q=%E5%88%9B%E4%B8%96%E7%BA%AA&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NDgsInEiOiLliJvkuJbnuqoiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMDY1NjMwNjUsImNvbnR
+
+...
+
+[网络结构](https://zhida.zhihu.com/search?content_id=206563065&content_type=Article&match_order=1&q=%E7%BD%91%E7%BB%9C%E7%BB%93%E6%9E%84&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NDgsInEiOiLnvZHnu5znu5PmnoQiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMDY1N
+
+...
+
+[网络层](https://zhida.zhihu.com/search?content_id=206563065&content_type=Article&match_order=1&q=%E7%BD%91%E7%BB%9C%E5%B1%82&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NDgsInEiOiLnvZHnu5zlsYIiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMDY1NjMwNjUsImNvbnR
+
+...
+
+强化学习可以被认为是一种顺序决策学习的形式，通常与控制机器人有关，但它在各种领域的应用非常普遍。23
+
+...
+
+[程序接口](https://zhida.zhihu.com/search?content_id=206563065&content_type=Article&match_order=1&q=%E7%A8%8B%E5%BA%8F%E6%8E%A5%E5%8F%A3&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NDgsInEiOiLnqIvluo_mjqXlj6MiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMDY1N
+
+...
+
+lbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.166iilELY5X-xyWXUdxSoUbr-UoDJgc_LB0GQoDvGh0&zhida_source=entity) 。
+
+...
+
+[游戏美术](https://zhida.zhihu.com/search?content_id=206563065&content_type=Article&match_order=1&q=%E6%B8%B8%E6%88%8F%E7%BE%8E%E6%9C%AF&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NDgsInEiOiLmuLjmiI_nvo7mnK8iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMDY1N
+
+...
+
+jMwNjUsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9._XkmHefFx4GFSytWWJkiIB02MCgtEmeQhph920GlEnU&zhida_source=entity) ，物资变得极其匮乏，工业生产也变得非常困难。

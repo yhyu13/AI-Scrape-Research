@@ -1,0 +1,76 @@
+# UE5虚幻引擎学习笔记 - 视频渲染
+## **页头**
+```
+> 影片渲染序列 [Movie Render Queue](https://zhida.zhihu.com/search?content_id=242452873&content_type=Article&match_order=1&q=Movie+Render+Queue&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMjMsInEiOiJNb3ZpZSBSZW5kZXIgUXVldWUiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNDI0NT
+```
+
+...
+
+### **渲染设置**
+[纹理流送](https://zhida.zhihu.com/search?content_id=242452873&content_type=Article&match_order=1&q=%E7%BA%B9%E7%90%86%E6%B5%81%E9%80%81&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMjMsInEiOiLnurnnkIbmtYHpgIEiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNDI0NTI4NzMsImNvbnRlbnRfd
+
+...
+
+### **抗锯齿**
+[采样不足](https://zhida.zhihu.com/search?content_id=242452873&content_type=Article&match_order=1&q=%E9%87%87%E6%A0%B7%E4%B8%8D%E8%B6%B3&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMjMsInEiOiLph4fmoLfkuI3otrMiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNDI0NTI4NzMsImNvbnRlbnRfdH
+
+...
+
+[运动模糊](https://zhida.zhihu.com/search?content_id=242452873&content_type=Article&match_order=1&q=%E8%BF%90%E5%8A%A8%E6%A8%A1%E7%B3%8A&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMjMsInEiOiLov5DliqjmqKHns4oiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNDI0NTI4NzMsImNvbnRlbnRfdH
+
+...
+
+[粒子](https://zhida.zhihu.com/search?content_id=242452873&content_type=Article&match_order=1&q=%E7%B2%92%E5%AD%90&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMjMsInEiOiLnspLlrZAiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNDI0NTI4NzMsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF
+
+...
+
+### **抗锯齿渲染测试**
+[采样值](https://zhida.zhihu.com/search?content_id=242452873&content_type=Article&match_order=1&q=%E9%87%87%E6%A0%B7%E5%80%BC&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMjMsInEiOiLph4fmoLflgLwiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNDI0NTI4NzMsImNvbnRlbnRfdHlwZSI6IkFy
+
+...
+
+## **【SEQ通道渲染】**
+### **【SEQ渲染深度通道序列】**
+[线性图](https://zhida.zhihu.com/search?content_id=242452873&content_type=Article&match_order=1&q=%E7%BA%BF%E6%80%A7%E5%9B%BE&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMjMsInEiOiLnur_mgKflm74iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNDI0NTI4NzMsImNvbnRlbnRfdHlwZS
+
+...
+
+[深度图](https://zhida.zhihu.com/search?content_id=242452873&content_type=Article&match_order=1&q=%E6%B7%B1%E5%BA%A6%E5%9B%BE&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMjMsInEiOiLmt7Hluqblm74iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNDI0NTI4NzMsImNvbnRlbnRfdHlwZS
+
+...
+
+[深度映射](https://zhida.zhihu.com/search?content_id=242452873&content_type=Article&match_order=1&q=%E6%B7%B1%E5%BA%A6%E6%98%A0%E5%B0%84&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMjMsInEiOiLmt7HluqbmmKDlsIQiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNDI0NTI4NzMsImNv
+
+...
+
+[相机光圈](https://zhida.zhihu.com/search?content_id=242452873&content_type=Article&match_order=1&q=%E7%9B%B8%E6%9C%BA%E5%85%89%E5%9C%88&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMjMsInEiOiLnm7jmnLrlhYnlnIgiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNDI0NTI4NzMsImNv
+
+...
+
+## **【MRQ通道渲染】**
+### **输出为PNG**
+[不透明度](https://zhida.zhihu.com/search?content_id=242452873&content_type=Article&match_order=1&q=%E4%B8%8D%E9%80%8F%E6%98%8E%E5%BA%A6&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMjMsInEiOiLkuI3pgI_mmI7luqYiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNDI0NTI4NzMsImNvbnRlbnR
+
+...
+
+## **【MRQ渲染场景深度序列】**
+[景深效果](https://zhida.zhihu.com/search?content_id=242452873&content_type=Article&match_order=1&q=%E6%99%AF%E6%B7%B1%E6%95%88%E6%9E%9C&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMjMsInEiOiLmma_mt7HmlYjmnpwiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNDI0NTI4NzMsImNv
+
+...
+
+## **【MRQ渲染模型ID序列】**
+### **2.后处理材质**
+[灰度图](https://zhida.zhihu.com/search?content_id=242452873&content_type=Article&match_order=1&q=%E7%81%B0%E5%BA%A6%E5%9B%BE&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMjMsInEiOiLngbDluqblm74iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNDI0NTI4NzMsImNvbnRlbnRfdHlwZSI6IkFy
+
+...
+
+[容差](https://zhida.zhihu.com/search?content_id=242452873&content_type=Article&match_order=1&q=%E5%AE%B9%E5%B7%AE&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMjMsInEiOiLlrrnlt64iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNDI0NTI4NzMsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYX
+
+...
+
+## **【渲染序列帧合成视频】**
+[ACES](https://zhida.zhihu.com/search?content_id=242452873&content_type=Article&match_order=1&q=ACES&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMjMsInEiOiJBQ0VTIiwiemhpZGFfc291cmNlIjoiZW50aXR5IiwiY29udGVudF9pZCI6MjQyNDUyODczLCJjb250ZW50X3R5cGUiOiJBcnRpY2xlIiwibWF0Y2hfb3JkZX
+
+...
+
+[色彩管理](https://zhida.zhihu.com/search?content_id=242452873&content_type=Article&match_order=1&q=%E8%89%B2%E5%BD%A9%E7%AE%A1%E7%90%86&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMjMsInEiOiLoibLlvannrqHnkIYiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNDI0NTI4NzMsImNvbn

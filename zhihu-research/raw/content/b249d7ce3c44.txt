@@ -1,0 +1,66 @@
+# 3.4 延迟渲染管线介绍
+## 【 [延迟渲染](https://zhida.zhihu.com/search?content_id=174532157&content_type=Article&match_order=1&q=%E5%BB%B6%E8%BF%9F%E6%B8%B2%E6%9F%93&zd_token=eyJhbGciOiJIUzI1NiIsInR5cC
+一句话概括：先不计算光照，最后再一起计算
+
+## 【 [延迟渲染](https://zhida.zhihu.com/search?content_id=174532157&content_type=Article&match_order=1&q=%E5%BB%B6%E8%BF%9F%E6%B8%B2%E6%9F%93&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjY3MTksInEiOiLlu7bov5_muLLmn5MiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxNzQ1MzIxNTcsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.UzZ16Crb6Htzox6ANNOMykmg-f38Qa0gJwOv7AaOx1U&zhida_source=entity) -Deferred Rendering】
+### 1、什么是延迟渲染
+* 主要用来解决大量光照渲染的方案
+* 延迟渲染的实质是：
+  + 先不要做迭代三角形做光照计算，而是先找出来你能看到的所有像素，再去迭代光照。
+  + 直接迭代三角形的话，由于大量三角形是看不到的，会造成极大的浪费。
+
+### 2、流程
+* 流程为：待渲染几何体 →
+[顶点着色器](https://zhida.zhihu.com/search?content_id=174532157&content_type=Article&match_order=2&q=%E9%A1%B6%E7%82%B9%E7%9D%80%E8%89%B2%E5%99%A8&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjY3MTksInEiOiLpobbngrnnnYDoibLlmagiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxNzQ1MzIxNTcsImN
+
+...
+
+SI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.leMUPsiU4GgtZLSXlLfJrYQGwzBgyv5jtSS8D0sOAAY&zhida_source=entity) 一次，获取到的待渲染对象的各种几何信息存储到名为G-buffer的缓冲区中，这些缓冲区用来之后进行更复杂的光照计算。
+- 由于有
+[深度测试](https://zhida.zhihu.com/search?content_id=174532157&content_type=Article&match_order=1&q=%E6%B7%B1%E5%BA%A6%E6%B5%8B%E8%AF%95&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjY3MTksInEiOiLmt7HluqbmtYvor5UiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxNzQ1MzIxNTcsImNvbnRlbnRfdHlwZ
+
+...
+
+### 3、一些注意事项
+[后处理](https://zhida.zhihu.com/search?content_id=174532157&content_type=Article&match_order=1&q=%E5%90%8E%E5%A4%84%E7%90%86&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjY3MTksInEiOiLlkI7lpITnkIYiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxNzQ1MzIxNTcsImNvbnRlbnRfdHlwZSI6IkFydGl
+
+...
+
+## 6、PreZ(Zprepass)
+[深度信息](https://zhida.zhihu.com/search?content_id=174532157&content_type=Article&match_order=4&q=%E6%B7%B1%E5%BA%A6%E4%BF%A1%E6%81%AF&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjY3MTksInEiOiLmt7Hluqbkv6Hmga8iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxNzQ1MzIxNTcsImNvb
+
+...
+
+## 六、参考链接
+* [https:// zhuanlan.zhihu.com/p/25 9760974](https://zhuanlan.zhihu.com/p/259760974)
+* [https://www. 3dgep.com/forward-plus/# Forward](https://link.zhihu.com/?target=https%3A//www.3dgep.com/forward-plus/%23Forward)
+* [https:// gamedevelopment.tutsplus.com /articles/forward-rendering-vs-deferred-rendering--gamedev-12342](https://link.zhihu.com/?target=https%3A//gamedevelopment.tutsplus.com/articles/forward-rendering-vs-deferred-rendering--gamedev-12342)
+
+...
+
+## 3、TBR
+### 使用TBR可以减少带宽的原因
+```
++ 对FrameBuffer现在几乎全部的访问在渲染这一块的时候（test，read，write，blend…）都完全在SRAM上解决，只在最后把这一块整体渲染完了才整体搬回DRAM。这种模式就叫做TBR(tile-based-rendering)
++ 也就是说：对于上面图中TBR和系统内存数据传输部分的箭头，读取只发生在需要几何以及纹理信息的时候，写回也只发生在整批绘制画完的时候，具体的绘制都是在On\_Chip Memory上完成的，也就是 **带宽消耗最大的DepthBuffer 和 ColorBuffer的读写都发生在On\_Chip Memory上**
++ TBR和IMR的对比如下图
+```
+
+...
+
+### 实际上TBR的实现策略
+[光栅化](https://zhida.zhihu.com/search?content_id=174532157&content_type=Article&match_order=4&q=%E5%85%89%E6%A0%85%E5%8C%96&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjY3MTksInEiOiLlhYnmoIXljJYiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxNzQ1MzIxNTcsImNvbnRlbnRfdHlwZSI6IkFy
+
+...
+
+## 4、TBDR
+### 什么是TBDR
+[专利](https://zhida.zhihu.com/search?content_id=174532157&content_type=Article&match_order=1&q=%E4%B8%93%E5%88%A9&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjY3MTksInEiOiLkuJPliKkiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxNzQ1MzIxNTcsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF
+
+...
+
+## 6、参考资料：
+[https:// zhuanlan.zhihu.com/p/25 9760974](https://zhuanlan.zhihu.com/p/259760974)
+[https:// zhuanlan.zhihu.com/p/11 2120206](https://zhuanlan.zhihu.com/p/112120206)
+[https:// gameinstitute.qq.com/co mmunity/detail/123220](https://link.zhihu.com/?target=https%3A//gameinstitute.qq.com/community/detail/123220)
+编辑于 2021-09-06 22:24

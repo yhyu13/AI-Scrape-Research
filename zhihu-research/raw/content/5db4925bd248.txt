@@ -1,0 +1,71 @@
+ZhiHu logo
+[](https://www.zhihu.com)
+[关注](https://www.zhihu.com/signin?next=%2Ffollow) [推荐](https://www.zhihu.com/signin?next=%2F) [热榜](https://www.zhihu.com/signin?next=%2Fhot) [专栏](https://www.zhihu.com/signin?next=%2Fcolumn-square) [圈子](https://www.zhihu.com/signin?next=%2Fring-feeds) [AI Works Beta](https://www.zhihu.com/project-square) [故事](https://www.zhihu.com/fiore/h5/vip-web)
+
+...
+
+# [3D游戏开发实践] Cocos Cyberpunk 源码解读 - 延迟渲染从入门到实践
+本系列文章将从各个方面对源码进行解读，提升大家的学习效率。希望能够帮助大家在 3D 游戏开发的路上更进一步。
+工程源码免费下载页面:
+[](https://link.zhihu.com/?target=https%3A//store.cocos.com/app/detail/4543)
+
+...
+
+## **主要内容**
+[开源项目](https://zhida.zhihu.com/search?content_id=225520245&content_type=Article&match_order=1&q=%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjY3MTksInEiOiLlvIDmupDpobnnm64iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMjU1MjAyNDUsImNvbnRlbnRfd
+
+...
+
+## **参与环节**
+[工作边界](https://zhida.zhihu.com/search?content_id=225520245&content_type=Article&match_order=2&q=%E5%B7%A5%E4%BD%9C%E8%BE%B9%E7%95%8C&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjY3MTksInEiOiLlt6XkvZzovrnnlYwiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMjU1MjAyNDUsImNvbnRlbnRfd
+
+...
+
+[场景渲染](https://zhida.zhihu.com/search?content_id=225520245&content_type=Article&match_order=1&q=%E5%9C%BA%E6%99%AF%E6%B8%B2%E6%9F%93&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjY3MTksInEiOiLlnLrmma_muLLmn5MiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMjU1MjAyNDUsImNvbnRlbnRfd
+
+...
+
+## **延迟渲染浅析**
+### **只需要两步**
+[法线信息](https://zhida.zhihu.com/search?content_id=225520245&content_type=Article&match_order=1&q=%E6%B3%95%E7%BA%BF%E4%BF%A1%E6%81%AF&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjY3MTksInEiOiLms5Xnur_kv6Hmga8iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMjU1MjAyNDUsImNvbnRlbnRf
+
+...
+
+### **GBuffer**
+[几何体](https://zhida.zhihu.com/search?content_id=225520245&content_type=Article&match_order=2&q=%E5%87%A0%E4%BD%95%E4%BD%93&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjY3MTksInEiOiLlh6DkvZXkvZMiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMjU1MjAyNDUsImNvbnRlbnRfdHlwZSI6IkFy
+
+...
+
+光照计算是 3D 图形渲染的核心问题，大部分图形渲染的研究，都是围绕着光照计算进行的，无法用一两个段落就讲明白。
+但如果只是为了让大家更好地理解 GBuffer，只需要了解概念就行。
+不管是 **Blinn-Phong** ， 还是 **PBR** ，都遵守最基本的
+[光照公式](https://zhida.zhihu.com/search?content_id=225520245&content_type=Article&match_order=1&q=%E5%85%89%E7%85%A7%E5%85%AC%E5%BC%8F&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjY3MTksInEiOiLlhYnnhaflhazlvI8iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMjU1MjAyNDUsImNvbnRlbn
+
+...
+
+[向量](https://zhida.zhihu.com/search?content_id=225520245&content_type=Article&match_order=1&q=%E5%90%91%E9%87%8F&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjY3MTksInEiOiLlkJHph48iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMjU1MjAyNDUsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYX
+
+...
+
+## **GPU 参数与性能瓶颈**
+### **GPU 硬件参数**
+[通用计算](https://zhida.zhihu.com/search?content_id=225520245&content_type=Article&match_order=1&q=%E9%80%9A%E7%94%A8%E8%AE%A1%E7%AE%97&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjY3MTksInEiOiLpgJrnlKjorqHnrpciLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMjU1MjAyNDUsImNvbnRlb
+
+...
+
+## **兼容性**
+[钉子户](https://zhida.zhihu.com/search?content_id=225520245&content_type=Article&match_order=1&q=%E9%92%89%E5%AD%90%E6%88%B7&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjY3MTksInEiOiLpkonlrZDmiLciLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMjU1MjAyNDUsImNvbnRlbnRfdHlwZSI6IkFydGlj
+
+...
+
+## **写在最后**
+Cocos Cyberpunk 是 Cocos 引擎官方团队以展示引擎重度 3D 游戏制作能力，提升社区学习动力而推出的完整开源 TPS 3D游戏，支持 Web, IOS, Android 多端发布。
+本系列文章将从各个方面对源码进行解读，提升大家的学习效率。希望能够帮助大家在 3D 游戏开发的路上更进一步。
+工程源码免费下载页面:
+[](https://link.zhihu.com/?target=https%3A//store.cocos.com/app/detail/4543)
+编辑于 2023-03-30 22:48・四川
+延迟渲染
+Cocos Creator
+3D游戏开发
+​ 赞同 10 ​ ​ 2 条评论 ​ 15 ​ 2
+​ 分享

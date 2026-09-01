@@ -1,0 +1,66 @@
+{
+  "category": "ai",
+  "query": "site:zhihu.com AI 生成 游戏开发",
+  "items": [
+    {
+      "url": "https://zhuanlan.zhihu.com/p/27646912955",
+      "title": "AI三小时做的小游戏，9天赚12万！马斯克：AI游戏前景无限",
+      "description": "一个人，只用3个小时，完全靠AI开发游戏，9天时间就赚了17360美元（折合人民币12.64万）。 就是这样一个飞行模拟游戏，最近引来上千万人围观热议。",
+      "position": 1
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/2010309328993801426",
+      "title": "AI 如何革掉自己的命—— 游戏引擎开发视角下的 ...",
+      "description": "游戏开发中 AI 渗透的困难和效率加速的不对称\n\n## 结语与展望\n### 小型游戏（短剧模式）：UGC 的全面 AI 化，门槛彻底消融\nAI 将游戏开发全链路彻底封装为黑盒的时代终会到来，但当前我们正处于明确的过渡期。\n\n### 大型游戏（电影模式）：工业化流程重构，核心竞争力升级\nAI 将会给大型项目带来快速迭代与试错能力，开发商将以更低的时间和[资金成本](https://zhida.zhihu.com/search?content_id=270662102&content_type=Article&match_order=1&q=%E8%B5%84%E9%87%91%E6%88%90%E6%9C%AC&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODczMjExNjMsInEiOiLotYTph5HmiJDmnKwiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzA2NjIxMDIsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.Vmm1XQy0Xxg7kRggSabIHDHNP_opNh_heY-JFa2W67w&zhida_source=entity)来验证游戏的核心玩法。\n\n拥抱 AI、重构工具链，才能让[游戏开发者](https://zhida.zhihu.com/search?content_id=270662102&content_type=Article&match_order=1&q=%E6%B8%B8%E6%88%8F%E5%BC%80%E5%8F%91%E8%80%85&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODczMjExNjMsInEiOiLmuLjmiI_lvIDlj5HogIUiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzA2NjIxMDIsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.L6VggeB8aIiNAfK29tdyoEjg6hNZ_VHUzOdlSwfCUJM&zhida_source=entity)在下一个时代继续讲好自己的故事（PS：这一句是 [Claude](https://zhida.zhihu.com/search?content_id=270662102&content_type=Article&match_order=1&q=Claude&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODczMjExNjMsInEiOiJDbGF1ZGUiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzA2NjIxMDIsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.AyLImMrj5yJeQYBEMEh4cLo8725e7njKpOtVsKnO5jE&zhida_source=entity) 在审稿的时候要求加上的）。",
+      "position": 2
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/631952598",
+      "title": "AIGC技术经验分享：10小时制作一款游戏",
+      "description": "笔者及伙伴曾在10个小时内，使用各种AIGC的技术，成功制作了一款游戏。在这款游戏中，我们使用了动作捕捉、AI绘画、AI音乐、AI配音和chatgpt等多种AI技术。",
+      "position": 3
+    },
+    {
+      "url": "https://www.zhihu.com/question/1981750936163611585",
+      "title": "做独立游戏开发有什么好的AI工具推荐？",
+      "description": "Rosebud AI：这个就比较猛了，算是个全能型选手。你给它一段文字描述，它能直接给你生成游戏代码、2D/3D模型和动画，甚至搞出个能玩的完整原型。特别 ...",
+      "position": 4
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/1997075008695051275",
+      "title": "全民AI 时代，一句话生成游戏！无需安装、完全免费！",
+      "description": "![全民 AI 时代，一句话生成游戏！无需安装、完全免费！](https://pic1.zhimg.com/v2-393cb344628403ecfcda97710f122d07_720w.jpg?source=172ae18b)\n\n✨ 创作游戏\n\nQ: 我可以商用生成的游戏吗？\n\n**一句话生成游戏，让创意触手可及！**\n\n[AI游戏工坊](https://zhida.zhihu.com/search?content_id=269337280&content_type=Article&match_order=1&q=AI%E6%B8%B8%E6%88%8F%E5%B7%A5%E5%9D%8A&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODY1MjA5NTMsInEiOiJBSea4uOaIj-W3peWdiiIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjI2OTMzNzI4MCwiY29udGVudF90eXBlIjoiQXJ0aWNsZSIsIm1hdGNoX29yZGVyIjoxLCJ6ZF90b2tlbiI6bnVsbH0.0-EpQYJw5qe7q8AhnufqkjxElZEa0fag2nry-XKAb9s&zhida_source=entity)是一款创新的 AI 游戏生成平台，只需用[自然语言描述](https://zhida.zhihu.com/search?content_id=269337280&content_type=Article&match_order=1&q=%E8%87%AA%E7%84%B6%E8%AF%AD%E8%A8%80%E6%8F%8F%E8%BF%B0&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODY1MjA5NTMsInEiOiLoh6rnhLbor63oqIDmj4_ov7AiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNjkzMzcyODAsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.d2WVaUZ_aC651VdB6GDk_M4QOA7bUTwrfF5ehLi9ljA&zhida_source=entity)你想要的游戏，AI 就能在几分钟内为你生成一款可以立即游玩的 [HTML5](https://zhida.zhihu.com/search?content_id=269337280&content_type=Article&match_order=1&q=HTML5&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODY1MjA5NTMsInEiOiJIVE1MNSIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjI2OTMzNzI4MCwiY29udGVudF90eXBlIjoiQXJ0aWNsZSIsIm1hdGNoX29yZGVyIjoxLCJ6ZF90b2tlbiI6bnVsbH0.qtXbosLP98KaDZt7x30RdCSU_dFfVUpipQYVo9uhpqo&zhida_source=entity) 小游戏。\n\n### **🆓 完全免费！**\n💡 **关于本项目**：这是一个个人开发的技术探索项目，旨在研究 AI 在游戏生成领域的应用。\n\n## **✨ 创作游戏**\n### **两种创作入口**\nAI游戏工坊提供了两种便捷的创作方式：\n\n### **🚀 首页快速创作（推荐新手）**\n4. 4. 点击 \"✨ 生成\" 按钮即可开始生成\n\n### **🎯 模型选择**\n可以选择不同的[AI模型](https://zhida.zhihu.com/search?content_id=269337280&content_type=Article&match_order=1&q=AI%E6%A8%A1%E5%9E%8B&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODY1MjA5NTMsInEiOiJBSeaooeWeiyIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjI2OTMzNzI4MCwiY29udGVudF90eXBlIjoiQXJ0aWNsZSIsIm1hdGNoX29yZGVyIjoxLCJ6ZF90b2tlbiI6bnVsbH0.8K_0yqA3BG5J7Vj7DRvfzXdFvF3XXh2OIHUXXDp9nPI&zhida_source=entity)来生成游戏：\n\n## **🎉 开始你的探索之旅！**\n**快去体验 AI 生成游戏的神奇吧！**\n\n只需一句话描述，AI 就能尝试将你的创意变成可运行的小游戏。\n\n_一句话生成游戏，让创意触手可及_\n\n[AI游戏](https://www.zhihu.com/topic/25711748)",
+      "position": 5
+    },
+    {
+      "url": "https://www.zhihu.com/question/637122227/answer/3343279605",
+      "title": "怎么用AI 生成2D 游戏地图和人物精灵？ - 随缘居士的回答",
+      "description": "目前，有很多不同的ai工具和方法，可以用来生成2d游戏地图和人物精灵，比如：. • Stable Diffusion：这是一种基于潜在扩散模型的深度学习文本到图像生成 ...",
+      "position": 6
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/677489614",
+      "title": "一文读懂，AI工具在2D游戏管线中能怎么用",
+      "description": "这次我们深入探讨了AI工具在2D游戏管线中的应用，展示了AI技术如何革新传统游戏开发流程。通过案例研究和工作流分享，我们见证了AI在创建深度图、动态角色 ...",
+      "position": 7
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/2014746439411057592",
+      "title": "真正好玩的AI 原生游戏",
+      "description": "AI 一键生成游戏,代表产品如Rosebud AI,本质上是“vibe coding for games”,也能做出一些用户量。但是平台上的游戏普遍目前质量不高,暂时难以达到一个游戏原",
+      "position": 8
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/2023349367130658772",
+      "title": "AI参与游戏开发的深度分析",
+      "description": "导读本文从当下已经发生的变化出发，逐层深入，探讨AI参与游戏开发后带来的新模式与新方式。全文遵循\"由近及远、由表及里\"的逻辑主线，从现状出发推导 ...",
+      "position": 9
+    },
+    {
+      "url": "https://zhuanlan.zhihu.com/p/1991948691855144534",
+      "title": "微信抖音小游戏商业化之道：AI生成的模型如何从50000面降 ...",
+      "description": "问题来了：现代AI工具的强大，让我们能迅速从概念图得到三维模型。然而，惊喜很快变为惊吓。一个通过AI生成的哥布林小屋模型，导入引擎后，其面数令人咋舌 ...",
+      "position": 10
+    }
+  ]
+}

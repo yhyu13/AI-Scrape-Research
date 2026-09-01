@@ -1,0 +1,25 @@
+# 深度强化学习在游戏中的应用
+## **2. 什么是深度强化学习**
+### **2.1 强化学习基本概念**
+[数学模型](https://zhida.zhihu.com/search?content_id=162681611&content_type=Article&match_order=1&q=%E6%95%B0%E5%AD%A6%E6%A8%A1%E5%9E%8B&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjY1MDIsInEiOiLmlbDlrabmqKHlnosiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxNjI2ODE2MTEsImNvb
+
+...
+
+## **3. 更聪明的Bot和NPC**
+### **3.2 用深度强化学习研发Bot和NPC**
+TEsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.4eNOzRyUvJNQ5SPb-1U03JcuKbsUXlZWQrBCIWELoFo&zhida_source=entity) 和奖赏工程上做出更多的工作。
+
+## **4. 更高效的游戏角色动画**
+### **4.1 游戏中的 [程序化](https://zhida.zhihu.com/search?content_id=162681611&content_type=Article&match_order=1&q=%E7%A8%8B%E5%BA%8F%E5%8C%96&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI
+程序内容生成( [Procedural Content Generation](https://zhida.zhihu.com/search?content_id=162681611&content_type=Article&match_order=1&q=Procedural+Content+Generation&zd_token=ey
+
+...
+
+### **4.2 用深度强化学习 [生成角色](https://zhida.zhihu.com/search?content_id=162681611&content_type=Article&match_order=1&q=%E7%94%9F%E6%88%90%E8%A7%92%E8%89%B2&zd_token=eyJhbGciOiJIUz
+强化学习为运动合成提供了一种可能的思路，即智能体在反复的执行各种技能的动作中进行试错学习，以减少对人力的大量依赖。然而，如果仅仅是让智能体自由探索，可能会产生一些不会影响技能目标但却无意义的动作，例如无关的上身运动、别扭的姿势等。通过结合更真实的 [生物工程学](https://zhida.zhihu.com/search?content
+来自 [伯克利](https://zhida.zhihu.com/search?content_id=162681611&content_type=Article&match_order=1&q=%E4%BC%AF%E5%85%8B%E5%88%A9&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ
+
+...
+
+## **6. 总结**
+[行为树](https://zhida.zhihu.com/search?content_id=162681611&content_type=Article&match_order=2&q=%E8%A1%8C%E4%B8%BA%E6%A0%91&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjY1MDIsInEiOiLooYzkuLrmoJEiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxNjI2ODE2MTEsImNvbnRlbnRfdHlwZSI6IkFydG

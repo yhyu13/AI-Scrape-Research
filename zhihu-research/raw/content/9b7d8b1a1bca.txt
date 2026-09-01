@@ -1,0 +1,460 @@
+[![Image 1](https://zhuanlan.zhihu.com/p/140041799)](javascript:void(0))
+
+![Image 2: ZhiHu logo](https://static.zhihu.com/heifetz/assets/wechat-share-logo.39ea9ecd.png)
+
+[](https://www.zhihu.com/)
+
+[关注](https://www.zhihu.com/signin?next=%2Ffollow)[推荐](https://www.zhihu.com/signin?next=%2F)[热榜](https://www.zhihu.com/signin?next=%2Fhot)[专栏](https://www.zhihu.com/signin?next=%2Fcolumn-square)[圈子](https://www.zhihu.com/signin?next=%2Fring-feeds)[AI Works Beta](https://www.zhihu.com/project-square)[故事](https://www.zhihu.com/fiore/h5/vip-web)
+
+​ 
+
+[直答](https://zhida.zhihu.com/)
+
+切换模式
+
+登录/注册
+
+Shader学习（10）认识第一个shader
+
+首发于[技术美术](https://www.zhihu.com/column/techartist)
+
+切换模式
+
+![Image 3: Shader学习（10）认识第一个shader](https://picx.zhimg.com/v2-11d1a68780777b1d662f29c64b3c2f3f_720w.jpg?source=172ae18b)
+
+# Shader学习（10）认识第一个shader
+
+[![Image 4: 九猫](https://pica.zhimg.com/v2-844cf6f9845063fc7dfef184a51e9867_l.jpg?source=32738c0c&needBackground=1)](https://www.zhihu.com/people/jiu-mao-68)
+
+[九猫](https://www.zhihu.com/people/jiu-mao-68)
+
+[​![Image 5](https://picx.zhimg.com/v2-2ddc5cc683982648f6f123616fb4ec09_l.png?source=32738c0c)](https://www.zhihu.com/question/48510028)
+
+腾讯 员工
+
+[收录于 · Unity&UE4的Shader实现](https://www.zhihu.com/column/c_1337041179620798464)
+
+20 人赞同了该文章
+
+_文中内容主要参考书籍《[unity shader入门精要](https://zhida.zhihu.com/search?content\_id=119252164&content\_type=Article&match\_order=1&q=unity+shader%E5%85%A5%E9%97%A8%E7%B2%BE%E8%A6%81&zd\_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxNzUsInEiOiJ1bml0eSBzaGFkZXLlhaXpl6jnsr7opoEiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTkyNTIxNjQsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.pSu5S7n2nThaI6\_iPTJy\_b8j4zXixTWC8cXECF0GsCg&zhida\_source=entity)》，作者为[冯乐乐](https://zhida.zhihu.com/search?content\_id=119252164&content\_type=Article&match\_order=1&q=%E5%86%AF%E4%B9%90%E4%B9%90&zd\_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxNzUsInEiOiLlhq\_kuZDkuZAiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTkyNTIxNjQsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.KOLEZ\_EM5jHzo2gBQuVsjqkW4Di8DuiyYznIKh4f-lo&zhida\_source=entity)。_
+
+**上网搜索了不少关于shader的只言片语，看下来只觉得千篇一律，我要怎么写才能足够有趣？如今虚幻4和Unity各分半壁江山，作为打工仔的我们只是块砖，哪里需要哪里搬，只有把两个引擎全都学会才能在写bug的道路上更进一竿。**
+
+所以以后的文章中不仅仅是讲Unity中的代码实现，也要讲一讲[虚幻4](https://zhida.zhihu.com/search?content_id=119252164&content_type=Article&match_order=2&q=%E8%99%9A%E5%B9%BB4&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxNzUsInEiOiLomZrlubs0IiwiemhpZGFfc291cmNlIjoiZW50aXR5IiwiY29udGVudF9pZCI6MTE5MjUyMTY0LCJjb250ZW50X3R5cGUiOiJBcnRpY2xlIiwibWF0Y2hfb3JkZXIiOjIsInpkX3Rva2VuIjpudWxsfQ.Xt-n9eNcSDDYsjTVeE26UMbnqmoFPTKji1UwwWDs_hI&zhida_source=entity)中的[可视化](https://zhida.zhihu.com/search?content_id=119252164&content_type=Article&match_order=1&q=%E5%8F%AF%E8%A7%86%E5%8C%96&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxNzUsInEiOiLlj6_op4bljJYiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTkyNTIxNjQsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.GCGJUaUsY7Vwk5cDF70zqUYdJ46Gnh-21WjcYWEqj-E&zhida_source=entity)节点。
+
+**一、Unity的Shader和材质（Material）的简介**
+
+废话不多讲，请shader老爷直接上场。
+
+![Image 6](https://pic3.zhimg.com/v2-9dd11704ecee017523c3f5e449670df0_1440w.jpg)
+
+在Unity中，材质（Material）和shader需要配合使用，材质和shader的关系就像是电话的按键和电路板的关系，材质负责输入参数和贴图，shader负责内部的逻辑处理，这二者需要放在一个模型或者其他什么东西上才能真正的在渲染的画面上显示出来，就像是把[电路板](https://zhida.zhihu.com/search?content_id=119252164&content_type=Article&match_order=2&q=%E7%94%B5%E8%B7%AF%E6%9D%BF&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxNzUsInEiOiLnlLXot6_mnb8iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTkyNTIxNjQsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MiwiemRfdG9rZW4iOm51bGx9.dcIs7qzW_QgVlBltXB4o8SxKw1_VUQfuGYS0HOVJTKg&zhida_source=entity)和按键与其他零件组装成为一个电话。
+
+创建一个新的标准shader和一个材质之后，再在场景中创建一个模型，shader拖拽到材质，材质再拖拽到模型上就显示出来了我们shader的视觉效果。
+
+![Image 7](https://pic3.zhimg.com/v2-f9a889c16522fac5df8ec86fbe1f045e_1440w.jpg)
+
+[Unity shader](https://zhida.zhihu.com/search?content_id=119252164&content_type=Article&match_order=1&q=Unity+shader&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxNzUsInEiOiJVbml0eSBzaGFkZXIiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTkyNTIxNjQsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.EPN_vy1Tyuhxi_B4MgL0zv982nVvlEdkTusGfGW5ek4&zhida_source=entity)和我们以前文章所说的shader并不是相同的，以前指的shader是专指着色器部分的代码，是基于显卡底层逻辑的代码。而Unity shader则是集合了很多其他部分比如渲染状态，渲染排序，选择图像接口等等一系列功能的代码，所以Unity shader好就好在它对于游戏渲染这块需要用到的效果进行了专门的优化。Unity shader是Unity为开发者提供的高层级的渲染抽象层，为了让开发者更轻松的控制渲染。
+
+接下来就打开我们刚刚创建的第一个shader文件了解一下Unity shader 的基础结构。
+
+![Image 8](https://pic2.zhimg.com/v2-36e8054ba7bce24e13a3bb7934daa383_1440w.jpg)
+
+首先要介绍的就是一个Unity shader文件的基本结构：
+
+```text
+Shader "ShaderName"
+//shader的命名
+{
+	Properties
+	{
+		//可以在Metrial面板中输入和控制的参数
+	}
+
+	SubShader
+	{
+		//着色器内容
+	}
+	FallBack "Color"
+	//返回最终结果
+}
+```
+
+作为一个正经的Shader文件，这些结构一定会被看见。接下来要详细解释一下shader中每句代码的概念，聊一聊一个最基础的材质如何实现，本人语言不够老练，各位看官莫要无聊到自寻短见。
+
+```text
+Shader "Custom/NewSurfaceShader"
+```
+
+[第一行代码](https://zhida.zhihu.com/search?content_id=119252164&content_type=Article&match_order=1&q=%E7%AC%AC%E4%B8%80%E8%A1%8C%E4%BB%A3%E7%A0%81&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxNzUsInEiOiLnrKzkuIDooYzku6PnoIEiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTkyNTIxNjQsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.XgwdcHZB1u-oAtXy-wMbSpiO_1BRmvtDxuUzmvXrgHw&zhida_source=entity)指定shader的名字，引号内的字段带表了名为NewSurfaceShader的着色器位于Custom文件夹下。这代表这个[shader文件](https://zhida.zhihu.com/search?content_id=119252164&content_type=Article&match_order=3&q=shader%E6%96%87%E4%BB%B6&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxNzUsInEiOiJzaGFkZXLmlofku7YiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTkyNTIxNjQsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MywiemRfdG9rZW4iOm51bGx9.uZAPNMHy-U5ZotTycR5fv0p62svs7eZthG6zS-OzI_A&zhida_source=entity)可以在matrial的细节面板上的以下位置：
+
+![Image 9](https://pic2.zhimg.com/v2-8b6e53a4f97ca3b8a7091d12b209c7b1_1440w.jpg)
+
+接下来就是Properties语义块，该语义块定义了我们可以在材质面板中调整的属性：
+
+```text
+Properties
+    {
+        _Color ("Color", Color) = (1,1,1,1)
+        _MainTex ("Albedo (RGB)", 2D) = "white" {}
+        _Glossiness ("Smoothness", Range(0,1)) = 0.5
+        _Metallic ("Metallic", Range(0,1)) = 0.0
+    }
+```
+
+拿大括号中的第一行代码来讲解, _Color 代表的是属性在Shader文件中的名称，在接下来的代码中则必须调用该名称才能起作用。（”Color”，Color） 引号中的Color代表的是该属性在材质面板中显示的名称，这个名称并没有特别严格的要求，你喜欢的话甚至可以把它命名为”小可爱” 也是可以的，第三个Color代表的是一种数据类型，这个名称是不可以更改的，如果要调用颜色，就必须写成Color，写成别的词计算机不认。等于号后面的四个一代表一个[四维数组](https://zhida.zhihu.com/search?content_id=119252164&content_type=Article&match_order=1&q=%E5%9B%9B%E7%BB%B4%E6%95%B0%E7%BB%84&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxNzUsInEiOiLlm5vnu7TmlbDnu4QiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTkyNTIxNjQsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.slASLl6ZfJOcDC0snC4lIgSoLkztkoha1osmBts9j7Q&zhida_source=entity)，是用于给颜色属性赋初始值的。
+
+![Image 10](https://pic2.zhimg.com/v2-c3fee44a442833e32b00ca5f54db03ef_1440w.jpg)
+
+可以看到红框中的属性和代码中是一一对应的。
+
+在Properties语义块中有五种数值型的数据，三种纹理型的数据，下面的代码可以展示所有的属性类型：
+
+![Image 11](https://pica.zhimg.com/v2-5681f4b4a01dbd1c9831b95792f1ab90_1440w.jpg)
+
+不过需要注意的是，上面的代码直接复制到你自己的shader里是不能用的，还需要再在后面的SubShader语义块中重新声明和属性的名字一样的变量，所以需要写成这样才行：
+
+```text
+Shader "Custom/ShaderLabPropertie"
+{
+    Properties
+    {
+        _Int ("Int类型", Int) = 1
+		_Float ("Float类型", Float) = 1.0
+		_Range ("Range类型", Range(0.0 , 2.0)) = 1.0
+		_Color ("Color类型", Color) = (1,1,1,1)
+		_Vector ("Vector类型", Vector) = (1, 2, 3, 1)
+        _2D ("2D纹理类型", 2D) = "white" {}
+        _Cube ("Cube纹理类型", Cube) = "white" {}
+		_3D ("3D纹理类型", 3D) = "balck" {}
+    }
+
+	SubShader 
+	{
+		Tags { "RenderType"="Opaque" }
+		LOD 200
+
+		CGPROGRAM
+
+		#pragma surface surf Standard fullforwardshadows
+		#pragma target 3.0
+
+		// 再次声明跟上面的属性一样的名字的变量
+		float _Range;
+		float _Float;
+		int _Int;
+		fixed4 _Color;
+		float4 _Vector;
+		sampler2D _2D;
+		samplerCUBE _Cube;
+		sampler3D _3D;
+
+		struct Input 
+		{
+			float2 uv_MainTex;
+		};
+
+		void surf (Input IN, inout SurfaceOutputStandard o) 
+		{
+			o.Alpha = (0, 0, 0, 0);
+		}
+
+		ENDCG
+	}
+
+    FallBack "Diffuse"
+}
+```
+
+把上面的Shader拖到材质上之后，材质面板就会出现下面的样子：
+
+![Image 12](https://pic1.zhimg.com/v2-6a3f381107c4daba8ad075c74c06e676_1440w.jpg)
+
+接下来讲一下SubShader语义块。
+
+一个Shader文件中可以包含多个SubShader语义块，但至少会有一个。多个SubShader语义块最常见的用法是做材质分级，为一些老旧[显卡](https://zhida.zhihu.com/search?content_id=119252164&content_type=Article&match_order=2&q=%E6%98%BE%E5%8D%A1&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxNzUsInEiOiLmmL7ljaEiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTkyNTIxNjQsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MiwiemRfdG9rZW4iOm51bGx9.tWAo5DpmaIZwdmmM_q0C5UGe8FqQt_1PaO22vATGfZ8&zhida_source=entity)提供性能消耗较低的Shader，防止宅男出现中暑，脱水以及显卡烤肉等危险。
+
+```text
+Tags { "RenderType"="Opaque" }
+```
+
+SubShader下面的第一行是它的标签（Tags），标签的作用是设置[渲染队列](https://zhida.zhihu.com/search?content_id=119252164&content_type=Article&match_order=1&q=%E6%B8%B2%E6%9F%93%E9%98%9F%E5%88%97&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxNzUsInEiOiLmuLLmn5PpmJ_liJciLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTkyNTIxNjQsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.OntZePF-d9K-rIft_sm4eSiygndB0LCf-NQu-WGdS4c&zhida_source=entity)，分类着色器，是否投射阴影等各种渲染状态。上面的代码中，RenderType的功能是进行着色器分类，而Oqaque是指这是一个不透明的着色器。在标签的大括号中，不仅仅可以进行一个功能设置，也就是可以写多个”xxx” = “xxx” 这样的字段。在后面的学习中遇到更多的设置，到时再慢慢理解。
+
+用更专业一点的话来说，标签（Tags）是一个键值对（Key/Value Pair），它的键和值都是特定的字符串，用来告诉渲染引擎各种信息。
+
+```text
+LOD 200
+```
+
+下面跟着的是SubShader的LOD控制，LOD是指英文Level Of Detail的首字母，可以进行渲染级别设置。这个字段就是上面讲的SubShader材质分级要用到的，当你写多个SubShader语义块的的时候，你需要把每个LOD设置成不同的数字。越大的数字，代表性能越好，而且还可以在C#代码中设置我们某一个场景中使用哪些级别的Shader。
+
+```text
+CGPROGRAM
+......
+ENDCG
+```
+
+SubShader中真正的进行各种着色器计算的代码必须是由CGPROGRAM开始和由ENDCG结尾的，这中间的代码是一个Shader真正核心的部分，可以说其他部分代码起到的作用只是进行状态设置或者属性声明，对渲染流程起作用的部分都在这里面。
+
+```text
+// Physically based Standard lighting model, and enable shadows on all light types
+#pragma surface surf Standard fullforwardshadows
+```
+
+这一行上面的注释写明了：这是一个基于物理的标准[光照模型](https://zhida.zhihu.com/search?content_id=119252164&content_type=Article&match_order=1&q=%E5%85%89%E7%85%A7%E6%A8%A1%E5%9E%8B&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxNzUsInEiOiLlhYnnhafmqKHlnosiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTkyNTIxNjQsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.7icjG7Dc-3xBNkU60Kf-ZKgBN7IDxXRZsGF7jT8oi_8&zhida_source=entity)，而且对所有类型的光照起作用。
+
+接下来仔细解读这一行代码的每个词，#pragma 的意思是编译指示，告诉程序接下来[着色器](https://zhida.zhihu.com/search?content_id=119252164&content_type=Article&match_order=8&q=%E7%9D%80%E8%89%B2%E5%99%A8&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxNzUsInEiOiLnnYDoibLlmagiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTkyNTIxNjQsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6OCwiemRfdG9rZW4iOm51bGx9.PNaYuiHF-LnTdQ4GvN9NtYrIWkr3vgLFajyIw5DRuK4&zhida_source=entity)的编译目标，在UnityShader中一般会把这个字段和着色器或者渲染目标连起来用。”Surface” 的意思是告诉程序这是一个表面着色器，UnityShader中有三种着色器分别是表面着色器（surface），顶点着色器和片元着色器（vertex/fragment），这其中顶点着色器和片元着色器一定是成对出现的，而表面着色器最终也会在程序内部被编译成为顶点着色器和[片元着色器](https://zhida.zhihu.com/search?content_id=119252164&content_type=Article&match_order=3&q=%E7%89%87%E5%85%83%E7%9D%80%E8%89%B2%E5%99%A8&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxNzUsInEiOiLniYflhYPnnYDoibLlmagiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTkyNTIxNjQsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MywiemRfdG9rZW4iOm51bGx9.jTlurIuWA9Yfg4xHLG0XWTEuLsHhmU3EGnaWh8Hgdn8&zhida_source=entity)，所以说表面着色器其实就是一个把顶点着色器和片元着色器整合了起来的函数，事实上我们以后也可以自己编写我们自己的表面着色器，提高[代码复用](https://zhida.zhihu.com/search?content_id=119252164&content_type=Article&match_order=1&q=%E4%BB%A3%E7%A0%81%E5%A4%8D%E7%94%A8&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxNzUsInEiOiLku6PnoIHlpI3nlKgiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTkyNTIxNjQsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.vVfasGX2LRWuTPX5dQkzBjHKN5bfj1hc4XIVAy3muBA&zhida_source=entity)率。后面的surf Standard fullforwardshadews 指的是这个表面着色器的名称。
+
+```text
+// Use shader model 3.0 target, to get nicer looking lighting
+        #pragma target 3.0
+```
+
+这一句的意思是设置渲染目标为3.0，渲染目标3.0表示在Direct3D 9环境下的顶点着色器3.0和[像素着色器](https://zhida.zhihu.com/search?content_id=119252164&content_type=Article&match_order=1&q=%E5%83%8F%E7%B4%A0%E7%9D%80%E8%89%B2%E5%99%A8&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxNzUsInEiOiLlg4_ntKDnnYDoibLlmagiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTkyNTIxNjQsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.Ivr00VLbWyJ01UD1e03CvUKq4FC6gDqtXKOXV7pJ6ck&zhida_source=entity)3.0 。渲染目标代表了一系列的渲染设置和限制，以及一些渲染的预设。关于3.0的具体信息可以在以后的学习中学到。
+
+```text
+sampler2D _MainTex;
+```
+
+这一句的目的是再次声明Properties中设置的属性，只有在这里重新声明的属性才能发挥作用。
+
+```text
+struct Input
+        {
+            float2 uv_MainTex;
+        };
+```
+
+Struct的作用是定义一个输入或输出结构体，用来把一些属性和参数输入到表面着色器。Input指的是这个结构体的名称，在这里必须命名为Input，而在顶点、片元着色器的输入结构体中可以叫其他名称。在大括号中的”float2 uv_MainTex;”就是指我们要输入到[表面着色器](https://zhida.zhihu.com/search?content_id=119252164&content_type=Article&match_order=8&q=%E8%A1%A8%E9%9D%A2%E7%9D%80%E8%89%B2%E5%99%A8&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxNzUsInEiOiLooajpnaLnnYDoibLlmagiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTkyNTIxNjQsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6OCwiemRfdG9rZW4iOm51bGx9.k06LkHgPyme_DT33WQx35sdNdDMjcgdZlIEKXGTkXiA&zhida_source=entity)中的信息。
+
+![Image 13](https://pic4.zhimg.com/v2-e65c221b9eaf707c4cac782a7ddc47af_1440w.jpg)
+
+在Unity材质面板中可以看到每一个贴图左侧都有两个属性Tilling和Offset，这两个属性可以控制贴图的排列，而刚刚的输入结构体中的[float2](https://zhida.zhihu.com/search?content_id=119252164&content_type=Article&match_order=4&q=float2&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxNzUsInEiOiJmbG9hdDIiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTkyNTIxNjQsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6NCwiemRfdG9rZW4iOm51bGx9.9IvCrSS4-_iz3etebhuoDypVXfmEPqcLXJ6xJA8qyIw&zhida_source=entity)就是为了控制这两个参数。
+
+```text
+half _Glossiness;
+        half _Metallic;
+        fixed4 _Color;
+```
+
+这些代码也是用来重新声明属性。
+
+```text
+// Add instancing support for this shader. You need to check 'Enable Instancing' on materials that use the shader.
+        // See https://docs.unity3d.com/Manual/GPUInstancing.html for more information about instancing.
+        // #pragma instancing_options assumeuniformscaling
+        UNITY_INSTANCING_BUFFER_START(Props)
+            // put more per-instance properties here
+        UNITY_INSTANCING_BUFFER_END(Props)
+```
+
+第三句的作用已经被上面两句注释解释了，意思就是通过编译指令来添加实例化材质。实例化材质对于减少渲染大量重复物体的性能消耗有很大效果。从第四到第六行是实例化材质的起始命令和结束命令。
+
+```text
+void surf (Input IN, inout SurfaceOutputStandard o)
+        {
+            // Albedo comes from a texture tinted by color
+            fixed4 c = tex2D (_MainTex, IN.uv_MainTex) * _Color;
+            o.Albedo = c.rgb;
+            // Metallic and smoothness come from slider variables
+            o.Metallic = _Metallic;
+            o.Smoothness = _Glossiness;
+            o.Alpha = c.a;
+        }
+```
+
+这一段的作用是定义了一个储存表面属性的结构体，接下来做仔细说明。Void指定义函数，大部分[编程语言](https://zhida.zhihu.com/search?content_id=119252164&content_type=Article&match_order=1&q=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxNzUsInEiOiLnvJbnqIvor63oqIAiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTkyNTIxNjQsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.bz0UNDKzCiIPlpA0LtzTd9rCQz4fPiZq-j0qrMD2TWw&zhida_source=entity)都有这个关键字。Surf是一个函数名，是处理表面着色器的函数。括号中的内容是一个固定写法（Input IN，inout SurfaceShaderName o）这其中除了SurfaceShaderName是根据不同shader改变的其他都是固定的。这个[结构体](https://zhida.zhihu.com/search?content_id=119252164&content_type=Article&match_order=6&q=%E7%BB%93%E6%9E%84%E4%BD%93&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxNzUsInEiOiLnu5PmnoTkvZMiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTkyNTIxNjQsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6NiwiemRfdG9rZW4iOm51bGx9.OZHjvlkfYr8vCBge7z-ChL1Z8P7nZea9bm3hICHnPhA&zhida_source=entity)里面的代码的作用都是把属性输入到表面着色器中。
+
+```text
+FallBack "Diffuse"
+```
+
+在整个文件的最后，还有一个FallBack命令。FallBack用来做最后一层保险，如果我们写的SubShader无法在这个显卡上运行，那就用一个最低级的Shader：”Diffuse” 。
+
+你也可以在这里写一个
+
+FallBack Off
+
+这代表如果SubShader无法运行，那么就不要再运行这个Shader了。
+
+以上是对于我们在Unity中创建的第一个Shader文件的解析，说实话刚刚入门就看这种东西容易搞不懂原理，不过我相信看官你才华横溢，作者我也不过一只菜鸡，若有错漏的地方，还请看官你在评论里留下神来一笔。
+
+**二、UE4中的材质编辑窗口的简介**
+
+说到UE4，就必须要夸一夸这[可视化节点编辑器](https://zhida.zhihu.com/search?content_id=119252164&content_type=Article&match_order=1&q=%E5%8F%AF%E8%A7%86%E5%8C%96%E8%8A%82%E7%82%B9%E7%BC%96%E8%BE%91%E5%99%A8&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxNzUsInEiOiLlj6_op4bljJboioLngrnnvJbovpHlmagiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTkyNTIxNjQsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.w65DkTrLGouwomVdHFRCqPcA0Yn1P2ajryfZelOh8ow&zhida_source=entity)。我预测可视化节点编辑器会成为未来的一种发展方向，就像是电脑的图形UI界面代替了在cmd敲指令一样，节点编辑器在未来也会有代替直接打开VS敲代码希望。节点编辑器让不会代码的小白学习速度乘风破浪，以后肯定会出现人人都可以编程的现象，各位码农们跟不紧时代的发展就会直接凉凉。
+
+![Image 14](https://pic3.zhimg.com/v2-854d066e50d9ec1a6e10e839bc6f61b2_1440w.jpg)
+
+打开UE4，在内容浏览器中右键新建一个材质
+
+![Image 15](https://pic3.zhimg.com/v2-1657f27a21c854b28f8faf5a0abe4506_1440w.jpg)
+
+UE4中的材质和Unity中的材质其实并不是一个概念，这两者有很大的区别。
+
+这是Unity中的Shader和[材质球](https://zhida.zhihu.com/search?content_id=119252164&content_type=Article&match_order=1&q=%E6%9D%90%E8%B4%A8%E7%90%83&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxNzUsInEiOiLmnZDotKjnkIMiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTkyNTIxNjQsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.pzQ0OMpfMwggwPtT2Qtlno4tbHnAmml1Lu4lWUvJZMQ&zhida_source=entity)：
+
+![Image 16](https://pic3.zhimg.com/v2-f7d0a0c6a03f6cf500c5f6ceb3c88e68_1440w.jpg)
+
+上面讲到Shader的作用是设置着色器的各种状态和编写光照的各种计算，材质球是用来表现各种属性和控制输入输出的操作面板。Unity中的Shader对应的应该是UE4中的材质，而Unity中的材质球对应的其实是UE4中的材质实例，你可以在UE4的材质上右键创建材质实例。UE4的材质虽说主要功能是编写光照计算，但比UnityShader方便的是它也可以像是Unity的材质球一样直接拖到物体上起作用。
+
+![Image 17](https://pic4.zhimg.com/v2-217a1c9cb8478acc171e0da3c02192f9_1440w.png)
+
+我们新建的材质和它的材质实例。
+
+双击打开材质之后就是材质的编辑窗口：
+
+![Image 18](https://pic4.zhimg.com/v2-19dac0b7fddd7c7e70dc9ed78432a729_1440w.jpg)
+
+UE4新建的材质也是一个标准[PBR光照材质](https://zhida.zhihu.com/search?content_id=119252164&content_type=Article&match_order=1&q=PBR%E5%85%89%E7%85%A7%E6%9D%90%E8%B4%A8&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxNzUsInEiOiJQQlLlhYnnhafmnZDotKgiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTkyNTIxNjQsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.CTKIikSR8zZKhMKT9touvQHPsrs6hKhAydsuQJ5zG4A&zhida_source=entity)，左侧上半部可预览材质球的效果，下半部分是材质和节点的细节设置，相当于UnityShader里面的标签啊，[编译指令](https://zhida.zhihu.com/search?content_id=119252164&content_type=Article&match_order=2&q=%E7%BC%96%E8%AF%91%E6%8C%87%E4%BB%A4&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxNzUsInEiOiLnvJbor5HmjIfku6QiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTkyNTIxNjQsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MiwiemRfdG9rZW4iOm51bGx9.0V_5nch05EiPp_vsmDIpt6aROqrMoo_zU4Em6Ye5qmQ&zhida_source=entity)啊什么的，但是在这里只需要打几个勾或者选几个指令就可以做到Unity写一堆代码的效果，贼方便。中间是编辑节点的主窗口，你以后玩连连看的主要界面。右侧是节点列表，列出了所有函数和节点。
+
+我们想要得到一个像是Unity里面的标准光照模型一样的材质，只需要做如下操作：
+
+![Image 19](https://pic3.zhimg.com/v2-f3707c5f4724cd580fdbd8b0c78a2302_1440w.jpg)
+
+右键点击”基础颜色”这个属性，提升为参数，连成下面这样子
+
+![Image 20](https://pica.zhimg.com/v2-6010f39803df1c59f1eb4d11478a9960_1440w.jpg)
+
+保存之后就OK了。然后打开它的材质实例，就会发现右边栏有了一排[参数组](https://zhida.zhihu.com/search?content_id=119252164&content_type=Article&match_order=1&q=%E5%8F%82%E6%95%B0%E7%BB%84&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxNzUsInEiOiLlj4LmlbDnu4QiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTkyNTIxNjQsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.5kfiNhTMV_i7ecZ6xtelDI_89C7vZnCBYVSnndnMig4&zhida_source=entity)。
+
+![Image 21](https://pic3.zhimg.com/v2-ba428042a3ce9a8587336596bb938474_1440w.jpg)
+
+我们可以把它调整成这样：
+
+![Image 22](https://pica.zhimg.com/v2-9d54529a9443535291c781183ef57b9e_1440w.jpg)
+
+然后这个材质就做好了。
+
+这是UE4和Unity在新建的默认场景中渲染的标准PBR材质的效果：
+
+![Image 23](https://pic2.zhimg.com/v2-aaa14de9d842861f8f26225ba944f7c5_1440w.jpg)
+
+![Image 24](https://picx.zhimg.com/v2-224b82ad45dca16aa1b2571d71ecb28b_1440w.jpg)
+
+如果你是一个[游戏美术](https://zhida.zhihu.com/search?content_id=119252164&content_type=Article&match_order=1&q=%E6%B8%B8%E6%88%8F%E7%BE%8E%E6%9C%AF&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjUxNzUsInEiOiLmuLjmiI_nvo7mnK8iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoxMTkyNTIxNjQsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.mTqbxS5Pvt1F9suAenvnYGt8F15IzujZ0fUMgMY78UY&zhida_source=entity)，刚刚开始学引擎，强烈建议先学UE4 。UE4对小白简直太过友好，各种预设直接调成一个华丽的效果，哪怕只是做好了模型放在UE4里摆个拍也可以有不错的效果。
+
+编辑于 2020-08-11 14:32
+
+[shader](https://www.zhihu.com/topic/20018494)
+
+[Unity（游戏引擎）](https://www.zhihu.com/topic/19568806)
+
+[虚幻 4（游戏引擎）](https://www.zhihu.com/topic/20052447)
+
+​赞同 20​​1 条评论​33 ​4 
+
+​分享
+
+​申请转载​
+
+​
+
+暂无评论
+
+[](https://zhuanlan.zhihu.com/p/140041799)
+
+关于作者
+
+[![Image 25: 九猫](https://pica.zhimg.com/v2-844cf6f9845063fc7dfef184a51e9867_l.jpg?source=32738c0c&needBackground=1)](https://www.zhihu.com/people/jiu-mao-68)
+
+[九猫](https://www.zhihu.com/people/jiu-mao-68)
+
+一个做游戏的
+
+[​](https://zhuanlan.zhihu.com/p/96956163)
+
+腾讯 员工
+
+[回答 **46**](https://www.zhihu.com/people/jiu-mao-68/answers)[文章 **26**](https://www.zhihu.com/people/jiu-mao-68/posts)[关注者 **4,942**](https://www.zhihu.com/people/jiu-mao-68/followers)
+
+​关注他​发私信
+
+大家都在搜
+
+换一换
+
+[西藏日喀则吉隆口岸发生泥石流 383 万](https://www.zhihu.com/search?q=%E8%A5%BF%E8%97%8F%E6%97%A5%E5%96%80%E5%88%99%E5%90%89%E9%9A%86%E5%8F%A3%E5%B2%B8%E5%8F%91%E7%94%9F%E6%B3%A5%E7%9F%B3%E6%B5%81&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content)热
+
+[比尔盖茨万字长文示警AI时代 304 万](https://www.zhihu.com/search?q=%E6%AF%94%E5%B0%94%E7%9B%96%E8%8C%A8%E4%B8%87%E5%AD%97%E9%95%BF%E6%96%87%E7%A4%BA%E8%AD%A6AI%E6%97%B6%E4%BB%A3&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content)热
+
+[女排 朱婷 294 万](https://www.zhihu.com/search?q=%E5%A5%B3%E6%8E%92+%E6%9C%B1%E5%A9%B7&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content)新
+
+[Zhihu CLI 功能上新 289 万](https://www.zhihu.com/search?q=Zhihu+CLI+%E5%8A%9F%E8%83%BD%E4%B8%8A%E6%96%B0&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content)热
+
+[出发吧！看山 288 万](https://event.zhihu.com/travel-game/)活动
+
+[吉隆泥石流痕迹有 20 层楼高 287 万](https://www.zhihu.com/search?q=%E5%90%89%E9%9A%86%E6%B3%A5%E7%9F%B3%E6%B5%81%E7%97%95%E8%BF%B9%E6%9C%89+20+%E5%B1%82%E6%A5%BC%E9%AB%98&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content)新
+
+[中国女排憾负泰国无缘直通奥运会 286 万](https://www.zhihu.com/search?q=%E4%B8%AD%E5%9B%BD%E5%A5%B3%E6%8E%92%E6%86%BE%E8%B4%9F%E6%B3%B0%E5%9B%BD%E6%97%A0%E7%BC%98%E7%9B%B4%E9%80%9A%E5%A5%A5%E8%BF%90%E4%BC%9A&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content)新
+
+[新版《国防动员法》10 月 1 日实施 284 万](https://www.zhihu.com/search?q=%E6%96%B0%E7%89%88%E3%80%8A%E5%9B%BD%E9%98%B2%E5%8A%A8%E5%91%98%E6%B3%95%E3%80%8B10+%E6%9C%88+1+%E6%97%A5%E5%AE%9E%E6%96%BD&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content)
+
+[国家动物博物馆两小孩致标本受损 276 万](https://www.zhihu.com/search?q=%E5%9B%BD%E5%AE%B6%E5%8A%A8%E7%89%A9%E5%8D%9A%E7%89%A9%E9%A6%86%E4%B8%A4%E5%B0%8F%E5%AD%A9%E8%87%B4%E6%A0%87%E6%9C%AC%E5%8F%97%E6%8D%9F&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content)
+
+[刘翔向网友求助职场选择 256 万](https://www.zhihu.com/search?q=%E5%88%98%E7%BF%94%E5%90%91%E7%BD%91%E5%8F%8B%E6%B1%82%E5%8A%A9%E8%81%8C%E5%9C%BA%E9%80%89%E6%8B%A9&search_source=Trending&utm_content=search_hot&utm_medium=organic&utm_source=zhihu&type=content)
+
+### 推荐阅读
+
+[![Image 26: Shader入门精要笔记3-Shader基础](https://picx.zhimg.com/v2-a1a3f5d1bf262df5f372c95147764f85_250x0.jpg?source=172ae18b) # Shader入门精要笔记3-Shader基础 Gease...发表于Unity...](https://zhuanlan.zhihu.com/p/400470723)# [我是如何学习/入门Shader的？ 前言其实一开始看到Shader我是拒绝的，倒不是因为它的语法看起来很奇怪，而是我知道一旦踏进了这个领域就代表着无穷无尽的学习了。Shader的前设知识有很多，什么高数、物理、渲染引擎等等..… 俊銘](https://zhuanlan.zhihu.com/p/90834928)[![Image 27: Shader基础——Shader Forge作者讲解（自用笔记）](https://pic1.zhimg.com/v2-1b072b370379ab8dd2b871410fb7f081_250x0.jpg?source=172ae18b) # Shader基础——Shader Forge作者讲解（自用笔记） 色拉油](https://zhuanlan.zhihu.com/p/1979198301753603179)[![Image 28: 萌新学习Shader（一）Shader基础概念](https://picx.zhimg.com/v2-0802c4f31a3f6733eae6ea71e252a609_250x0.jpg?source=172ae18b) # 萌新学习Shader（一）Shader基础概念 Starry](https://zhuanlan.zhihu.com/p/73377730)
+
+_想来知乎工作？请发送邮件到 jobs@zhihu.com_
+
+打开知乎App
+
+在「我的页」右上角打开扫一扫
+
+其他扫码方式：微信
+
+下载知乎App
+
+无障碍模式
+
+验证码登录
+
+密码登录
+
+[开通机构号](https://zhuanlan.zhihu.com/org/signup)
+
+获取短信验证码
+
+忘记密码
+
+登录/注册
+
+其他方式登录
+
+未注册手机验证后自动登录，注册即代表同意[《知乎协议》](https://www.zhihu.com/term/zhihu-terms)[《隐私保护指引》](https://www.zhihu.com/term/privacy)
+
+扫码下载知乎 App
+
+关闭二维码
+
+打开知乎App
+
+在「我的页」右上角打开扫一扫
+
+其他扫码方式：微信
+
+下载知乎App
+
+无障碍模式
+
+验证码登录
+
+密码登录
+
+[开通机构号](https://zhuanlan.zhihu.com/org/signup)
+
+获取短信验证码
+
+忘记密码
+
+登录/注册
+
+其他方式登录
+
+未注册手机验证后自动登录，注册即代表同意[《知乎协议》](https://www.zhihu.com/term/zhihu-terms)[《隐私保护指引》](https://www.zhihu.com/term/privacy)
+
+扫码下载知乎 App
+
+关闭二维码

@@ -1,0 +1,76 @@
+# 延迟渲染管线介绍
+## 渲染方式
+### 延迟渲染
+[光照渲染](https://zhida.zhihu.com/search?content_id=211120741&content_type=Article&match_order=1&q=%E5%85%89%E7%85%A7%E6%B8%B2%E6%9F%93&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMTUsInEiOiLlhYnnhafmuLLmn5MiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMTExMjA3NDEsImNvbnRlbnRfdHlwZ
+
+...
+
+[场景渲染](https://zhida.zhihu.com/search?content_id=211120741&content_type=Article&match_order=1&q=%E5%9C%BA%E6%99%AF%E6%B8%B2%E6%9F%93&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMTUsInEiOiLlnLrmma_muLLmn5MiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMTExMjA3NDEsImNvbnRlbnRfdHlwZ
+
+...
+
+[G-buffer](https://zhida.zhihu.com/search?content_id=211120741&content_type=Article&match_order=1&q=G-buffer&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMTUsInEiOiJHLWJ1ZmZlciIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjIxMTEyMDc0MSwiY29udGVudF90eXBlIjoiQXJ0aWNsZSIsIm1hdGNoX29yZ
+
+...
+
+### G-Buffer
+[法线](https://zhida.zhihu.com/search?content_id=211120741&content_type=Article&match_order=2&q=%E6%B3%95%E7%BA%BF&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMTUsInEiOiLms5Xnur8iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMTExMjA3NDEsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRja
+
+...
+
+[漫反射](https://zhida.zhihu.com/search?content_id=211120741&content_type=Article&match_order=1&q=%E6%BC%AB%E5%8F%8D%E5%B0%84&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMTUsInEiOiLmvKvlj43lsIQiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMTExMjA3NDEsImNvbnRlbnRfdHlwZSI6IkFydGl
+
+...
+
+[后处理](https://zhida.zhihu.com/search?content_id=211120741&content_type=Article&match_order=1&q=%E5%90%8E%E5%A4%84%E7%90%86&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMTUsInEiOiLlkI7lpITnkIYiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMTExMjA3NDEsImNvbnRlbnRfdHlwZSI6IkFydGl
+
+...
+
+### 不同渲染路径的特性
+[抗锯齿](https://zhida.zhihu.com/search?content_id=211120741&content_type=Article&match_order=1&q=%E6%8A%97%E9%94%AF%E9%BD%BF&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMTUsInEiOiLmipfplK_pvb8iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMTExMjA3NDEsImNvbnRlbnRfdHlwZSI6IkFydG
+
+...
+
+### 缺点
+[深度图](https://zhida.zhihu.com/search?content_id=211120741&content_type=Article&match_order=1&q=%E6%B7%B1%E5%BA%A6%E5%9B%BE&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMTUsInEiOiLmt7Hluqblm74iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMTExMjA3NDEsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiL
+
+...
+
+### 优点
+[shader](https://zhida.zhihu.com/search?content_id=211120741&content_type=Article&match_order=1&q=shader&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMTUsInEiOiJzaGFkZXIiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMTExMjA3NDEsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSw
+
+...
+
+### 缺点
+[显存](https://zhida.zhihu.com/search?content_id=211120741&content_type=Article&match_order=2&q=%E6%98%BE%E5%AD%98&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMTUsInEiOiLmmL7lrZgiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMTExMjA3NDEsImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmR
+
+...
+
+### 群组渲染（Clustered Rendering）
+[deferred](https://zhida.zhihu.com/search?content_id=211120741&content_type=Article&match_order=1&q=deferred&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMTUsInEiOiJkZWZlcnJlZCIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjIxMTEyMDc0MSwiY29udGVudF90eXBlIjoiQXJ0
+
+...
+
+### MSAA
+[像素着色器](https://zhida.zhihu.com/search?content_id=211120741&content_type=Article&match_order=1&q=%E5%83%8F%E7%B4%A0%E7%9D%80%E8%89%B2%E5%99%A8&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMTUsInEiOiLlg4_ntKDnnYDoibLlmagiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMTExMjA3NDEsImN
+
+...
+
+[光栅化](https://zhida.zhihu.com/search?content_id=211120741&content_type=Article&match_order=1&q=%E5%85%89%E6%A0%85%E5%8C%96&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMTUsInEiOiLlhYnmoIXljJYiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMTExMjA3NDEsImNvbnRlbnRfdHlwZSI6IkFydGljbGU
+
+...
+
+[纹理坐标](https://zhida.zhihu.com/search?content_id=211120741&content_type=Article&match_order=1&q=%E7%BA%B9%E7%90%86%E5%9D%90%E6%A0%87&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMTUsInEiOiLnurnnkIblnZDmoIciLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMTExMjA3NDEsImNvbnRlbnRfdHlwZ
+
+...
+
+[模板缓冲](https://zhida.zhihu.com/search?content_id=211120741&content_type=Article&match_order=1&q=%E6%A8%A1%E6%9D%BF%E7%BC%93%E5%86%B2&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMTUsInEiOiLmqKHmnb_nvJPlhrIiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMTExMjA3NDEsImNvbnRlbnRfdHlwZ
+
+...
+
+[深度值](https://zhida.zhihu.com/search?content_id=211120741&content_type=Article&match_order=1&q=%E6%B7%B1%E5%BA%A6%E5%80%BC&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjgyMTUsInEiOiLmt7HluqblgLwiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMTExMjA3NDEsImNvbnRlbnRfdHlwZSI6IkFydGljbGU
+
+...
+
+### 延迟渲染能不能用MSAA？
+光照阶段使用的输入是GBuffer，如果还像前向渲染一样，在光照计算以后执行MSAA，会得到错误的结果。具体来说，使用单倍GBuffer来进行计算，会因为得不到三角形的覆盖信息而无法判定应该将该点的颜色值复制到哪几个子Sample上，也不会出现同一个像素的子Sample会被不同面片覆盖的情况（因为GBuffer就是一张图，已经不知道该点被几个三角形覆盖了）。而使用多倍大小的GBuffer的话，又无法通过顶点插值获取中心处原始像素的位置、深度、法线、纹理坐标等数据，因为原始三个顶点的信息已经没有了。更重要的是，在多倍大小的GBuffer上我们是没办法判断哪几个子Sample是与中心像素在同一三角形上的，如果试图使用四个子Sample的数据插值获得中

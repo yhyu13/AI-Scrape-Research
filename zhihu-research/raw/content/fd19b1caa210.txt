@@ -1,0 +1,66 @@
+# 游戏着色器（Shader）基础介绍
+[数据处理](https://zhida.zhihu.com/search?content_id=221345241&content_type=Article&match_order=1&q=%E6%95%B0%E6%8D%AE%E5%A4%84%E7%90%86&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU1OTMsInEiOiLmlbDmja7lpITnkIYiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMjEzNDUyNDEsImNv
+
+...
+
+[游戏引擎](https://zhida.zhihu.com/search?content_id=221345241&content_type=Article&match_order=1&q=%E6%B8%B8%E6%88%8F%E5%BC%95%E6%93%8E&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU1OTMsInEiOiLmuLjmiI_lvJXmk44iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMjEzNDUyNDEsImNv
+
+...
+
+## **一、着色器基础**
+[并行处理](https://zhida.zhihu.com/search?content_id=221345241&content_type=Article&match_order=1&q=%E5%B9%B6%E8%A1%8C%E5%A4%84%E7%90%86&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU1OTMsInEiOiLlubbooYzlpITnkIYiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMjEzNDUyNDEsImNvbnRlbn
+
+...
+
+[并行计算](https://zhida.zhihu.com/search?content_id=221345241&content_type=Article&match_order=1&q=%E5%B9%B6%E8%A1%8C%E8%AE%A1%E7%AE%97&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU1OTMsInEiOiLlubbooYzorqHnrpciLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMjEzNDUyNDEsImNvbnRlbn
+
+...
+
+### 1.1 着色器语言
+[程序接口](https://zhida.zhihu.com/search?content_id=221345241&content_type=Article&match_order=1&q=%E7%A8%8B%E5%BA%8F%E6%8E%A5%E5%8F%A3&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU1OTMsInEiOiLnqIvluo_mjqXlj6MiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMjEzNDUyNDEsImNvbnRlbnRf
+
+...
+
+[DirectX](https://zhida.zhihu.com/search?content_id=221345241&content_type=Article&match_order=1&q=DirectX&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU1OTMsInEiOiJEaXJlY3RYIiwiemhpZGFfc291cmNlIjoiZW50aXR5IiwiY29udGVudF9pZCI6MjIxMzQ1MjQxLCJjb250ZW50X3R5cGUiOiJBcnRpY2xlIiwibWF0Y2hfb3
+
+...
+
+[光线追踪](https://zhida.zhihu.com/search?content_id=221345241&content_type=Article&match_order=1&q=%E5%85%89%E7%BA%BF%E8%BF%BD%E8%B8%AA&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU1OTMsInEiOiLlhYnnur_ov73ouKoiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMjEzNDUyNDEsImNvbnRlbnRf
+
+...
+
+### 1.2 自定义着色器语言
+[图形着色器](https://zhida.zhihu.com/search?content_id=221345241&content_type=Article&match_order=1&q=%E5%9B%BE%E5%BD%A2%E7%9D%80%E8%89%B2%E5%99%A8&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU1OTMsInEiOiLlm77lvaLnnYDoibLlmagiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMjEzNDU
+
+...
+
+### 1.3 着色器语言自动转换
+[汇编语言](https://zhida.zhihu.com/search?content_id=221345241&content_type=Article&match_order=1&q=%E6%B1%87%E7%BC%96%E8%AF%AD%E8%A8%80&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU1OTMsInEiOiLmsYfnvJbor63oqIAiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMjEzNDUyNDEsImNvbnRl
+
+...
+
+## 二、引擎对着色器管理与使用
+### 2.3 [材质数据](https://zhida.zhihu.com/search?content_id=221345241&content_type=Article&match_order=1&q=%E6%9D%90%E8%B4%A8%E6%95%B0%E6%8D%AE&zd_token=eyJhbGciOiJIUzI1NiIsInR5
+游戏引擎有着跟着色器密切相关的数据名为材质，这种资源让着色器有更好的使用性。材质是一种 [数据结构](https://zhida.zhihu.com/search?content_id=221345241&content_type=Article&match_order=1&q=%E6%95%B0%E6%8D%AE%E7%BB%93%E6
+
+...
+
+### 2.4 着色器变种
+[移动平台](https://zhida.zhihu.com/search?content_id=221345241&content_type=Article&match_order=1&q=%E7%A7%BB%E5%8A%A8%E5%B9%B3%E5%8F%B0&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU1OTMsInEiOiLnp7vliqjlubPlj7AiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMjEzNDUyNDEsImNvbnRlbnRf
+
+...
+
+[动态控制](https://zhida.zhihu.com/search?content_id=221345241&content_type=Article&match_order=1&q=%E5%8A%A8%E6%80%81%E6%8E%A7%E5%88%B6&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU1OTMsInEiOiLliqjmgIHmjqfliLYiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMjEzNDUyNDEsImNvbnRlbnRf
+
+...
+
+### 2.5 着色器数据处理工具链
+[最优化](https://zhida.zhihu.com/search?content_id=221345241&content_type=Article&match_order=1&q=%E6%9C%80%E4%BC%98%E5%8C%96&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU1OTMsInEiOiLmnIDkvJjljJYiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMjEzNDUyNDEsImNvbnRlbnRfdHlwZSI6I
+
+...
+
+[数据压缩](https://zhida.zhihu.com/search?content_id=221345241&content_type=Article&match_order=1&q=%E6%95%B0%E6%8D%AE%E5%8E%8B%E7%BC%A9&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU1OTMsInEiOiLmlbDmja7ljovnvKkiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMjEzNDUyNDEsImNvbnR
+
+...
+
+[压缩算法](https://zhida.zhihu.com/search?content_id=221345241&content_type=Article&match_order=1&q=%E5%8E%8B%E7%BC%A9%E7%AE%97%E6%B3%95&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjU1OTMsInEiOiLljovnvKnnrpfms5UiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMjEzNDUyNDEsImNvbnR

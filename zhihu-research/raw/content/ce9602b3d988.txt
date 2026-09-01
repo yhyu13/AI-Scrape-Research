@@ -1,0 +1,48 @@
+# 真正好玩的 AI 原生游戏
+## 起
+Studio](https://zhida.zhihu.com/search?content_id=271252599&content_type=Article&match_order=1&q=Meshy+Game+Studio&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODQzNDIyODEsInEiOiJNZXNoeSBHYW1lIFN0dWRpbyIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjI3MTI1MjU5OSwiY29udGVudF90eXBlIjoiQXJ0aWNsZS
+
+...
+
+Number》](https://zhida.zhihu.com/search?content_id=271252599&content_type=Article&match_order=1&q=%E3%80%8ANot+a+Number%E3%80%8B&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODQzNDIyODEsInEiOiLjgIpOb3QgYSBOdW1iZXLjgIsiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzEyNTI1OTksImNvbnRlbnRfdHlw
+
+...
+
+## AI 目前真的让游戏变得更好玩了吗？
+3](https://zhida.zhihu.com/search?content_id=271252599&content_type=Article&match_order=1&q=Genie+3&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODQzNDIyODEsInEiOiJHZW5pZSAzIiwiemhpZGFfc291cmNlIjoiZW50aXR5IiwiY29udGVudF9pZCI6MjcxMjUyNTk5LCJjb250ZW50X3R5cGUiOiJBcnRpY2xlIiwibWF0Y2hf
+b3JkZXIiOjEsInpkX3Rva2VuIjpudWxsfQ.rgJThRaeRZuZb-PkLWIHGLOqqj6oAS1uwEkU9DqysBA&zhida_source=entity) 的 “世界模型路线”。我花了 $200 去玩了 Genie 3，发现几个问题：这个产品基本上是一个风景模拟器，但是一个好玩的游戏有机制、美学、剧情等等成分，只能看看风景是不够有意思的。如果大家对“世界模型”感兴趣，请移步《硅谷 101》最新一期节目，节目组邀请我发表了一些看法。
+2. AI 对话。
+[Character.ai](https://zhida.zhihu.com/search?content_id=271252599&content_type=Article&match_order=1&q=Character.ai&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODQzNDIyODEsInEiOiJDaGFyYWN0ZXIuYWkiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzEyNTI1OTksImNvbnRlbnRfdHlwZSI
+6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.eTY-29jPjDD76_B17oZxG0mgzSvRHziXxykTaazjg9Q&zhida_source=entity) 类似的应用就是典型的例子，相当于把游戏里面和 NPC 互动功能单独抽出来做成一个互动产品。直到今天，Character.ai 依然有着巨大的流量，不过我自己恐怕不是这个方案的受众。
+3.
+AI 生成图片或者 3D 模型进行换装、UGC。我们也和合作伙伴合作过这个事情。把 Meshy API 接入游戏中，允许玩家生成自己的武器、装备的形象。最后数据跑下来发现玩家只是被广告里面的 AI 两个词吸引了，也许短暂能观察到投放转化率的提升，但是由于简单的 AI 生成素材换皮这事儿其实并不 “好玩”，甚至大部分玩家连提示词都想不出来，很快玩家就流失了，留存率不变甚至变低了，ROI 算不清楚。也许乙女向的游戏里面有一些本方向的机会，可惜我不是受众。
+4.
+
+...
+
+## 如何破局
+_注：游戏玩法（Gameplay）和游戏机制（Game mechanics）两个 terms 经常被混用，行业里也没有统一的定义。我们这里不泾渭分明地区分两个术语，而是将最核心的游戏机制定义为“玩法”。_
+但是要生成游戏机制，谈何容易！目前市面上很多游戏都只是在 “使用 AI 生成素材”，而不是 “由 AI 构成游戏机制本身”，是有原因的。
+既然 “生成玩法和机制” 这个事情已经足够难，游戏行业又是一个存在了几十年、我们得保持敬畏的行业，我们就必须 **专注** 于解决核心问题，暂时放弃对其他方向的追求（比如 AI 生成环境、场景、NPC 等等）。
+综上，第一款游戏，我们 **能且只能** 做 “AI 生成游戏机制” 这件事情。
+
+...
+
+## 站在巨人的肩膀上
+2》](https://zhida.zhihu.com/search?content_id=271252599&content_type=Article&match_order=1&q=%E3%80%8A%E6%9A%97%E9%BB%91%E7%A0%B4%E5%9D%8F%E7%A5%9E+2%E3%80%8B&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODQzNDIyODEsInEiOiLjgIrmmpfpu5HnoLTlnY_npZ4gMuOAiyIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImN
+
+...
+
+**[Noita](https://zhida.zhihu.com/search?content_id=271252599&content_type=Article&match_order=1&q=Noita&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODQzNDIyODEsInEiOiJOb2l0YSIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjI3MTI1MjU5OSwiY29udGVudF90eXBlIjoiQXJ0aWNsZSIsIm1hdGNoX29yZGVyI
+
+...
+
+[《吸血鬼幸存者》](https://zhida.zhihu.com/search?content_id=271252599&content_type=Article&match_order=1&q=%E3%80%8A%E5%90%B8%E8%A1%80%E9%AC%BC%E5%B9%B8%E5%AD%98%E8%80%85%E3%80%8B&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODQzNDIyODEsInEiOiLjgIrlkLjooYDprLzlubjlrZjogIXjgIsiLCJ6aGlkYV9zb3VyY2UiO
+iJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzEyNTI1OTksImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.e_QLi8dwvt3oaCThduME-epYawzo3jNExW0ad3D3sog&zhida_source=entity) 是“类幸存者”游戏的鼻祖，画面算不上最吸引人，但是游戏性极强。 **如果游戏里面的武器能够再丰富一些、合成能够更自由一些，就好了！**
+**[塞尔达传说：王国之泪](https://zhida.zhihu.com/search?content_id=271252599&content_type=Article&match_order=1&q=%E5%A1%9E%E5%B0%94%E8%BE%BE%E4%BC%A0%E8%AF%B4%EF%BC%9A%E7%8E%8B%E5%9B%BD%E4%B9%8B%E6%B3%AA&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODQzNDIyODEsInEiOiLloZ7lsJTovr7kvKDor7TvvJrnjovlm73
+kuYvms6oiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzEyNTI1OTksImNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.eOc455P4_3NbHEfE_m22NaSkpWwNC1COt-xqLrrcbBU&zhida_source=entity) （Totk）** 这个作品我相信不用多说。具体聊一下“余料建造”：把蝙蝠眼睛合成到箭上，就能实现“追踪箭”。青沼大叔演示到这一步的时候，我想很多人都会觉得很惊喜、很想玩。（我最近硬件升级了 Switch
+
+...
+
+## AI 机制生成大模型
+[多模态大模型训练](https://zhida.zhihu.com/search?content_id=271252599&content_type=Article&match_order=1&q=%E5%A4%9A%E6%A8%A1%E6%80%81%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODQzNDIyODEsInEiOiLlpJrmqKHmgIHlpKfmqKHlnovorq3nu4MiLCJ6aGlkYV9zb3VyY2U

@@ -1,0 +1,59 @@
+# 游戏行业的5个AI落地方向
+## 一、为什么AI公司都盯上了游戏？
+[DeepMind](https://zhida.zhihu.com/search?content_id=270494005&content_type=Article&match_order=1&q=DeepMind&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NDgsInEiOiJEZWVwTWluZCIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjI3MDQ5NDAwNSwiY29udGVudF90eXBlIjoiQXJ0aWNsZSIsI
+
+...
+
+Hassabis](https://zhida.zhihu.com/search?content_id=270494005&content_type=Article&match_order=1&q=Demis+Hassabis&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NDgsInEiOiJEZW1pcyBIYXNzYWJpcyIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjI3MDQ5NDAwNSwiY29udGVudF90eXBlIjoi
+
+...
+
+[Atari](https://zhida.zhihu.com/search?content_id=270494005&content_type=Article&match_order=1&q=Atari&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NDgsInEiOiJBdGFyaSIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjI3MDQ5NDAwNSwiY29udGVudF90eXBlIjoiQXJ0aWNsZSIsIm1hdGNoX29
+
+...
+
+[物理交互](https://zhida.zhihu.com/search?content_id=270494005&content_type=Article&match_order=1&q=%E7%89%A9%E7%90%86%E4%BA%A4%E4%BA%92&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NDgsInEiOiLniannkIbkuqTkupIiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzA0OTQwMDUsImNvb
+
+...
+
+## 二、世界模型：听起来很远，其实离研发很近
+[生产链](https://zhida.zhihu.com/search?content_id=270494005&content_type=Article&match_order=1&q=%E7%94%9F%E4%BA%A7%E9%93%BE&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NDgsInEiOiLnlJ_kuqfpk74iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzA0OTQwMDUsImNvbnRlbnRfdHl
+
+...
+
+[UV](https://zhida.zhihu.com/search?content_id=270494005&content_type=Article&match_order=1&q=UV&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NDgsInEiOiJVViIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjI3MDQ5NDAwNSwiY29udGVudF90eXBlIjoiQXJ0aWNsZSIsIm1hdGNoX29yZGVyI
+
+...
+
+## 五、AI重塑玩家体验：从脚本NPC到AI原生交互
+[和平精英](https://zhida.zhihu.com/search?content_id=270494005&content_type=Article&match_order=1&q=%E5%92%8C%E5%B9%B3%E7%B2%BE%E8%8B%B1&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NDgsInEiOiLlkozlubPnsr7oi7EiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzA0OTQwM
+
+...
+
+[布鲁斯](https://zhida.zhihu.com/search?content_id=270494005&content_type=Article&match_order=1&q=%E5%B8%83%E9%B2%81%E6%96%AF&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NDgsInEiOiLluIPpsoHmlq8iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzA0OTQwMDUsImNvbnRlbnR
+
+...
+
+[决策空间](https://zhida.zhihu.com/search?content_id=270494005&content_type=Article&match_order=1&q=%E5%86%B3%E7%AD%96%E7%A9%BA%E9%97%B4&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NDgsInEiOiLlhrPnrZbnqbrpl7QiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzA0OTQwM
+
+...
+
+[设计范式](https://zhida.zhihu.com/search?content_id=270494005&content_type=Article&match_order=1&q=%E8%AE%BE%E8%AE%A1%E8%8C%83%E5%BC%8F&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NDgsInEiOiLorr7orqHojIPlvI8iLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzA0OTQwM
+
+...
+
+[内容安全](https://zhida.zhihu.com/search?content_id=270494005&content_type=Article&match_order=1&q=%E5%86%85%E5%AE%B9%E5%AE%89%E5%85%A8&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NDgsInEiOiLlhoXlrrnlronlhagiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzA0OTQwM
+
+...
+
+## 六、一个结构性问题：AI公司有技术没场景，游戏公司有场景没技术
+[Anthropic](https://zhida.zhihu.com/search?content_id=270494005&content_type=Article&match_order=1&q=Anthropic&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NDgsInEiOiJBbnRocm9waWMiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyNzA0OTQwMDUsImNvbnRlbnRfdHlw
+
+...
+
+[ChatGPT](https://zhida.zhihu.com/search?content_id=270494005&content_type=Article&match_order=1&q=ChatGPT&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NDgsInEiOiJDaGF0R1BUIiwiemhpZGFfc291cmNlIjoiZW50aXR5IiwiY29udGVudF9pZCI6MjcwNDk0MDA1LCJjb250ZW50X3R5cGUiOiJB
+
+...
+
+## 七、结语：这些方向对游戏研发团队意味着什么
+[通用AI](https://zhida.zhihu.com/search?content_id=270494005&content_type=Article&match_order=1&q=%E9%80%9A%E7%94%A8AI&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjc4NDgsInEiOiLpgJrnlKhBSSIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjI3MDQ5NDAwNSwiY29udGVudF90eXBlIjoi

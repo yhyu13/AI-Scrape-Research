@@ -1,0 +1,52 @@
+# 浅谈延迟渲染、移动GPU架构和Metal
+快手Y-tech
+快手Y-tech
+让高质量内容创作及新一代互动体验进入到普惠时代
+[](https://link.zhihu.com/?target=https%3A//mp.weixin.qq.com/s/Vx6zPdcKyUfaeBE_pjGg3g)
+
+...
+
+[架构分析](https://zhida.zhihu.com/search?content_id=225347767&content_type=Article&match_order=1&q=%E6%9E%B6%E6%9E%84%E5%88%86%E6%9E%90&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjY3MTcsInEiOiLmnrbmnoTliIbmnpAiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMjUzNDc3NjcsI
+
+...
+
+[实时渲染](https://zhida.zhihu.com/search?content_id=225347767&content_type=Article&match_order=1&q=%E5%AE%9E%E6%97%B6%E6%B8%B2%E6%9F%93&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjY3MTcsInEiOiLlrp7ml7bmuLLmn5MiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMjUzNDc3NjcsI
+mNvbnRlbnRfdHlwZSI6IkFydGljbGUiLCJtYXRjaF9vcmRlciI6MSwiemRfdG9rZW4iOm51bGx9.liJjSWWatjP7P3UaYd1HlXGkvlrMJJ_1wLpskAhbx1c&zhida_source=entity) 有了解的小伙伴想必听过前向渲染(Forward Rendering)，或许还对延迟渲染(Deferred Rendering)或者他的后继者Deferred lighting延迟光照有所耳闻。Deferred Rendering一般不会单独出现，有时还会带上tile-base这小朋友。偶尔还会有forward
+plus这小哥带着他的cluster-base朋友出来添乱。今天这篇文章会给大家聊聊前向渲染和延迟渲染这两位同学，当然主要是这位还没有在移动端取得成功的延迟渲染，并说说他相对不为人所知的原因，还有我们这些从业者想把他推出去变成当红炸子鸡的努力。
+
+...
+
+## **0x01 前向渲染**
+贴一下前向渲染的伪代码：
+这位直接了当的老哥有如下特点：
+* 先执行着色计算，再执行
+[深度测试](https://zhida.zhihu.com/search?content_id=225347767&content_type=Article&match_order=1&q=%E6%B7%B1%E5%BA%A6%E6%B5%8B%E8%AF%95&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjY3MTcsInEiOiLmt7HluqbmtYvor5UiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMjUzNDc3NjcsImNvbnRl
+
+...
+
+[后处理](https://zhida.zhihu.com/search?content_id=225347767&content_type=Article&match_order=1&q=%E5%90%8E%E5%A4%84%E7%90%86&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjY3MTcsInEiOiLlkI7lpITnkIYiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMjUzNDc3NjcsImNvbnRlbnRfdHlwZSI6Ik
+
+...
+
+## **0x02 延迟渲染**
+[G-Buffer](https://zhida.zhihu.com/search?content_id=225347767&content_type=Article&match_order=3&q=G-Buffer&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjY3MTcsInEiOiJHLUJ1ZmZlciIsInpoaWRhX3NvdXJjZSI6ImVudGl0eSIsImNvbnRlbnRfaWQiOjIyNTM0Nzc2NywiY29udGVudF90eXBlIjoiQXJ0aWNsZSIsIm1h
+
+...
+
+[分块延迟渲染](https://zhida.zhihu.com/search?content_id=225347767&content_type=Article&match_order=3&q=%E5%88%86%E5%9D%97%E5%BB%B6%E8%BF%9F%E6%B8%B2%E6%9F%93&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjY3MTcsInEiOiLliIblnZflu7bov5_muLLmn5MiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50
+
+...
+
+## **0x03 分块延迟渲染**
+[光源列表](https://zhida.zhihu.com/search?content_id=225347767&content_type=Article&match_order=1&q=%E5%85%89%E6%BA%90%E5%88%97%E8%A1%A8&zd_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJ6aGlkYV9zZXJ2ZXIiLCJleHAiOjE3ODgzMjY3MTcsInEiOiLlhYnmupDliJfooagiLCJ6aGlkYV9zb3VyY2UiOiJlbnRpdHkiLCJjb250ZW50X2lkIjoyMjUzNDc3NjcsImNvbn
+
+...
+
+## **参考文献**
+1. [forward-rendering-vs-deferred-rendering]
+[https:// gamedevelopment.tutsplus.com /articles/forward-rendering-vs-deferred-rendering--gamedev-12342](https://link.zhihu.com/?target=https%3A//gamedevelopment.tutsplus.com/articles/forward-rendering-vs-deferred-rendering--gamedev-12342)
+2. [《Real-Time Rendering 3rd 第七章续 · 延迟渲染]
+[https:// blog.csdn.net/poem_qian mo/article/details/77142101?utm_source=blogxgwz4](https://link.zhihu.com/?target=https%3A//blog.csdn.net/poem_qianmo/article/details/77142101%3Futm_source%3Dblogxgwz4)
+3. [Rendering a Scene with Deferred Lighting]
+[https:// developer.apple.com/doc umentation/metal/rendering_a_scene_with_deferred_lighting](https://link.zhihu.com/?target=https%3A//developer.apple.com/documentation/metal/rendering_a_scene_with_deferred_lighting)
+4. [针对移动端TBDR架构GPU特性的渲染优化]
