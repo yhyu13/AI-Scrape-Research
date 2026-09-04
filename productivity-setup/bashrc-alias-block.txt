@@ -1,0 +1,28 @@
+# Paste into ~/.bashrc (git-bash) or ~/.zshrc (WSL/macOS/Linux).
+# Requires: starship, zoxide, fzf, ripgrep, bat, eza, git-delta, gh, jq.
+
+# Prompt
+eval "$(starship init bash)"   # zsh: eval "$(starship init zsh)"
+
+# Directory jump (learns your habits)
+eval "$(zoxide init bash)"     # zsh: eval "$(zoxide init zsh)"
+
+# Fuzzy finder (Ctrl-R history, Ctrl-T files)
+source /usr/share/doc/fzf/examples/key-bindings.bash   # adjust path per install
+source /usr/share/doc/fzf/examples/completion.bash
+
+# Nicer replacements (soft aliases, not for scripts)
+alias cat="bat"
+alias ls="eza"
+alias ll="eza -la --git"
+alias grep="rg"
+alias diff="git diff --no-index"   # or git-delta via git config
+
+# Git
+alias gs="git status -sb"
+alias gl="git log --oneline --graph --decorate -20"
+alias gd="git diff"
+
+# History searching via fzf (if Atuin not installed)
+# Ctrl-R is wired by the fzf bindings above; install Atuin for SQLite searchable history:
+#   eval "$(atuin init bash)"
