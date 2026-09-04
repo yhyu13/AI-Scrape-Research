@@ -1,0 +1,664 @@
+[
+  {
+    "full_name": "PrimeIntellect-ai/prime-agent",
+    "html_url": "https://github.com/PrimeIntellect-ai/prime-agent",
+    "stars": 19697,
+    "description": "A self-improving RLM agent for coding workflows and long-running autonomous tasks.",
+    "language": "TypeScript",
+    "topics": [],
+    "pushed_at": "2026-09-02",
+    "categories": [
+      "self-improving code"
+    ]
+  },
+  {
+    "full_name": "MervinPraison/PraisonAI",
+    "html_url": "https://github.com/MervinPraison/PraisonAI",
+    "stars": 9003,
+    "description": "PraisonAI 🦞 — Hire a 24/7 AI Workforce. Stop writing boilerplate and start shipping autonomous self-improving agents that research, plan, code, and execute tasks. Deployed in 5 lines of code with built-in memory, RAG, and support for 100+ LLMs.",
+    "language": "Python",
+    "topics": [
+      "agents",
+      "ai",
+      "ai-agent-framework",
+      "ai-agent-sdk",
+      "ai-agents",
+      "ai-agents-framework",
+      "ai-agents-sdk",
+      "ai-framwork",
+      "aiagent",
+      "aiagentframework",
+      "aiagents",
+      "aiagentsframework",
+      "framework",
+      "hermes",
+      "hermes-agent",
+      "multi-agent",
+      "multi-agent-system",
+      "multi-agents",
+      "multi-ai-agents",
+      "openclaw"
+    ],
+    "pushed_at": "2026-09-03",
+    "categories": [
+      "self-improving code"
+    ]
+  },
+  {
+    "full_name": "jnMetaCode/superpowers-zh",
+    "html_url": "https://github.com/jnMetaCode/superpowers-zh",
+    "stars": 7952,
+    "description": "🦸 AI 编程超能力 · 中文增强版 — superpowers（116k+ ⭐）完整汉化 + 6 个中国原创 skills，让 Claude Code / Copilot CLI / Hermes Agent / Cursor / Windsurf / Kiro / Gemini CLI 等 16 款 AI 编程工具真正会干活",
+    "language": "JavaScript",
+    "topics": [
+      "agent-skills",
+      "agentic-coding",
+      "ai-coding",
+      "chinese",
+      "claude-code",
+      "code-review",
+      "cursor",
+      "gemini-cli",
+      "kiro",
+      "mcp",
+      "npm-package",
+      "prompt-engineering",
+      "skills",
+      "superpowers",
+      "tdd",
+      "trae"
+    ],
+    "pushed_at": "2026-09-02",
+    "categories": [
+      "agent tdd 2"
+    ]
+  },
+  {
+    "full_name": "gsd-build/gsd-2",
+    "html_url": "https://github.com/gsd-build/gsd-2",
+    "stars": 7771,
+    "description": "A powerful meta-prompting, context engineering and spec-driven development system that enables agents to work for long periods of time autonomously without losing track of the big picture",
+    "language": "TypeScript",
+    "topics": [
+      "context-engineering",
+      "meta-prompting",
+      "spec-driven-development"
+    ],
+    "pushed_at": "2026-05-22",
+    "categories": [
+      "sdd pipeline"
+    ]
+  },
+  {
+    "full_name": "SWE-agent/mini-swe-agent",
+    "html_url": "https://github.com/SWE-agent/mini-swe-agent",
+    "stars": 6921,
+    "description": "The 100 line AI agent that solves GitHub issues or helps you in your command line. Radically simple, no huge configs, no giant monorepo—but scores >74% on SWE-bench verified!",
+    "language": "Python",
+    "topics": [
+      "agent",
+      "agentic-ai",
+      "agentic-ai-cli",
+      "ai",
+      "ai-agent",
+      "textual"
+    ],
+    "pushed_at": "2026-08-31",
+    "categories": [
+      "bench optimization"
+    ]
+  },
+  {
+    "full_name": "buildermethods/agent-os",
+    "html_url": "https://github.com/buildermethods/agent-os",
+    "stars": 5364,
+    "description": "Agent OS is a system for injecting your codebase standards and writing better specs for spec-driven development.",
+    "language": "Shell",
+    "topics": [],
+    "pushed_at": "2026-08-29",
+    "categories": [
+      "sdd pipeline"
+    ]
+  },
+  {
+    "full_name": "gemini-cli-extensions/conductor",
+    "html_url": "https://github.com/gemini-cli-extensions/conductor",
+    "stars": 3726,
+    "description": "A plugin for AI coding agents (Antigravity, Claude Code) enabling Spec-Driven Development to specify, plan, and implement software features.",
+    "language": "Python",
+    "topics": [
+      "antigravity",
+      "antigravity-cli",
+      "antigravity-cli-plugins",
+      "gemini",
+      "google",
+      "spec-driven-development"
+    ],
+    "pushed_at": "2026-09-01",
+    "categories": [
+      "sdd pipeline"
+    ]
+  },
+  {
+    "full_name": "smallcloudai/refact",
+    "html_url": "https://github.com/smallcloudai/refact",
+    "stars": 3540,
+    "description": "AI Agent that handles engineering tasks end-to-end: integrates with developers’ tools, plans, executes, and iterates until it achieves a successful result.",
+    "language": "Rust",
+    "topics": [
+      "ai-agent",
+      "developer-tools",
+      "enterprise",
+      "fine-tuning",
+      "on-prem",
+      "open-source",
+      "rag",
+      "self-hosted",
+      "swe-bench",
+      "vscode"
+    ],
+    "pushed_at": "2026-05-30",
+    "categories": [
+      "bench optimization"
+    ]
+  },
+  {
+    "full_name": "sdi2200262/agentic-project-management",
+    "html_url": "https://github.com/sdi2200262/agentic-project-management",
+    "stars": 2400,
+    "description": "A framework for managing complex projects with spec-driven multi-agent workflows.",
+    "language": "JavaScript",
+    "topics": [],
+    "pushed_at": "2026-06-08",
+    "categories": [
+      "sdd pipeline"
+    ]
+  },
+  {
+    "full_name": "dadhi/FastExpressionCompiler",
+    "html_url": "https://github.com/dadhi/FastExpressionCompiler",
+    "stars": 1375,
+    "description": "Fast Compiler for C# Expression Trees and the lightweight LightExpression alternative. Diagnostic and code generation tools for the expressions.",
+    "language": "C#",
+    "topics": [
+      "benchmark",
+      "closure",
+      "code-generation",
+      "compiler",
+      "delegate",
+      "delegates",
+      "dryioc",
+      "expression-tree",
+      "il-optimizations",
+      "performance"
+    ],
+    "pushed_at": "2026-08-19",
+    "categories": [
+      "code eval benchmark"
+    ]
+  },
+  {
+    "full_name": "Gentleman-Programming/agent-teams-lite",
+    "html_url": "https://github.com/Gentleman-Programming/agent-teams-lite",
+    "stars": 1249,
+    "description": "Spec-Driven Development with AI Sub-Agents. An orchestrator + 9 specialized sub-agents for structured feature development. Zero dependencies. Pure Markdown. Works with Claude Code, OpenCode, Cursor, and more.",
+    "language": "Shell",
+    "topics": [],
+    "pushed_at": "2026-03-26",
+    "categories": [
+      "sdd pipeline"
+    ]
+  },
+  {
+    "full_name": "modu-ai/moai-adk",
+    "html_url": "https://github.com/modu-ai/moai-adk",
+    "stars": 1195,
+    "description": "Agentic development harness for Claude Code — SPEC-driven plan/run/sync, TRUST 5 quality gates, model+effort routing, and Claude×GLM multi-LLM cost control. Single Go binary, 16 languages, zero deps.",
+    "language": "Go",
+    "topics": [
+      "agentic-ai",
+      "agentic-coding",
+      "agentic-workflow",
+      "ai-agent",
+      "ai-coding",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "cli-tool",
+      "code-generation",
+      "code-quality",
+      "ddd",
+      "developer-tools",
+      "go",
+      "golang",
+      "llm",
+      "multi-agent",
+      "spec-driven-development",
+      "tdd",
+      "vibe-coding"
+    ],
+    "pushed_at": "2026-09-03",
+    "categories": [
+      "agent tdd 2",
+      "sdd pipeline"
+    ]
+  },
+  {
+    "full_name": "open-gsd/gsd-pi",
+    "html_url": "https://github.com/open-gsd/gsd-pi",
+    "stars": 1193,
+    "description": "A powerful meta-prompting, context engineering and spec-driven development system that enables agents to work for long periods of time autonomously without losing track of the big picture",
+    "language": "TypeScript",
+    "topics": [
+      "context-engineering",
+      "meta-prompting",
+      "spec-driven-development"
+    ],
+    "pushed_at": "2026-09-02",
+    "categories": [
+      "sdd pipeline"
+    ]
+  },
+  {
+    "full_name": "withkynam/vibecode-pro-max-kit",
+    "html_url": "https://github.com/withkynam/vibecode-pro-max-kit",
+    "stars": 1113,
+    "description": "Your AI forgets. This remembers. Spec-driven coding harness for vibecoders, product owners, CEOs and real builders — self-improving context memory, 15 agents, 33 skills working with /goal, agent-team, & workflow on autopilot loops with 0 need for human gate. Kills context rot, ships features, not spaghetti. Claude Code & Codex. Any stack",
+    "language": "JavaScript",
+    "topics": [
+      "agentic",
+      "ai-agents",
+      "ai-coding-assistant",
+      "ai-development",
+      "ai-workflow",
+      "anthropic",
+      "claude",
+      "claude-code",
+      "cli-tools",
+      "code-quality",
+      "codex",
+      "coding-agents",
+      "cursor",
+      "developer-tools",
+      "llm",
+      "openai",
+      "prompt-engineering",
+      "typescript",
+      "vibe-coding",
+      "vibecoding"
+    ],
+    "pushed_at": "2026-06-21",
+    "categories": [
+      "sdd pipeline",
+      "self-improving code"
+    ]
+  },
+  {
+    "full_name": "199-biotechnologies/claude-deep-research-skill",
+    "html_url": "https://github.com/199-biotechnologies/claude-deep-research-skill",
+    "stars": 1007,
+    "description": "Enterprise-grade deep research skill for Claude Code with 8-phase pipeline, source credibility scoring, and automated validation. Outperforms OpenAI, Gemini, and Claude Desktop in quality and verification.",
+    "language": "Python",
+    "topics": [],
+    "pushed_at": "2026-04-11",
+    "categories": [
+      "code quality score"
+    ]
+  },
+  {
+    "full_name": "zhu1090093659/spec_driven_develop",
+    "html_url": "https://github.com/zhu1090093659/spec_driven_develop",
+    "stars": 976,
+    "description": "Spec-driven development workflow for AI coding agents: architecture-first planning, task decomposition, GitHub Issue/PR tracking, Deep Discuss, and adaptive control for Claude Code, Codex, Cursor, and other Markdown-capable agents.",
+    "language": "Shell",
+    "topics": [
+      "ai-agent",
+      "ai-assisted-development",
+      "ai-coding-assistant",
+      "claude-code",
+      "codex",
+      "cursor",
+      "dev-workflow",
+      "developer-tools",
+      "engineering-cybernetics",
+      "github-issues",
+      "llm",
+      "markdown",
+      "project-planning",
+      "prompt-engineering",
+      "skills",
+      "software-architecture",
+      "software-engineering",
+      "spec-driven-development",
+      "structured-thinking",
+      "task-decomposition"
+    ],
+    "pushed_at": "2026-07-26",
+    "categories": [
+      "sdd pipeline"
+    ]
+  },
+  {
+    "full_name": "xvirobotics/metabot",
+    "html_url": "https://github.com/xvirobotics/metabot",
+    "stars": 973,
+    "description": "构建受监督的、自我进化的 Agent 组织的基础设施 | Infrastructure for supervised, self-improving agent organization. 飞书/Telegram 手机端运行 Claude Code 或 Kimi Code（双引擎，两家原生订阅直接用），共享记忆、Agent 工厂、定时任务、通信总线。",
+    "language": "TypeScript",
+    "topics": [
+      "agent-native",
+      "agent-organization",
+      "ai-agent",
+      "anthropic",
+      "claude-agent-sdk",
+      "claude-code",
+      "feishu",
+      "feishu-bot",
+      "kimi",
+      "kimi-code",
+      "lark",
+      "metamemory",
+      "metaskill",
+      "moonshot",
+      "multi-agent",
+      "self-improving",
+      "task-scheduler",
+      "telegram-bot",
+      "voice-assistant",
+      "wechat-bot"
+    ],
+    "pushed_at": "2026-09-02",
+    "categories": [
+      "self-improving code"
+    ]
+  },
+  {
+    "full_name": "Kulaxyz/self-learning-skills",
+    "html_url": "https://github.com/Kulaxyz/self-learning-skills",
+    "stars": 945,
+    "description": "A self-improving skill for AI coding agents (Claude Code, Cursor, AGENTS.md): recognize a hard-won golden path in a session and harvest it into a reusable skill/rule for next time.",
+    "language": "",
+    "topics": [],
+    "pushed_at": "2026-07-01",
+    "categories": [
+      "self-improving code"
+    ]
+  },
+  {
+    "full_name": "augmentcode/augment-swebench-agent",
+    "html_url": "https://github.com/augmentcode/augment-swebench-agent",
+    "stars": 882,
+    "description": "The #1 open-source SWE-bench Verified implementation",
+    "language": "Python",
+    "topics": [],
+    "pushed_at": "2026-08-21",
+    "categories": [
+      "bench optimization"
+    ]
+  },
+  {
+    "full_name": "china-qijizhifeng/agentic-harness-engineering",
+    "html_url": "https://github.com/china-qijizhifeng/agentic-harness-engineering",
+    "stars": 867,
+    "description": "Official AHE code — Agentic Harness Engineering: observability-driven automatic evolution of coding-agent harnesses (concurrent w/ meta-harness). NexAU-AHE reaches 84.7% ± 2.1 pass@1 on Terminal-Bench 2 (GPT-5.5). Lifts GPT-5.4 69.7→77.0% over 10 iters, beats Codex/ACE/Training-Free GRPO; frozen harness transfers to SWE-bench-Verified.",
+    "language": "Python",
+    "topics": [],
+    "pushed_at": "2026-08-03",
+    "categories": [
+      "bench optimization"
+    ]
+  },
+  {
+    "full_name": "MageByte-Zero/spec-superflow",
+    "html_url": "https://github.com/MageByte-Zero/spec-superflow",
+    "stars": 781,
+    "description": "源码级融合 OpenSpec 规划引擎 + Superpowers 执行纪律的 AI 编程工作流插件。17 平台支持，9 skills，Spec-first，契约驱动。",
+    "language": "JavaScript",
+    "topics": [
+      "ai-coding",
+      "amazon-q",
+      "claude-code",
+      "cline",
+      "codex",
+      "copilot-cli",
+      "cursor",
+      "gemini-cli",
+      "opencode",
+      "opensource",
+      "openspec",
+      "skills",
+      "spec-driven-development",
+      "spec-first",
+      "superpowers",
+      "tdd",
+      "trae",
+      "windsurf",
+      "workflow"
+    ],
+    "pushed_at": "2026-09-02",
+    "categories": [
+      "sdd+tdd combo"
+    ]
+  },
+  {
+    "full_name": "angular/web-codegen-scorer",
+    "html_url": "https://github.com/angular/web-codegen-scorer",
+    "stars": 775,
+    "description": "Web Codegen Scorer is a tool for evaluating the quality of web code generated by LLMs.",
+    "language": "TypeScript",
+    "topics": [
+      "benchmarking",
+      "codegen",
+      "evaluation",
+      "llm-coding"
+    ],
+    "pushed_at": "2026-05-05",
+    "categories": [
+      "code quality score"
+    ]
+  },
+  {
+    "full_name": "AmazingAng/old-coder",
+    "html_url": "https://github.com/AmazingAng/old-coder",
+    "stars": 708,
+    "description": "An old coder's strategy for the agent era: don't read the code — make it run the gauntlet. Evidence-first development skill for coding agents, inspired by Uncle Bob.",
+    "language": "Python",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "ai-coding",
+      "claude-code",
+      "code-quality",
+      "codex",
+      "cursor",
+      "llm",
+      "mutation-testing",
+      "property-based-testing",
+      "skills",
+      "software-testing",
+      "spec-driven-development",
+      "tdd"
+    ],
+    "pushed_at": "2026-08-18",
+    "categories": [
+      "agent tdd 2"
+    ]
+  },
+  {
+    "full_name": "sandroandric/AgentHandover",
+    "html_url": "https://github.com/sandroandric/AgentHandover",
+    "stars": 699,
+    "description": "What if OpenClaw, Claude Code, Codex etc. knew how to do your work without you saying it? AgentHandover observes you, learns and teaches your agents with self-improving skills.",
+    "language": "Python",
+    "topics": [],
+    "pushed_at": "2026-06-08",
+    "categories": [
+      "self-improving code"
+    ]
+  },
+  {
+    "full_name": "shotgun-sh/shotgun",
+    "html_url": "https://github.com/shotgun-sh/shotgun",
+    "stars": 682,
+    "description": "Spec Driven Development 🤠 Write codebase-aware specs for AI coding agents so they don't derail.",
+    "language": "Python",
+    "topics": [
+      "cli",
+      "codebase-indexing",
+      "developer-tools",
+      "prd",
+      "spec-driven-development",
+      "specification-generation",
+      "technical-documentation"
+    ],
+    "pushed_at": "2026-06-02",
+    "categories": [
+      "sdd pipeline"
+    ]
+  },
+  {
+    "full_name": "devoxx/DevoxxGenieIDEAPlugin",
+    "html_url": "https://github.com/devoxx/DevoxxGenieIDEAPlugin",
+    "stars": 677,
+    "description": "DevoxxGenie is an agentic plugin for IntelliJ IDEA that uses local LLM's (Ollama, LMStudio, GPT4All, Jan and Llama.cpp) and Cloud based LLMs to help review, test, explain your project code. Latest version now also supports Spec Driven Development with CLI Runners.",
+    "language": "Java",
+    "topics": [
+      "anthropic",
+      "azure-ai",
+      "chatgpt",
+      "chatgpt-api",
+      "claude-3",
+      "claude-ai",
+      "copilot",
+      "copilot-chat",
+      "gemini",
+      "genai",
+      "gpt4all",
+      "groq",
+      "intellij-plugin",
+      "java",
+      "llm",
+      "lmstudio",
+      "mistral",
+      "ollama",
+      "openai",
+      "spec-driven-development"
+    ],
+    "pushed_at": "2026-08-31",
+    "categories": [
+      "sdd pipeline"
+    ]
+  },
+  {
+    "full_name": "ThibautBaissac/rails_ai_agents",
+    "html_url": "https://github.com/ThibautBaissac/rails_ai_agents",
+    "stars": 659,
+    "description": "Specialized AI skills, agents, rules and hooks for modern Rails AI driven-development + Spec-Driven-Development kit + MCP",
+    "language": "Shell",
+    "topics": [],
+    "pushed_at": "2026-06-01",
+    "categories": [
+      "sdd pipeline"
+    ]
+  },
+  {
+    "full_name": "nWave-ai/nWave",
+    "html_url": "https://github.com/nWave-ai/nWave",
+    "stars": 603,
+    "description": "AI agents that guide you from idea to working code, with you in control at every step.",
+    "language": "Python",
+    "topics": [
+      "agentic-ai",
+      "agentic-coding",
+      "agentic-framework",
+      "agentic-workflow",
+      "ai",
+      "atdd",
+      "bdd",
+      "claude-code",
+      "claude-code-cli",
+      "claude-code-commands",
+      "claude-code-hooks",
+      "claude-code-skills",
+      "claude-code-subagents",
+      "devops",
+      "lean-ux",
+      "opencode",
+      "software-architecture",
+      "software-craftmanship",
+      "tdd"
+    ],
+    "pushed_at": "2026-08-30",
+    "categories": [
+      "agent tdd 2"
+    ]
+  },
+  {
+    "full_name": "astrio-labs/forall",
+    "html_url": "https://github.com/astrio-labs/forall",
+    "stars": 598,
+    "description": "Forall (∀) is a coding agent from Astrio that helps developers build correct software by generating spec-driven code alongside machine-checkable proofs.",
+    "language": "Rust",
+    "topics": [
+      "c",
+      "java",
+      "rust",
+      "typescript"
+    ],
+    "pushed_at": "2026-08-27",
+    "categories": [
+      "sdd pipeline"
+    ]
+  },
+  {
+    "full_name": "ramziddin/solid-skills",
+    "html_url": "https://github.com/ramziddin/solid-skills",
+    "stars": 580,
+    "description": "AI agent skill for writing senior-engineer quality code through SOLID principles, TDD, and clean architecture",
+    "language": "",
+    "topics": [],
+    "pushed_at": "2026-04-13",
+    "categories": [
+      "agent tdd 2"
+    ]
+  },
+  {
+    "full_name": "bigcode-project/bigcodebench",
+    "html_url": "https://github.com/bigcode-project/bigcodebench",
+    "stars": 519,
+    "description": "[ICLR'25] BigCodeBench: Benchmarking Code Generation Towards AGI",
+    "language": "Python",
+    "topics": [
+      "agent",
+      "agents",
+      "benchmark",
+      "chatgpt",
+      "claude-3",
+      "code-generation",
+      "deepseek",
+      "function-calling",
+      "gemini",
+      "gpt-4",
+      "instruction-following",
+      "large-language-models",
+      "llm",
+      "program-synthesis",
+      "tool-use"
+    ],
+    "pushed_at": "2026-01-03",
+    "categories": [
+      "code eval benchmark"
+    ]
+  },
+  {
+    "full_name": "scaleapi/SWE-bench_Pro-os",
+    "html_url": "https://github.com/scaleapi/SWE-bench_Pro-os",
+    "stars": 518,
+    "description": "SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?",
+    "language": "Python",
+    "topics": [],
+    "pushed_at": "2026-05-18",
+    "categories": [
+      "bench optimization"
+    ]
+  }
+]

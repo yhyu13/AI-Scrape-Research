@@ -17,6 +17,9 @@ Workspace for AI-driven web scraping and research — using AI to scrape, collec
   - `top100.json` — selected structured data (title/url/votes/year/tag).
   - `results.json` — full 231-candidate extraction (dates + 赞同数).
   - `README.md` — method (search-engine enumeration + full-text extraction, since Zhihu's own API is login-walled).
+- `compound-dev-loop/` — research on the **compound method** where one AI agent runs 7×24 doing TDD + SDD + score/benchmark-optimization *at the same time* (one loop, not three jobs). Curated (~40 repos + Kitchen Loop & Darwin Gödel Machine papers), GitHub API-verified.
+  - `COMPOUND_DEV_LOOP.md` — curated index: 3 axes (SDD/tests/score-oracle) + the compound loops that fuse all three + an honest-metric scoring methodology + a wiring recipe.
+  - `fetch.py` / `fetch_c.py` / `verify.py` — live GitHub search + primary-source verification scripts, plus their raw JSON (`results.json`, `results_c.json`, `verify.json`).
 - `web-agent-research/` — AI agent website-building ecosystem (skills + MCP servers + builders), primary-source cited.
   - `WEBSITE_BUILDING_SKILLS.md` — 24 SKILL.md skills for frontend/web dev (design, React/Next.js, component libs, testing, deploy).
   - `WEB_DEV_MCP_SERVERS.md` — 20 MCP servers for building/testing/debugging sites (browser, design-to-code, deploy, a11y/perf, search).

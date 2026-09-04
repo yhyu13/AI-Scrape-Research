@@ -1,0 +1,657 @@
+[
+  {
+    "full_name": "rohitg00/agentmemory",
+    "html_url": "https://github.com/rohitg00/agentmemory",
+    "stars": 27943,
+    "description": "#1 Persistent memory for AI coding agents based on real-world benchmarks",
+    "language": "TypeScript",
+    "topics": [
+      "agentmemory",
+      "agents",
+      "ai",
+      "claude",
+      "claudecode",
+      "codex",
+      "copilot",
+      "cursor",
+      "genai",
+      "harness",
+      "hermes",
+      "memory",
+      "openclaw"
+    ],
+    "pushed_at": "2026-08-31",
+    "categories": [
+      "agent bench"
+    ]
+  },
+  {
+    "full_name": "trycua/cua",
+    "html_url": "https://github.com/trycua/cua",
+    "stars": 22130,
+    "description": "Scale computer-use 2.0 with open-source drivers, cross-OS fleets, and benchmarks for training, evaluation, and data generation.",
+    "language": "HTML",
+    "topics": [
+      "agent",
+      "ai-agent",
+      "apple",
+      "computer-use",
+      "computer-use-agent",
+      "containerization",
+      "cua",
+      "desktop-automation",
+      "hacktoberfest",
+      "lume",
+      "macos",
+      "manus",
+      "operator",
+      "swift",
+      "virtualization",
+      "virtualization-framework",
+      "windows",
+      "windows-sandbox"
+    ],
+    "pushed_at": "2026-09-03",
+    "categories": [
+      "agent bench"
+    ]
+  },
+  {
+    "full_name": "yzhao062/pyod",
+    "html_url": "https://github.com/yzhao062/pyod",
+    "stars": 9978,
+    "description": "A Python library for anomaly detection across tabular, time series, graph, text, image, and audio data. 60+ detectors, benchmark-backed ADEngine orchestration, and an agentic workflow for AI agents.",
+    "language": "Python",
+    "topics": [
+      "agentic-ai",
+      "anomaly-detection",
+      "data-mining",
+      "data-science",
+      "deep-learning",
+      "foundation-models",
+      "fraud-detection",
+      "graph-anomaly-detection",
+      "image-anomaly-detection",
+      "machine-learning",
+      "multimodal",
+      "nlp-anomaly-detection",
+      "novelty-detection",
+      "out-of-distribution-detection",
+      "outlier-detection",
+      "outlier-ensembles",
+      "time-series",
+      "time-series-anomaly-detection",
+      "unsupervised-learning"
+    ],
+    "pushed_at": "2026-08-19",
+    "categories": [
+      "agent bench"
+    ]
+  },
+  {
+    "full_name": "SWE-agent/mini-swe-agent",
+    "html_url": "https://github.com/SWE-agent/mini-swe-agent",
+    "stars": 6921,
+    "description": "The 100 line AI agent that solves GitHub issues or helps you in your command line. Radically simple, no huge configs, no giant monorepo—but scores >74% on SWE-bench verified!",
+    "language": "Python",
+    "topics": [
+      "agent",
+      "agentic-ai",
+      "agentic-ai-cli",
+      "ai",
+      "ai-agent",
+      "textual"
+    ],
+    "pushed_at": "2026-08-31",
+    "categories": [
+      "swe bench"
+    ]
+  },
+  {
+    "full_name": "AgentOps-AI/agentops",
+    "html_url": "https://github.com/AgentOps-AI/agentops",
+    "stars": 5809,
+    "description": "Python SDK for AI agent monitoring, LLM cost tracking, benchmarking, and more. Integrates with most LLMs and agent frameworks including CrewAI, Agno, OpenAI Agents SDK, Langchain, Autogen, AG2, and CamelAI",
+    "language": "Python",
+    "topics": [
+      "agent",
+      "agentops",
+      "agents-sdk",
+      "ai",
+      "anthropic",
+      "autogen",
+      "cost-estimation",
+      "crewai",
+      "evals",
+      "evaluation-metrics",
+      "groq",
+      "langchain",
+      "llm",
+      "mistral",
+      "ollama",
+      "openai",
+      "openai-agents"
+    ],
+    "pushed_at": "2026-06-25",
+    "categories": [
+      "agent bench"
+    ]
+  },
+  {
+    "full_name": "SWE-bench/SWE-bench",
+    "html_url": "https://github.com/SWE-bench/SWE-bench",
+    "stars": 5767,
+    "description": "SWE-bench: Can Language Models Resolve Real-world Github Issues?",
+    "language": "Python",
+    "topics": [
+      "benchmark",
+      "language-model",
+      "software-engineering"
+    ],
+    "pushed_at": "2026-09-02",
+    "categories": [
+      "swe bench"
+    ]
+  },
+  {
+    "full_name": "Kodezi/Chronos",
+    "html_url": "https://github.com/Kodezi/Chronos",
+    "stars": 4935,
+    "description": "Kodezi Chronos is a debugging-first language model that achieves state-of-the-art results on SWE-bench Lite (80.33%) and 67% real-world fix accuracy, over six times better than GPT-4. Built with Adaptive Graph-Guided Retrieval and Persistent Debug Memory. Model available Q1 2026 via Kodezi OS.",
+    "language": "Java",
+    "topics": [
+      "artificial-intelligence",
+      "autonomous-debugging",
+      "benchmark",
+      "benchmark-report",
+      "bug-fixing",
+      "chronos",
+      "code",
+      "code-analysis",
+      "code-analysis-tool",
+      "code-debugger",
+      "code-understanding",
+      "debugging",
+      "developer-tools",
+      "kodezi",
+      "language-model",
+      "machine-learning",
+      "program-repair",
+      "software-engineering"
+    ],
+    "pushed_at": "2025-11-12",
+    "categories": [
+      "swe bench"
+    ]
+  },
+  {
+    "full_name": "FareedKhan-dev/all-agentic-architectures",
+    "html_url": "https://github.com/FareedKhan-dev/all-agentic-architectures",
+    "stars": 4272,
+    "description": "35 production-grade agentic AI architectures (Reflexion, LATS, GraphRAG, MemGPT, Voyager, BrowserAgent, ...) — a Python library and runnable textbook with multi-provider LLM support and a 17-task benchmark leaderboard.",
+    "language": "Jupyter Notebook",
+    "topics": [
+      "agentic-ai",
+      "ai-agents",
+      "langchain",
+      "langgraph",
+      "langsmith",
+      "llm"
+    ],
+    "pushed_at": "2026-06-22",
+    "categories": [
+      "agent bench"
+    ]
+  },
+  {
+    "full_name": "THUDM/AgentBench",
+    "html_url": "https://github.com/THUDM/AgentBench",
+    "stars": 3712,
+    "description": "A Comprehensive Benchmark to Evaluate LLMs as Agents (ICLR'24)",
+    "language": "Python",
+    "topics": [
+      "chatgpt",
+      "gpt-4",
+      "llm",
+      "llm-agent"
+    ],
+    "pushed_at": "2026-02-08",
+    "categories": [
+      "agent bench"
+    ]
+  },
+  {
+    "full_name": "smallcloudai/refact",
+    "html_url": "https://github.com/smallcloudai/refact",
+    "stars": 3540,
+    "description": "AI Agent that handles engineering tasks end-to-end: integrates with developers’ tools, plans, executes, and iterates until it achieves a successful result.",
+    "language": "Rust",
+    "topics": [
+      "ai-agent",
+      "developer-tools",
+      "enterprise",
+      "fine-tuning",
+      "on-prem",
+      "open-source",
+      "rag",
+      "self-hosted",
+      "swe-bench",
+      "vscode"
+    ],
+    "pushed_at": "2026-05-30",
+    "categories": [
+      "swe bench"
+    ]
+  },
+  {
+    "full_name": "neomjs/neo",
+    "html_url": "https://github.com/neomjs/neo",
+    "stars": 3265,
+    "description": "Neo.mjs is a self-evolving software organism: a professional end-to-end AI engineering team whose cross-model swarm inhabits live apps via Neural Link, Active Hybrid GraphRAG, DreamService, and self-healing loops.",
+    "language": "JavaScript",
+    "topics": [
+      "agent-memory",
+      "ai",
+      "ai-agent",
+      "ai-memory",
+      "context-engineering",
+      "frontend",
+      "frontend-runtime",
+      "graph-rag",
+      "javascript",
+      "json",
+      "knowledge-graph",
+      "llm",
+      "long-term-memory",
+      "mcp",
+      "mcp-server",
+      "multi-agent-systems",
+      "rag",
+      "scene-graph",
+      "semantic-search",
+      "web-workers"
+    ],
+    "pushed_at": "2026-09-02",
+    "categories": [
+      "self evolve code"
+    ]
+  },
+  {
+    "full_name": "xlang-ai/OSWorld",
+    "html_url": "https://github.com/xlang-ai/OSWorld",
+    "stars": 3119,
+    "description": "[NeurIPS 2024] OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments",
+    "language": "Python",
+    "topics": [
+      "agent",
+      "artificial-intelligence",
+      "benchmark",
+      "cli",
+      "code-generation",
+      "gui",
+      "language-model",
+      "large-action-model",
+      "llm",
+      "multimodal",
+      "natural-language-processing",
+      "reinforcement-learning",
+      "rpa",
+      "vlm"
+    ],
+    "pushed_at": "2026-08-30",
+    "categories": [
+      "agent bench"
+    ]
+  },
+  {
+    "full_name": "AutoCodeRoverSG/auto-code-rover",
+    "html_url": "https://github.com/AutoCodeRoverSG/auto-code-rover",
+    "stars": 3100,
+    "description": "A project structure aware autonomous software engineer aiming for autonomous program improvement. Resolved 37.3% tasks (pass@1) in SWE-bench lite and 46.2% tasks (pass@1) in SWE-bench verified with each task costs less than $0.7.",
+    "language": "Python",
+    "topics": [],
+    "pushed_at": "2025-04-24",
+    "categories": [
+      "swe bench"
+    ]
+  },
+  {
+    "full_name": "llm-as-a-verifier/llm-as-a-verifier",
+    "html_url": "https://github.com/llm-as-a-verifier/llm-as-a-verifier",
+    "stars": 3069,
+    "description": "LLM-as-a-Verifier is a general-purpose framework that provides fine-grained feedback for any agent without requiring additional training. It achieves SOTA performance across coding, robotics, and medical agentic benchmarks.",
+    "language": "Python",
+    "topics": [],
+    "pushed_at": "2026-08-20",
+    "categories": [
+      "agent bench"
+    ]
+  },
+  {
+    "full_name": "IBM/AssetOpsBench",
+    "html_url": "https://github.com/IBM/AssetOpsBench",
+    "stars": 2255,
+    "description": "AssetOpsBench - Industry 4.0: A unified benchmark and framework for building, orchestrating, and evaluating domain-specific AI agents for Industry 4.0 asset operations and maintenance, with 460+ scenarios, 5 specialist agents (IoT, FMSR, TSFM, Work Order,...), and multi-agent orchestration blueprints (MetaAgent, AgentHive) over MCP.",
+    "language": "Python",
+    "topics": [
+      "ai-for-physical-assets",
+      "condition-based-maintenance",
+      "hvac-maintenance",
+      "iot",
+      "llm-agents",
+      "model-context-protocol",
+      "predictive-maintenance",
+      "time-series-forecasting"
+    ],
+    "pushed_at": "2026-09-01",
+    "categories": [
+      "agent bench"
+    ]
+  },
+  {
+    "full_name": "Xnhyacinth/Awesome-LLM-Long-Context-Modeling",
+    "html_url": "https://github.com/Xnhyacinth/Awesome-LLM-Long-Context-Modeling",
+    "stars": 2165,
+    "description": "📰 Must-read papers and blogs on LLM based Long Context Modeling 🔥",
+    "language": "",
+    "topics": [
+      "agent",
+      "awsome-list",
+      "benchmark",
+      "blogs",
+      "compress",
+      "evaluation",
+      "large-language-models",
+      "length-extrapolation",
+      "llm",
+      "long-context-modeling",
+      "long-term-memory",
+      "longcot",
+      "papers",
+      "rag",
+      "ssm",
+      "survey",
+      "transformer"
+    ],
+    "pushed_at": "2026-08-17",
+    "categories": [
+      "agent bench"
+    ]
+  },
+  {
+    "full_name": "hexo-ai/sia",
+    "html_url": "https://github.com/hexo-ai/sia",
+    "stars": 2135,
+    "description": "SIA is a Self Improving AI framework to autonomously improve the performance of any AI system (Model / Agent) on a benchmark task.",
+    "language": "Python",
+    "topics": [],
+    "pushed_at": "2026-08-26",
+    "categories": [
+      "agent bench"
+    ]
+  },
+  {
+    "full_name": "Doorman11991/smallcode",
+    "html_url": "https://github.com/Doorman11991/smallcode",
+    "stars": 2023,
+    "description": "AI coding agent optimized for small LLMs. 87% benchmark with 4B-active model.",
+    "language": "JavaScript",
+    "topics": [],
+    "pushed_at": "2026-08-12",
+    "categories": [
+      "agent bench"
+    ]
+  },
+  {
+    "full_name": "sierra-research/tau2-bench",
+    "html_url": "https://github.com/sierra-research/tau2-bench",
+    "stars": 1939,
+    "description": "τ-Bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
+    "language": "Python",
+    "topics": [
+      "ai",
+      "benchmark",
+      "conversational-agents",
+      "language-model-agent",
+      "llm"
+    ],
+    "pushed_at": "2026-09-01",
+    "categories": [
+      "agent bench"
+    ]
+  },
+  {
+    "full_name": "benchflow-ai/skillsbench",
+    "html_url": "https://github.com/benchflow-ai/skillsbench",
+    "stars": 1742,
+    "description": "SkillsBench evaluates how well skills work and how effective agents are at using them.",
+    "language": "PDDL",
+    "topics": [
+      "benchmark",
+      "skillsbench"
+    ],
+    "pushed_at": "2026-07-23",
+    "categories": [
+      "agent bench"
+    ]
+  },
+  {
+    "full_name": "openai/mle-bench",
+    "html_url": "https://github.com/openai/mle-bench",
+    "stars": 1729,
+    "description": "MLE-bench is a benchmark for measuring how well AI agents perform at machine learning engineering",
+    "language": "Python",
+    "topics": [],
+    "pushed_at": "2026-04-24",
+    "categories": [
+      "agent bench"
+    ]
+  },
+  {
+    "full_name": "Barca0412/Introduction-to-Quantitative-Finance",
+    "html_url": "https://github.com/Barca0412/Introduction-to-Quantitative-Finance",
+    "stars": 1720,
+    "description": "AI+金融（量化）：1.多因子股票量化框架开源教程 2.学界和业界的经典资料收录 3.AI + 金融的相关工作，包括LLM, Agent, benchmark(evaluation), etc.",
+    "language": "Python",
+    "topics": [
+      "agent",
+      "ai4fin",
+      "finance",
+      "investment",
+      "llm",
+      "llm4fin",
+      "quant",
+      "quantitative-finance",
+      "quantitative-research",
+      "quantitative-trading",
+      "trading"
+    ],
+    "pushed_at": "2026-09-02",
+    "categories": [
+      "agent bench"
+    ]
+  },
+  {
+    "full_name": "Picrew/awesome-agent-harness",
+    "html_url": "https://github.com/Picrew/awesome-agent-harness",
+    "stars": 1698,
+    "description": "An awesome list of Agent Harness engineering resources, including GitHub projects, tools, benchmarks, and practical guides.",
+    "language": "Python",
+    "topics": [
+      "agent-harness",
+      "context-engineering",
+      "harness-engineering"
+    ],
+    "pushed_at": "2026-08-30",
+    "categories": [
+      "agent bench"
+    ]
+  },
+  {
+    "full_name": "uber/ADR",
+    "html_url": "https://github.com/uber/ADR",
+    "stars": 1527,
+    "description": "ADR secures enterprise AI agents through observability, security benchmarking, and threat detection. Deployed at Uber.",
+    "language": "Python",
+    "topics": [
+      "agent-security",
+      "ai-agents",
+      "ai-security",
+      "benchmark",
+      "claude",
+      "claude-code",
+      "codex",
+      "cursor",
+      "llm-security",
+      "mcp",
+      "model-context-protocol",
+      "prompt-injection",
+      "threat-detection"
+    ],
+    "pushed_at": "2026-09-02",
+    "categories": [
+      "agent bench"
+    ]
+  },
+  {
+    "full_name": "huhusmang/Awesome-LLMs-for-Vulnerability-Detection",
+    "html_url": "https://github.com/huhusmang/Awesome-LLMs-for-Vulnerability-Detection",
+    "stars": 1378,
+    "description": "The community's most comprehensive, continuously-updated index of research on Large Language Models for software vulnerability detection — papers across function-level, repository-level, agentic, and smart-contract detection, plus datasets, benchmarks, and surveys.",
+    "language": "Python",
+    "topics": [
+      "awesome-list",
+      "code-security",
+      "large-language-models",
+      "llm",
+      "security",
+      "static-analysis",
+      "vulnerability-detection"
+    ],
+    "pushed_at": "2026-09-03",
+    "categories": [
+      "agent bench"
+    ]
+  },
+  {
+    "full_name": "oxwhirl/smac",
+    "html_url": "https://github.com/oxwhirl/smac",
+    "stars": 1367,
+    "description": "SMAC: The StarCraft Multi-Agent Challenge",
+    "language": "Python",
+    "topics": [
+      "benchmark",
+      "machine-learning",
+      "multiagent-systems",
+      "reinforcement-learning",
+      "starcraft-ii"
+    ],
+    "pushed_at": "2024-02-18",
+    "categories": [
+      "agent bench"
+    ]
+  },
+  {
+    "full_name": "ZJU-REAL/ClawGUI",
+    "html_url": "https://github.com/ZJU-REAL/ClawGUI",
+    "stars": 1339,
+    "description": "Build, Evaluate, and Deploy GUI Agents — online RL training, standardized benchmarks, and real-device deployment in one framework.",
+    "language": "Python",
+    "topics": [
+      "agentrl",
+      "guiagents",
+      "mobile-agent",
+      "onlinerl",
+      "openclaw",
+      "rl-training"
+    ],
+    "pushed_at": "2026-06-03",
+    "categories": [
+      "agent bench"
+    ]
+  },
+  {
+    "full_name": "pinchbench/skill",
+    "html_url": "https://github.com/pinchbench/skill",
+    "stars": 1336,
+    "description": "PinchBench is a benchmarking system for evaluating LLM models as OpenClaw coding agents. Made with 🦀 by the humans at https://kilo.ai",
+    "language": "Python",
+    "topics": [],
+    "pushed_at": "2026-07-02",
+    "categories": [
+      "agent bench"
+    ]
+  },
+  {
+    "full_name": "AutoTrustAI/PaperGuru-Benchmark",
+    "html_url": "https://github.com/AutoTrustAI/PaperGuru-Benchmark",
+    "stars": 1323,
+    "description": "Lifecycle-Aware Memory for long-horizon LLM agents — 66.05% on PaperBench, 94.66% on SurveyBench, 10 peer-reviewed acceptances at FSE/ICML/TOSEM/AEI/ICoGB",
+    "language": "TeX",
+    "topics": [],
+    "pushed_at": "2026-06-08",
+    "categories": [
+      "agent bench"
+    ]
+  },
+  {
+    "full_name": "harveyai/harvey-labs",
+    "html_url": "https://github.com/harveyai/harvey-labs",
+    "stars": 1305,
+    "description": "A benchmark built to evaluate and improve agent capabilities for supporting legal work.",
+    "language": "Python",
+    "topics": [],
+    "pushed_at": "2026-08-26",
+    "categories": [
+      "agent bench"
+    ]
+  },
+  {
+    "full_name": "Accio-org/CommerceAgentBench",
+    "html_url": "https://github.com/Accio-org/CommerceAgentBench",
+    "stars": 1219,
+    "description": "CommerceAgentBench: Benchmarking Long-Horizon Agents in High-Fidelity, Stateful, and Reproducible Replicas of Real Online Services",
+    "language": "HTML",
+    "topics": [],
+    "pushed_at": "2026-08-29",
+    "categories": [
+      "agent bench"
+    ]
+  },
+  {
+    "full_name": "icebird1998/scientific-illustrator",
+    "html_url": "https://github.com/icebird1998/scientific-illustrator",
+    "stars": 735,
+    "description": "Editable scientific figures in PowerPoint and draw.io via Codex/MCP with Designer-Drawer-Reviewer-Corrector quality gates.",
+    "language": "JavaScript",
+    "topics": [
+      "codex",
+      "drawio",
+      "editable-figures",
+      "mcp",
+      "powerpoint",
+      "scientific-illustration"
+    ],
+    "pushed_at": "2026-08-08",
+    "categories": [
+      "quality gate"
+    ]
+  },
+  {
+    "full_name": "OpenAutoCoder/live-swe-agent",
+    "html_url": "https://github.com/OpenAutoCoder/live-swe-agent",
+    "stars": 455,
+    "description": "Live-SWE-agent: live, runtime self-evolving software engineering agent",
+    "language": "",
+    "topics": [
+      "agent",
+      "llm",
+      "self-evolving",
+      "software-development"
+    ],
+    "pushed_at": "2026-01-19",
+    "categories": [
+      "self evolve code"
+    ]
+  }
+]

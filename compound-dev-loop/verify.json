@@ -1,0 +1,92 @@
+[
+  {
+    "label": "Kitchen Loop",
+    "full_name": "0xagentkitchen/kitchenloop",
+    "html_url": "https://github.com/0xagentkitchen/kitchenloop",
+    "stars": 23,
+    "language": "Shell",
+    "description": "The Kitchen Loop — autonomous self-evolving codebase framework",
+    "pushed_at": "2026-04-01"
+  },
+  {
+    "label": "DSPy",
+    "full_name": "stanfordnlp/dspy",
+    "html_url": "https://github.com/stanfordnlp/dspy",
+    "stars": 37739,
+    "language": "Python",
+    "description": "DSPy: The framework for programming—not prompting—language models",
+    "pushed_at": "2026-09-01"
+  },
+  {
+    "label": "SIA self-improving",
+    "full_name": "hexo-ai/sia",
+    "html_url": "https://github.com/hexo-ai/sia",
+    "stars": 2135,
+    "language": "Python",
+    "description": "SIA is a Self Improving AI framework to autonomously improve the performance of any AI system (Model / Agent) on a benchmark task.",
+    "pushed_at": "2026-08-26"
+  },
+  {
+    "label": "AI-Scientist",
+    "full_name": "SakanaAI/AI-Scientist",
+    "html_url": "https://github.com/SakanaAI/AI-Scientist",
+    "stars": 14489,
+    "language": "Jupyter Notebook",
+    "description": "The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery 🧑‍🔬",
+    "pushed_at": "2025-12-19"
+  },
+  {
+    "label": "HELM scoring",
+    "full_name": "stanford-crfm/helm",
+    "html_url": "https://github.com/stanford-crfm/helm",
+    "stars": 2898,
+    "language": "Python",
+    "description": "Holistic Evaluation of Language Models (HELM) is an open source Python framework created by the Center for Research on Foundation Models (CRFM) at Stanford for holistic, reproducible and transparent evaluation of foundation models, including large language models (LLMs) and multimodal models.",
+    "pushed_at": "2026-09-01"
+  },
+  {
+    "label": "OpenSpec",
+    "full_name": "Fission-AI/OpenSpec",
+    "html_url": "https://github.com/Fission-AI/OpenSpec",
+    "stars": 67069,
+    "language": "TypeScript",
+    "description": "Spec-driven development (SDD) for AI coding assistants.",
+    "pushed_at": "2026-09-03"
+  },
+  {
+    "label": "spec-kit",
+    "full_name": "github/spec-kit",
+    "html_url": "https://github.com/github/spec-kit",
+    "stars": 133123,
+    "language": "Python",
+    "description": "💫 Toolkit to help you get started with Spec-Driven Development",
+    "pushed_at": "2026-09-02"
+  },
+  {
+    "label": "superpowers",
+    "full_name": "obra/superpowers",
+    "html_url": "https://github.com/obra/superpowers",
+    "stars": 280877,
+    "language": "Shell",
+    "description": "An agentic skills framework & software development methodology that works.",
+    "pushed_at": "2026-08-31"
+  },
+  {
+    "label": "coding-agent-eval",
+    "full_name": "qte77/coding-agent-eval",
+    "html_url": "https://github.com/qte77/coding-agent-eval",
+    "stars": 0,
+    "language": "Python",
+    "description": "Hands-off coding agent comparison harness",
+    "pushed_at": "2026-06-28"
+  },
+  {
+    "label": "swe-agent",
+    "full_name": "SWE-agent/SWE-agent",
+    "html_url": "https://github.com/SWE-agent/SWE-agent",
+    "stars": 20199,
+    "language": "Python",
+    "description": "SWE-agent takes a GitHub issue and tries to automatically fix it, using your LM of choice. It can also be employed for offensive cybersecurity or competitive coding challenges. [NeurIPS 2024]",
+    "pushed_at": "2026-08-31"
+  }
+]
