@@ -28,6 +28,7 @@ Workspace for AI-driven web scraping and research — using AI to scrape, collec
   - `WEB_DEV_MCP_SERVERS.md` — 20 MCP servers for building/testing/debugging sites (browser, design-to-code, deploy, a11y/perf, search).
   - `AGENTIC_WEBSITE_BUILDERS.md` — 13 end-to-end AI website builders (Replit Agent, Lovable, Bolt.new, v0, Framer, Cursor, Devin, …).
   - `README.md` — index + method + cross-cutting findings.
+- `unreal-agent-research/` — [UE5 / UE6 agent workflows](unreal-agent-research/README.md): editor connection, tooling counts, Blueprint/Verse verification, and the evidence needed before claiming UE6 compatibility.
 - `ue-agent-research/` — Unreal Engine 5.6 agent usage methods (Editor AI Copilots, MCP servers, .uasset binary bridge, Learning Agents RL/IL, StateTree + MassEntity).
   - `UE56_AGENT_ECOSYSTEM.md` — Full technical analysis and architecture guide.
   - `README.md` — Overview and document map.

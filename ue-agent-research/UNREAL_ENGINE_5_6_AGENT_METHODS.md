@@ -29,7 +29,7 @@ Unreal Engine 5.6 represents an inflection point where artificial intelligence i
 |  |  - Rekall (:30080 C++ MCP)                |  |  |  - MassStateTreeProcessor     |  |
 |  |  - Sackbird McpAutomationBridge (WS)      |  |  |  - SmartObjects Affordances   |  |
 |  |  - AgentBridge (gRPC :10001)              |  |  +───────────────────────────────+  |
-|  +───────────────────────────────────────────+  |  [Scale: 10,000+ Agents @ 60 FPS]   |
+|  +───────────────────────────────────────────+  |  [Scale: 10,000+ Agents @ 60 FPS (Vendor showcase claim)]   |
 |            │ (In-Memory UObject Reflection)     |                                     |
 |            ▼                                    |  +───────────────────────────────+  |
 |  +───────────────────────────────────────────+  |  | Epic Learning Agents (RL/IL)  |  |
@@ -361,7 +361,7 @@ To assist development teams in selecting the optimal agent stack for their exact
 | **Level Dressing & Scene Lighting** | Visual Copilot with Multi-Modal Vision | **Unreal Agent / UnrealGPT** | **Pros**: High-res viewport capture, visual audit loop, direct Python reflection.<br>**Cons**: Python execution is single-threaded on game thread. |
 | **Studio Automation / CI & GAS Pipeline**| Full-Stack Engine RPC Server | **Sackbird McpAutomationBridge** / **Rekall** | **Pros**: Broad subsystem coverage (GAS, Niagara, Audio), strict read-back verification.<br>**Cons**: Setup requires custom C++ plugin compilation. |
 | **Physics Bots & Complex Combat NPCs** | Native Reinforcement / Imitation Learning | **Epic Learning Agents + NNE** | **Pros**: Emergent physics-based locomotion, zero runtime Python dependency via NNE.<br>**Cons**: High training time, requires reward function engineering. |
-| **City Crowds & Massive Sim (1,000 - 10,000+)**| Data-Oriented ECS + HSM | **MassEntity + StateTree + SmartObjects** | **Pros**: 10,000+ agents @ 60 FPS, cache-friendly, modular affordances.<br>**Cons**: Higher architectural complexity; requires data-oriented thinking. |
+| **City Crowds & Massive Sim (1,000 - 10,000+)**| Data-Oriented ECS + HSM | **MassEntity + StateTree + SmartObjects** | **Pros**: 10,000+ agents @ 60 FPS *(Vendor demo claim)*, cache-friendly, modular affordances.<br>**Cons**: Higher architectural complexity; requires data-oriented thinking. |
 
 ---
 
@@ -372,4 +372,25 @@ To assist development teams in selecting the optimal agent stack for their exact
 - **Unreal Agent / UnrealGPT Bridges Multi-Modal Vision**: Provides in-editor viewport screenshot capture and reflection queries, enabling visual reasoning and layout inspection.
 - **Enterprise MCP Bridges Provide Production Hardening**: Solutions like Sackbird's `McpAutomationBridge` and `Rekall` provide 200+ to 600+ engine automation tools with native C++ execution and read-back verification.
 - **Learning Agents Eliminates Python at Runtime**: Epic's native ML framework trains via PyTorch sockets during development, but compiles down to **Epic NNE (Neural Network Engine)** for sub-millisecond, zero-dependency C++ inference in shipping builds.
-- **MassEntity + StateTree Replaces Classical AI Controllers**: By moving from `ACharacter` + `AAIController` + Behavior Trees to contiguous ECS data chunks and hierarchical StateTrees, agent capacity scales from ~200 to **10,000+ active entities at 60 FPS**.
+- **MassEntity + StateTree Replaces Classical AI Controllers**: By moving from `ACharacter` + `AAIController` + Behavior Trees to contiguous ECS data chunks and hierarchical StateTrees, agent capacity scales from ~200 to **10,000+ active entities at 60 FPS *(Vendor showcase claim based on Epic City Sample demo)***.
+
+---
+
+## 6. Sources & References
+
+| Source / Resource | Canonical URL & Reference | Access Date | Notes / Citation Context |
+| :--- | :--- | :--- | :--- |
+| **Epic Games: Learning Agents** | `https://dev.epicgames.com/documentation/en-us/unreal-engine/learning-agents-in-unreal-engine` | 2026-12-06 | Official documentation for reinforcement & imitation learning architecture, manager/interactor model, and training loop. |
+| **Epic Games: Neural Network Engine (NNE)** | `https://dev.epicgames.com/documentation/en-us/unreal-engine/neural-network-engine-in-unreal-engine` | 2026-12-06 | Official documentation for in-process C++ inference, runtime backends (CPU SIMD, DirectML, GPU compute), and ONNX model execution. |
+| **Epic Games: StateTree** | `https://dev.epicgames.com/documentation/en-us/unreal-engine/overview-of-statetree-in-unreal-engine` | 2026-12-06 | Official documentation for the Hierarchical State Machine (HSM) framework, typed data bindings, and Smart Object task execution. |
+| **Epic Games: MassEntity** | `https://dev.epicgames.com/documentation/en-us/unreal-engine/mass-entity-in-unreal-engine` | 2026-12-06 | Official documentation for the data-oriented Entity Component System (ECS), contiguous chunk storage, and MassStateTree processor. |
+| **Epic Games: City Sample Showcase** | `https://dev.epicgames.com/community/learning/talks-and-demos/CitySample` | 2026-12-06 | Primary source demonstration for massive crowd simulation scaling (MassEntity + StateTree + SmartObjects with Mass LOD). |
+| **Kismet AI** | Site: `https://kismetai.io/`<br>Docs: `https://kismetai.io/docs/mcp-server`<br>GitHub: `https://github.com/kismetai-io/Kismet` | 2026-12-06 | Open-source in-editor AI agent and local Model Context Protocol (MCP) server for Blueprint, AnimBlueprint, Material, and UMG editing on port 8323. |
+| **Sackbird Studios: The .uasset Problem** | `https://sackbirdstudios.com/posts/uasset-problem/` | 2026-12-06 | Architectural analysis by Adam Hafez (CEO, Sackbird Studios) analyzing why binary .uasset package tables prevent external text agents from direct disk editing. |
+| **Unreal Agent / UnrealGPT** | `https://github.com/TREE-Ind/Unreal-Agent` | 2026-12-06 | Open-source in-editor Python automation copilot with viewport screenshot capture and reflection inspection. |
+| **UnrealEngine5-mcp (gimmeDG)** | `https://github.com/gimmeDG/UnrealEngine5-mcp` | 2026-12-06 | MCP server implementation for Unreal Engine reflection queries, asset inspection, and Blueprint manipulation. |
+| **Unreal_mcp (ChiR24 / Sackbird)** | `https://github.com/ChiR24/Unreal_mcp` | 2026-12-06 | RPC automation bridge connecting external LLM agents to Unreal Editor via WebSocket and JSON-RPC. |
+
+### Performance Claims Qualification & Baseline Audit
+- **"10,000+ Agents @ 60 FPS"**: Classified as **Vendor / Demo Claim** based on Epic Games' *City Sample* showcase and Unreal Fest architectural demos. Achieved via MassEntity LOD culling (swapping distant skeletal meshes for lightweight vertex animation textures) and contiguous archetype memory iteration. In custom production game projects, achievable capacity scales with fragment count, physics collision overhead, and navigation spatial hashing.
+- **"< 1ms Policy Inference Latency"**: Classified as **Benchmark Target / Inference** based on compact multi-layer perceptron (MLP) feed-forward policies (e.g., 2-3 hidden layers of 128-256 units) evaluated via NNE CPU SIMD (AVX2) or GPU DirectML compute shaders. Complex multi-modal policies incorporating spatial grids, visual tokens, or transformer layers will incur significantly higher latency.

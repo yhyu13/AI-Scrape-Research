@@ -66,7 +66,7 @@ For runtime gameplay agents in UE 5.6, Epic Games provides two standard modern s
   - Typed data-bindings and lightweight memory footprint compared to Behavior Trees.
   - Native integration with Smart Objects (agents autonomously locate and reserve interaction points in the world).
 - **MassEntity**: Data-oriented Entity Component System (ECS) in UE 5.6.
-  - Allows running tens of thousands of StateTree-driven AI agents at 60 FPS in dense urban or battlefield scenes.
+  - Allows running tens of thousands of StateTree-driven AI agents at 60 FPS in dense urban or battlefield scenes *(Vendor showcase claim from Epic's City Sample; real-world performance depends on fragment payload and Mass LOD culling)*.
 
 ---
 
@@ -77,3 +77,24 @@ For runtime gameplay agents in UE 5.6, Epic Games provides two standard modern s
    - High-density crowd/world simulation -> **MassEntity + StateTree**.
    - Physics-driven / skill-based competitive behavior -> **Learning Agents Plugin (PyTorch + NNE)**.
    - Traditional quest/dialogue logic -> **StateTree with Smart Objects**.
+
+---
+
+## 6. Sources & References
+
+| Source / Resource | Canonical URL & Reference | Access Date | Notes / Citation Context |
+| :--- | :--- | :--- | :--- |
+| **Epic Games: Learning Agents** | `https://dev.epicgames.com/documentation/en-us/unreal-engine/learning-agents-in-unreal-engine` | 2026-12-06 | Official documentation for reinforcement & imitation learning architecture, manager/interactor model, and training loop. |
+| **Epic Games: Neural Network Engine (NNE)** | `https://dev.epicgames.com/documentation/en-us/unreal-engine/neural-network-engine-in-unreal-engine` | 2026-12-06 | Official documentation for in-process C++ inference, runtime backends (CPU SIMD, DirectML, GPU compute), and ONNX model execution. |
+| **Epic Games: StateTree** | `https://dev.epicgames.com/documentation/en-us/unreal-engine/overview-of-statetree-in-unreal-engine` | 2026-12-06 | Official documentation for the Hierarchical State Machine (HSM) framework, typed data bindings, and Smart Object task execution. |
+| **Epic Games: MassEntity** | `https://dev.epicgames.com/documentation/en-us/unreal-engine/mass-entity-in-unreal-engine` | 2026-12-06 | Official documentation for the data-oriented Entity Component System (ECS), contiguous chunk storage, and MassStateTree processor. |
+| **Epic Games: City Sample Showcase** | `https://dev.epicgames.com/community/learning/talks-and-demos/CitySample` | 2026-12-06 | Primary source demonstration for massive crowd simulation scaling (MassEntity + StateTree + SmartObjects with Mass LOD). |
+| **Kismet AI** | Site: `https://kismetai.io/`<br>Docs: `https://kismetai.io/docs/mcp-server`<br>GitHub: `https://github.com/kismetai-io/Kismet` | 2026-12-06 | Open-source in-editor AI agent and local Model Context Protocol (MCP) server for Blueprint, AnimBlueprint, Material, and UMG editing on port 8323. |
+| **Sackbird Studios: The .uasset Problem** | `https://sackbirdstudios.com/posts/uasset-problem/` | 2026-12-06 | Architectural analysis by Adam Hafez (CEO, Sackbird Studios) analyzing why binary .uasset package tables prevent external text agents from direct disk editing. |
+| **Unreal Agent / UnrealGPT** | `https://github.com/TREE-Ind/Unreal-Agent` | 2026-12-06 | Open-source in-editor Python automation copilot with viewport screenshot capture and reflection inspection. |
+| **UnrealEngine5-mcp (gimmeDG)** | `https://github.com/gimmeDG/UnrealEngine5-mcp` | 2026-12-06 | MCP server implementation for Unreal Engine reflection queries, asset inspection, and Blueprint manipulation. |
+| **Unreal_mcp (ChiR24 / Sackbird)** | `https://github.com/ChiR24/Unreal_mcp` | 2026-12-06 | RPC automation bridge connecting external LLM agents to Unreal Editor via WebSocket and JSON-RPC. |
+
+### Performance Claims Qualification & Baseline Audit
+- **"10,000+ Agents @ 60 FPS"**: Classified as **Vendor / Demo Claim** based on Epic Games' *City Sample* showcase and Unreal Fest architectural demos. Achieved via MassEntity LOD culling (swapping distant skeletal meshes for lightweight vertex animation textures) and contiguous archetype memory iteration. In custom production game projects, achievable capacity scales with fragment count, physics collision overhead, and navigation spatial hashing.
+- **"< 1ms Policy Inference Latency"**: Classified as **Benchmark Target / Inference** based on compact multi-layer perceptron (MLP) feed-forward policies (e.g., 2-3 hidden layers of 128-256 units) evaluated via NNE CPU SIMD (AVX2) or GPU DirectML compute shaders. Complex multi-modal policies incorporating spatial grids, visual tokens, or transformer layers will incur significantly higher latency.
